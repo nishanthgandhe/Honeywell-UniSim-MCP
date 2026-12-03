@@ -1,0 +1,5 @@
+``UsdBaghouseFilter`` class
+=============================
+
+.. autoclass:: unisimconnect.usdops.usdbaghousefilter.UsdBaghouseFilter
+	:members:

@@ -1,0 +1,5 @@
+``UsdEoCompressor`` class
+===========================
+
+.. autoclass:: unisimconnect.usdopseo.usdeocompressor.UsdEoCompressor
+	:members:

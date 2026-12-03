@@ -1,0 +1,5 @@
+``UsdSpreadSheetOp`` class
+============================
+
+.. autoclass:: unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp
+	:members:

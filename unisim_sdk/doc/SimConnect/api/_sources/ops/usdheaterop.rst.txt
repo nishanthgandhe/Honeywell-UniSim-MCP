@@ -1,0 +1,5 @@
+``UsdHeaterOp`` class
+=======================
+
+.. autoclass:: unisimconnect.usdops.usdheaterop.UsdHeaterOp
+	:members:

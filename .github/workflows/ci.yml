@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  test:
+    # The server targets Windows (UniSim Design is Windows-only, and config
+    # parsing uses the Windows path separator).
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      # The unisimconnect SDK ships only with the proprietary UniSim Connect
+      # install, so install the package without it; tests marked `sdk` skip.
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install --no-deps -e .
+          pip install "mcp>=2.2,<3" "pytest>=8" anyio
+
+      - name: Test
+        run: python -m pytest -q -rs

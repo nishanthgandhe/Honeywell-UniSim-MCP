@@ -1,0 +1,5 @@
+``UsdOperation`` class
+======================
+
+.. autoclass:: unisimconnect.usdops.usdunitop.UsdOperation
+    :members:

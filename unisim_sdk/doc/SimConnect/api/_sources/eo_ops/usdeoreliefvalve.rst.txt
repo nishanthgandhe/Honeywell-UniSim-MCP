@@ -1,0 +1,5 @@
+``UsdEoReliefValve`` class
+============================
+
+.. autoclass:: unisimconnect.usdopseo.usdeoreliefvalve.UsdEoReliefValve
+	:members:

@@ -1,0 +1,5 @@
+``UsdEoMixer`` class
+======================
+
+.. autoclass:: unisimconnect.usdopseo.usdeomixer.UsdEoMixer
+	:members:

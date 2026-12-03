@@ -1,0 +1,5 @@
+``UsdPipeSegment`` class
+==========================
+
+.. autoclass:: unisimconnect.usdops.usdpipesegment.UsdPipeSegment
+	:members:

@@ -1,0 +1,5 @@
+``UsdCrudeFeeder`` class
+==========================
+
+.. autoclass:: unisimconnect.usdops.usdcrudefeeder.UsdCrudeFeeder
+	:members:

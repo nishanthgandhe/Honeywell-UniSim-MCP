@@ -1,0 +1,5 @@
+``UsdEoValve`` class
+======================
+
+.. autoclass:: unisimconnect.usdopseo.usdeovalve.UsdEoValve
+	:members:

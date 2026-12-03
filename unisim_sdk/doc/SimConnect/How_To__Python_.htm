@@ -1,0 +1,2485 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>How To (Python)</title>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/Stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/Stylesheets/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/Stylesheets/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/Stylesheets/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/HDLSmain.css" rel="stylesheet" type="text/css" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.print-button
+{
+	-pie-background: url('../Skins/Default/Stylesheets/Images/printer.png') no-repeat center center, linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.remove-highlight-button
+{
+	-pie-background: url('../Skins/Default/Stylesheets/Images/highlight.png') no-repeat center center, linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.previous-topic-button
+{
+	-pie-background: url('../Skins/Default/Stylesheets/Images/navigate-previous.png') no-repeat center center, linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: url('../Skins/Default/Stylesheets/Images/navigate-next.png') no-repeat center center, linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="../Resources/TableStyles/HDLSTable.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script>/* <![CDATA[ */
+			document.title = "UniSim Design | " + document.title;
+		/* ]]> */</script>
+    </head>
+    <div id="skin-heading">
+        <p class="Title-bar"> | <span class="mc-variable Prod_Rel.Product variable">UniSim Design Suite</span> R<span class="mc-variable Prod_Rel.RelShort variable">520</span></p>
+    </div>
+    <script type="text/javascript">/*<![CDATA[*/
+		$(document).ready(function(){
+		$("#skin-heading").appendTo("div.logo-wrapper"); 
+		
+		});
+	/*]]>*/</script>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-right" role="navigation" id="offCanvas" data-off-canvas="" data-position="right" data-mc-ignore="true">
+                    <ul class="off-canvas-drilldown vertical menu off-canvas-list" data-drilldown="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-drilldown-submenu-parent" data-mc-css-tree-node-collapsed="is-drilldown-submenu-parent" data-mc-css-sub-menu="vertical menu slide-in-right is-drilldown-submenu" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="True" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.drilldown" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="../../../Common/index.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search all files" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy _Skins_Side_Nav_Toolbar mc-component nocontent" style="mc-topic-toolbar-items: PreviousTopic NextTopic Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie print-button" title="Print this topic">
+                                                <img alt="Print" src="../Skins/Default/Stylesheets/Images/transparent.gif" class="invisible-label" />
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie remove-highlight-button" title="Remove Highlights">
+                                                <img src="../Skins/Default/Stylesheets/Images/transparent.gif" class="invisible-label" />
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie previous-topic-button" title="Previous topic">
+                                                <img alt="Navigate previous" src="../Skins/Default/Stylesheets/Images/transparent.gif" class="invisible-label" />
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Next topic">
+                                                <img alt="Navigate next" src="../Skins/Default/Stylesheets/Images/transparent.gif" class="invisible-label" />
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider="   &gt;   " data-mc-breadcrumbs-count="5" data-mc-toc="True">
+                                        </div>
+                                    </div>
+                                    <div class="body">
+                                        <script src="../Resources/MasterPages/makeScrollButton.js">
+                                        </script>
+                                        <div class="body-container" role="main" id="mc-main-content">
+                                            <h1 id="HowTo(Python)-AboutThisPage">How To (Python)</h1>
+                                            <p>This page is intended to be a FAQ-style treatment of the features currently available with the evolving UniSim API and how to use them. Sections contain related tips relevant to particular themes.</p>
+                                            <h1 id="HowTo(Python)-DevelopmentEnvironment">Development Environment</h1>
+                                            <h2 id="HowTo(Python)-DESatPreq">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:SatisfyPrerequisites"><a name="How"></a>How To: Satisfy Prerequisites</h2>
+                                            <p>To develop python scripts using the UniSim API the following is needed:</p>
+                                            <ul>
+                                                <li>Windows 10 (or above), Windows Server 2019 (or above), or Linux OS (any distribution)</li>
+                                                <li>A python 3.x distribution (at least 3.7, where 3.11 or above is recommended, a Windows OS installer can be downloaded from the <a class="external-link" href="https://www.python.org/downloads/windows/" rel="nofollow">official python.org site</a>)</li>
+                                                <li>A suitable text editor or IDE</li>
+                                                <li>UniSim Design R520</li>
+                                                <li>UniSim Connect SDK (which includes the unisimconnect wheel package to install via <em>pip install</em>)</li>
+                                                <li>.net 8 SDK from <a class="external-link" href="https://dotnet.microsoft.com/en-us/download/dotnet/8.0" rel="nofollow" style="text-decoration: none;text-align: left;" title="https://dotnet.microsoft.com/en-us/download/dotnet/8.0">https://dotnet.microsoft.com/en-us/download/dotnet/8.0</a></li>
+                                            </ul>
+                                            <h2 id="HowTo(Python)-DESetDev">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:SetupyourDevelopmentEnvironment"><a name="How2"></a>How To: Setup a Development Environment</h2>
+                                            <p>Development environments are a matter of personal choice, here we describe one way to develop in python by using Visual Studio Code as an IDE.</p>
+                                            <ol>
+                                                <li value="1">Install python 3.x (either x86 or x64)</li>
+                                                <li value="2">Install Visual Studio Code</li>
+                                                <li value="3">In Visual Studio Code install the ms-python.python extension module:
+                                                    <ol><li value="1">Click the extension icon in the feature gutter on the left side of VS Code</li>
+                                                        <li value="2">Search extensions in MarketPlace for ms-python.python and click install</li></ol></li>
+                                                <li value="4">Navigate into the unzipped UniSim Connect SDK folder</li>
+                                                <li value="5">It is recommended to use a python virtual environment; to create and activate such an environment:
+                                                    <ol><li value="1">Open a command prompt</li>
+                                                        <li value="2">From the <strong>unisim_sdk</strong> folder, create the repository's <strong>.venv</strong> virtual environment in the parent folder by typing: <strong>python -m venv ../.venv</strong> (skip creation if it already exists)</li>
+                                                        <li value="3">Activate the virtual environment by typing: <strong> ..\.venv\Scripts\activate</strong></li></ol></li>
+                                                <li value="6">Install the UniSim API wheel file (*.whl):
+                                                    <ol><li value="1"><strong>pip install <em>unisimconnect-2.3.0-py3-none-any.whl</em> </strong> (this will also install the pythonnet 3.0.x dependency)</li></ol></li>
+                                                <li value="7">In the UniSim Connect SDK folder the following sub-folders exist:
+                                                    <ol><li value="1">Folder <em>samples</em> - sample applications that demonstrate certain functionality</li>
+                                                        <li value="2">Folder <em>simserver</em> - msi installer for server-side component (only needed for remote functionality)</li></ol></li>
+                                                <li value="8">Launch Visual Studio code with its active folder set to the current one:
+                                                    <ol><li value="1">In the command window, type: code .</li>
+                                                        <li value="2">Or - launch Visual Studio Code from its shortcut and use the Open Folder feature from the file menu to nominate the UniSim Connect SDK folder</li></ol></li>
+                                                <li value="9">Navigate to the samples folder and run/debug the demo programs to become familiar with the SDK facilities</li>
+                                            </ol>
+                                            <h1 id="HowTo(Python)-ConnecttoaLocalUniSimDesign">Connect to a Local UniSim Design</h1>
+                                            <h2 id="HowTo(Python)-CLConApp">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:LaunchaUniSimDesignApplication"><a name="How3"></a>How To: Launch a UniSim Design Application</h2>
+                                            <p>It is more common to launch a UniSim application from the API with a nominated case file to load. However, there may be occasions where it is desired that the application is launched first, then subsequently a case is loaded into the running application. Here's how to launch a USD application without a nominated case:
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Launch USD Application</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">from unisimconnect.usdapi import UniSimDesign
+
+usd = UniSimDesign()</pre>
+                                                </div>
+                                            </div>
+                                            <p>An instance of the <code>UniSimDesign</code> class is returned, such that the methods/properties of the class are used to manipulate the running UniSim Design instance.</p>
+                                            <h2 id="HowTo(Python)-CLConCase">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:LaunchaUniSimDesignApplicationwithaSpecifiedCase"><a name="How4"></a>How To: Launch a UniSim Design Application with a Specified Case</h2>
+                                            <p>Usually the first objective a script needs to accomplish is to launch an instance of UniSim Design running a nominated case. This is done by passing a fully qualified path to the <code>UniSimDesign</code> class constructor:
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Launch with a Case</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)</pre>
+                                                </div>
+                                            </div>
+                                            <div class="table-wrap">
+                                                <table class="TableStyle-HDLSTable" style="width: 99.9862%;;mc-table-style: url('../Resources/TableStyles/HDLSTable.css');" cellspacing="2">
+                                                    <colgroup> <col style="width: 99.9833%;" /> </colgroup>
+                                                    <tbody>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <th class="TableStyle-HDLSTable-BodyA-Regular-RowA" title="Background colour : Red">Warning: Do not directly pass a relative path (e.g., ..\..\comploop.usc) as UniSim Design cannot currently load a case specified in this manner. Instead always specify an absolute path (e.g., c:\samples\comploop.usc) or a resolved absolute path as in the code fragment above</th>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                            <h1 id="HowTo(Python)-ConnecttoaRemoteUniSimDesign">Connect to a Remote UniSim Design</h1>
+                                            <p>This section applies to an appropriately configured cloud environment and a working and fully licensed UniSim Design application.</p>
+                                            <h2 id="HowTo(Python)-CRConAppHowTo:LaunchaUniSimDesignApplication"><a name="How5"></a>How To: Launch a UniSim Design Application</h2>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Remote Launch without a Case</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+url = 'https://unisim-nufc.honeywell.com' # Legitimate url required
+credentials = ('UniSimTest@honeywell-mags.com', 'StillW0nNowt', '1951-1952-1955-1969-TOON') # Legitimate credentials required
+
+# Launch USD remotely on a remote system
+usd = UniSimDesign(visible=False, use_logger=True, use_remote=True, url=url, auth=credentials)
+
+# Once launched do stuff before loading the case....
+
+usd.open_case(case_path)</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-CRConCaseHowTo:LaunchaUniSimDesignApplicationwithaSpecifiedCase"><a name="How6"></a>How To: Launch a UniSim Design Application with a Specified Case</h2>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Remote Launch with a Case</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+url = 'https://unisim-nufc.honeywell.com' # Legitimate url required
+credentials = ('UniSimTest@honeywell-mags.com', 'StillW0nNowt', '1951-1952-1955-1969-TOON') # Legitimate credentials required
+
+# Launch USD remotely on a remote system
+usd = UniSimDesign(case_path=case_path, visible=False, use_logger=True, use_remote=True, url=url, auth=credentials)
+
+# Once launched make all subsequent calls the same as when dealing with local cases.
+# ....</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-VariationsonRemoteLaunching">Variations on Remote Launching</h2>
+                                            <p>Not all remote launches are the same. In the above example the credentials passed at request time vary depending on the licensing arrangement set up on the target machine. If the target machine utilizes a local ULM server, or appropriate WebULM licenses have been applied and are running on that machine - the Product ID (key) is not necessary. The product key is necessary when a license is required at launch-time - a request is made to an appropriate Honeywell WebULM server to obtain such a just-in-time per-run license. The extract below illustrates a request to launch on a remote machine using an available license:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Remote Launch, no product key</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+url = 'https://unisim-nufc.honeywell.com' # Legitimate url required
+credentials = ('UniSimTest@honeywell-mags.com', 'StillW0nNowt', '') # No product key required (empty string)
+
+# Launch USD remotely on a remote system 
+usd = UniSimDesign(case_path=case_path, visible=False, use_logger=True, use_remote=True, url=url, auth=credentials)
+
+# Once launched make all subsequent calls the same as when dealing with local cases.
+# ....</pre>
+                                                </div>
+                                            </div>
+                                            <h1 id="HowTo(Python)-DisconnectFromUniSimDesign">Disconnect From UniSim Design</h1>
+                                            <h2 id="HowTo(Python)-DCClose">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:ClosedownaUniSimDesignApplication">How To: Close down a UniSim Design Application</h2>
+                                            <p>Before a python script/program completes, always close down any connected UniSim Design processes. The <code>UniSimDesign</code> class <code>quit()</code> method is used for this purpose. Ensure any changes to retain are captured by saving the case before exiting. Calling <code>quit()</code> exits without saving any changes</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Closing down the application</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">from unisimconnect.usdapi import UniSimDesign
+
+usd = UniSimDesign(full_path_to_case_file)
+...
+usd.quit()</pre>
+                                                </div>
+                                            </div>
+                                            <h1 id="HowTo(Python)-CaseManagement">Case Management</h1>
+                                            <h2 id="HowTo(Python)-CMLoad">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:LoadasimulationCase"><a name="How7"></a>How To: Load a simulation Case</h2>
+                                            <p>Although it is typical to nominate a simulation case when launching the application (see here) you may also launch in a two step process. Having launched the application you then nominate the required case with the <code>open_case()</code> method as in the example below.</span>
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Loading a Case</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+usd = UniSimDesign()
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+
+usd.open_case(case_path)</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-CMClose">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:CloseaSimulationCase"><a name="How8"></a>How To: Close a Simulation Case</h2>
+                                            <p>Usually the loaded case is closed automatically when we quit the session by calling the <code>UniSimDesign</code> quit method described <a href="#HowTo(Python)-DCClose">here.</a> However you may wish to close one particular case, leave the USD application running and load another case into it to continue execution with that case. (Note the UniSim API does not currently support multiple cases loaded into USD - so if you do need to work with more than one case in a session you need to unload/load the required cases one at a time.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Closing a Case</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+
+usd = UniSimDesign(case_path)
+...
+usd.simcase.close()</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-CMSave">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:SaveaSimulationCase(Overwrite)"><a name="How9"></a>How To: Save a Simulation Case (Overwrite)</h2>
+                                            <p>Save a case by using the <code>save()</code> method on the <code>SimulationCase</code> class (accessed via a property on the <code>UniSimDesign</code> class).
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Saving a Case</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+
+usd = UniSimDesign(case_path)
+...
+usd.simcase.save()</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-CMSaveAs">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:SaveaSimulationCaseWithaDifferentName(SaveAs)"><a name="How10"></a>How To: Save a Simulation Case With a Different Name (Save As)</h2>
+                                            <p>If you wish to save your changed case but do not want to overwrite the original - or simply prefer to label the case with a more meaningful name use the <code>save_as()</code> method on the <code>SimulationCase</code> class.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Saving a Case As ....</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+usd = UniSimDesign(original_case_path)
+...
+new_case_name = "ToonFACup515255.usc"
+new_case_path = os.path.abspath(f'samples\\{new_case_name}')
+
+usd.simcase.save_as(new_case_path)</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-CMMultiCaseHowTo:LoadandWorkwithMultipleCases.(Clue:Youcan't)"><a name="How11"></a>How To: Load and Work with Multiple Cases. (Clue: You can't)</h2>
+                                            <div class="table-wrap">
+                                                <table class="TableStyle-HDLSTable" style="width: 99.9862%;mc-table-style: url('../Resources/TableStyles/HDLSTable.css');" cellspacing="2">
+                                                    <colgroup> <col style="width: 100.049%;" /> </colgroup>
+                                                    <tbody>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <th class="TableStyle-HDLSTable-BodyA-Regular-RowA" title="Background colour : Red">The UniSim API only supports loading and interacting with a single case, where the Active Document is the one and only simulation case. When you access the case via the <code>simcase</code> property on the <code>UniSimDesign</code> class it always refers to the first (and only usable case) referenced by the application.</th>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                            <h1 id="HowTo(Python)-DataAccess">Data Access</h1>
+                                            <h2 id="HowTo(Python)-DARaw">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:AccessSimulationVariablesusingRawUSDMonikers"><a name="How12"></a>How To: Access Simulation Variables using Raw USD Monikers</h2>
+                                            <p>Although there are more user-friendly means of accessing the variables comprising a UniSim Design case - you may need to resort to (or prefer using) the internal UniSim Design path or moniker system.</p>
+                                            <p>In short - the fully qualified moniker identifier for the required variable is passed to the <code>UniSimDesign</code> class using <code>get_value_by_moniker()</code> or <code>set_value_by_moniker()</code> methods. To determine the fully qualified moniker the easiest approach is to enable the scripting mechanism in a running UniSim Design application, perform an action on the target variable and then stop scripting and examine the resulting <em>*.scp</em> file to extract the moniker string.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Using raw monikers</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+
+usd = UniSimDesign(case_path)
+
+# Get the value of VLV-100 Pressure Drop using the raw moniker
+value = usd.get_value_by_moniker('FlowSht.1/UnitOpObject.400(VLV-100):PressureDrop.500')
+
+# Set the value of PIC-100 Set Point (SP) using its raw moniker
+usd.set_value_by_moniker('FlowSht.1/UnitOpObject.400(PIC-100):ExtraData.500', 250.0)</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DATypedUnit">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:AccessSimulationVariablesviaTypedUnitOperationClasses"><a name="How13"></a>How To: Access Simulation Variables via Typed Unit Operation Classes</h2>
+                                            <p>The SDK includes python modules which wrap internal UniSim Design unit operation classes, presenting available parameters/variables as easily identified properties - without having to determine the complex internal moniker identification paths.</p>
+                                            <p>Importing the <code>unisimconnect.usdops</code> module into the script allows for available unit operations - and once an instance of a required unit operation is created - properties are readily identified by means of the intellisense and auto completion facilities of an IDE such as Visual Studio Code.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Using typed unit operation classes</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+from unisimconnect.usdops import UsdValve # Make the USD Valve object available
+from unisimconnect.usdops import UsdController # Make the USD Controller object available
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+
+usd = UniSimDesign(case_path)
+
+# Get the value of VLV-100 Pressure Drop using the wrapped unit operation
+vlv = UsdValve(usd.simcase, "VLV-100")
+pd = vlv.PressureDrop
+
+# Set the value of PIC-100 Set Point (SP) using the wrapped unit operation
+con = UsdController(usd.simcase, "PIC-100")
+con.SP = 250.0</pre>
+                                                </div>
+                                            </div>
+                                            <p>Note the same principle holds for EO Unit Operations - although fewer unit operations are comprehensively covered:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Using typed operations for EO</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesignEo
+from unisimconnect.usdopseo import UsdEoCatalyticFixedBedReactor
+
+case_name = 'catbedeo.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+
+usd = UniSimDesignEo(case_path)
+
+# Get the instance of unitop CatBed-100 in sub-flowsheet EO-100 using the wrapped unit operation
+op = UsdEoCatalyticFixedBedReactor(usd.simcase, 'CatBed-100', 'EO-100')
+
+# Now get values from the op using the exposed properties
+val1 = op.Diameter
+val2 = op.PressureDrop
+val3 = op.Inlet.Pressure
+comps = op.Inlet.MoleFractions</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DADetType">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:DeterminetheTypeofaUnitOperation"><a name="How14"></a>How To: Determine the Type of a Unit Operation</h2>
+                                            <p>If you are unfamiliar with scripting UniSim Design it may not be obvious which <code>usdops</code> class represents your target equipment tag. For example, more experienced users know that the UniSim Operation valve unit operation corresponds to the SDK's <code>UsdValve</code> class, and a Flow or Pressure Controller corresponds to a <code>UsdController</code> class. Other examples may not be so obvious, however, these can be readily determined from the type of unit operation - and therefore be identified by the corresponding typed unit operation from the <code>usdops</code> package and used to interact with the variables of that unit operation. Do so by creating an instance of the generic <code>UsdOperation</code> class and then query the <code>optype</code> property as shown in the example below:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Determining the Type of a Unit Operation</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+from unisimconnect.usdops import UsdOperation
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+
+usd = UniSimDesign(case_path)
+
+# Assuming you do not know the type of V-100 use the generic UsdOperation class and query the Type property
+v100 = UsdOperation(usd.simcase, 'V-100')
+myType = v100.optype  # returns 'separator' - you now know to import UsdSeparator from usdops and use a typed unit operation</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DAgen">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:AccessSimulationVariablesviatheGenericUnitOperationClass"><a name="How16"></a>How To: Access Simulation Variables via the Generic Unit Operation Class</h2>
+                                            <p>Although it is usually more convenient to use a typed unit operation class (by importing the appropriate specific class from the <code>usdops</code> module) there may be situations where it is prefer to use the generic unit operation class <code>UsdOperation</code> from <code>usdops</code>. Employing this method involves three steps:
+                                            </p>
+                                            <ul>
+                                                <li>Initialize the class with the name of the target unit operation
+                                                </li>
+                                                <li>Have the system create a typed version of the generic unit operation by calling the <code>make_typed_op()</code> method
+                                                </li>
+                                                <li>Call <code>get_value()</code> or <code>set_value()</code> with a string representation of the target property
+                                                </li>
+                                            </ul>
+                                            <p>
+                                                <br />
+                                            </p>
+                                            <div class="table-wrap">
+                                                <table class="TableStyle-HDLSTable" style="width: 99.9862%;mc-table-style: url('../Resources/TableStyles/HDLSTable.css');" cellspacing="2">
+                                                    <colgroup> <col style="width: 99.9995%;" /> </colgroup>
+                                                    <tbody>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <th class="TableStyle-HDLSTable-BodyA-Regular-RowA" title="Background colour : Red">Warning: Failing to call <code>make_typed_op()</code> will prevent the operation from working. To translate the string representation of the parameter into an internal moniker - an internal look-up dictionary is required. As the dictionary is unique to each unit operation type - the type must be established before the parameter can be successfully decoded.</th>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                            <p>
+                                                <br />
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Using generic unit operations</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+from unisimconnect.usdops import UsdOperation
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Get the value of VLV-100 Pressure Drop using the generic unit operation and get_value()
+vlv = UsdOperation(usd.simcase, 'VLV-100')
+vlv.make_typed_op()
+val = vlv.get_value('PressureDrop')
+
+# Set the value of PIC-100 Set Point (SP) using its raw moniker
+con = UsdOperation(usd.simcase, 'PIC-100')
+con.make_typed_op()
+con.set_value('SP', 250.0)</pre>
+                                                </div>
+                                            </div>
+                                            <p>The <code>make_type_op()</code> method can also may help discover the type and therefore properties of a target unit operation:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Using make_typed_op()</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+from unisimconnect.usdops import UsdOperation
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Get the value of VLV-100 Pressure Drop using the generic unit operation and get_value()
+unknowntype = UsdOperation(usd.simcase, 'VLV-100')
+unknowntype.make_typed_op()    # If you run this code in the debugger and break after this statement 'unknowntype' will now be typed
+                               # and typing unknowntype. will cause intellisense to list all the specific properties on that unit op type
+val = unknowntype.PressureDrop # Now we can use direct properties as well as get_value('PressureDrop')</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DANonExposed">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:AccessaNon-ExposedUnitOperationVariable(EO)"><a name="How15"></a>How To: Access a Non-Exposed Unit Operation Variable (EO)
+                                            </h2>
+                                            <p>The EO unit operation (element) module <code>usdopseo</code> is currently much less complete than the standard unit operation module <code>usdops</code>. Consequently there is less IDE support via intellisense and auto-completion to discover and access available properties on the elements. However, if the name of the required property is known (via the provided API documentation) it can used in string form to operate on the variable. Fortunately the EO addressing (moniker) system is, at least as far as property names is concerned, much easier to infer than standard USD unit operations. By and large the property names for simple scalar EO element properties correspond to those displayed on the EO element details view in a running UniSim Design application. The example below illustrates how to access non-exposed properties by using their string equivalents.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Accessing non-exposed EO variables</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesignEo
+from unisimconnect.usdopseo import UsdEoOperation
+
+case_name = 'catbedeo.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesignEo(case_path)
+
+# Get the values from CatBed-100 using generic referencing
+uop = UsdEoOperation(usd.simcase, 'CatBed-100', 'EO-100')
+diameter = uop.get_value('Diameter')
+press = uop.get_value('Inlet:Fluid:Pressure')</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DAVectors">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:WorkwithNon-ScalarVariables(VectorsandMatrices)"><a name="How17"></a>How To: Work with Non-Scalar Variables (Vectors and Matrices)
+                                            </h2>
+                                            <p>Many variables exposed by standard USD or EO unit operations are non-scalar (i.e., compound arrays representing vectors and matrices). The examples below illustrate how to access and manipulate specified elements of such compound variables.</p>
+                                            <p>To get the entire vector you simply make a query to the appropriate property of a typed unit operation and treat the returned value as a list.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Vector values Returned as a list</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+from unisimconnect.usdops import UsdValve
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+vlv = UsdValve(usd.simcase, 'VLV-101')
+
+limitswitchthresholds = vlv.LimitSwitchThreshold # Returns a list if limit switches are present on the valve
+ok = len(limitswitchthresholds) == 2             # Confirm the expected list has two entries</pre>
+                                                </div>
+                                            </div>
+                                            <p>To access specific entries of an array, with the current SDK, raw properties are not currently available. Instead use the <code>get_value()</code> method - passing the required offsets as part of the string. For standard USD operations, this only works with typed unit operations - if the generic approach is used by creating the unit operation with <code>UsdOperation</code> - make sure to call the <code>make_typed_op()</code> method before trying to resolve the index references on vectors or matrices.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Type a UnitOp before accessing Vectors</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+from unisimconnect.usdops import UsdValve
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+vlv = UsdValve(usd.simcase, 'VLV-101')
+
+limitswitchthreshold1 = vlv.get_value('LimitSwitchThreshold.0') # Returns the first limit switch threshold from a typed unit operation
+
+untyped_vlv = UsdOperation(usd.simcase, 'VLV-101')
+untyped_vlv.make_typed_op() # IMPORTANT - 'type' the unit operation so that it knows how to look up and translate 'LimitSwitchThreshold'
+
+limitswitchthreshold2 = untyped_vlv.get_value('LimitSwitchThreshold.1') # Returns the second limit switch threshold from an untyped unit operation
+
+# Use either the typed or untyped approach to set a specified vector entry
+vlv.set_value('LimitSwitchThreshold.0', limitswitchthreshold1 + 5)</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DAStreams">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:WorkwithStreamData"><a name="How18"></a>How To: Work with Stream Data
+                                            </h2>
+                                            <p>The SDK provides the means to address the most significant aspects of Process and Material Streams. Depending on the amount of detailed access, stream data can be accessed in one of two ways:
+                                            </p>
+                                            <ul>
+                                                <li>For summary information similar to that displayed for a stream in the UniSim Design workbook, call the <code>get_stream()</code> method on the <code>UniSimDesign</code> class and work with the returned <code>StreamSummary</code> class.</span>
+                                                </li>
+                                                <li>For comprehensive access to stream data, work with the <code>UsdProcessStream</code> class available from the <code>usdops</code> module.</span>
+                                                </li>
+                                            </ul>
+                                            <p>Within an appropriate IDE, intellisense and auto-completion allow one to readily determine what is available. The snippets below illustrate how to access key properties and interact with the components on a stream.</span>
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Using the StreamSummary class</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Get the Stream Summary class for Stream '2' and access the pressure and temperature of the stream
+strm = usd.get_stream('2')
+press = strm.pressure
+temp  = strm.temperature
+
+# Get The Component Names and mass comp values for this stream
+names = strm.component_names
+comps = strm.components_mass_flow
+for i in range len(names):
+    print(names[i], comps[i])
+
+# Print a stream summary as a string
+stream_as_string = usd.get_stream('15').get_summary()
+print(stream_as_string)</pre>
+                                                </div>
+                                            </div>
+                                            <p>The following code snippet illustrate how to access properties on the more detailed <code>UsdProcessStream</code> class. More sophisticated operations are possible - use intellisense and auto-completion in an appropriate IDE to learn what is available.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Using the UsdProcessStream class</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+from unisimconnect.usdops import UsdProcessStream
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Use the ProcessStream class for Stream '2' and access the pressure and temperature of the stream
+strm = UsdProcessStream(usd.simcase, '2')
+press = strm.Pressure
+temp  = strm.Temperature
+
+# As a ProcessStream is a special case of a UsdOperation, this class can be used and then forced to be ProcessStream using make_typed_op()
+strm = UsdOperation(usd.simcase, '15')
+strm.make_typed_op()
+vapmass = strm.get_value('VapFracOnAMassBasis')
+blackgas = strm.get_value('GasPhaseBlackOilSubstance')</pre>
+                                                </div>
+                                            </div>
+                                            <p>In EO models a similar abstraction is provided - the <code>UsdEoPort</code> class represents the fluid connections within an EO model. Examples of the typical Inlet and Outlet connectors are detailed below</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Using the EoPort class</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesignEo
+from unisimconnect.usdopseo import UsdEoCatalyticFixedBedReactor
+
+case_name = 'catbedeo.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesignEo(case_path)
+
+# Get various values from a catbed's inlet and outlet ports
+op = UsdEoCatalyticFixedBedReactor(usd.simcase, 'CatBed-100', 'EO-100')
+comps = op.Inlet.MoleFractions
+visc = op.Inlet.Viscosity
+cp = op.Outlet.MolarCp
+cv = op.Outlet.MolarCv
+press = op.Outlet.Pressure
+
+# To access a variable with a specific unit of measure, use the get_value() method with the unit of measure as the second argument
+tempF = op.get_value('Outlet:Fluid.Temperature', 'F')</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DAPdtRead">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:ReadDatafromaProcessDataTableforBulkDataTransfer"><a name="How19"></a>How To: Read Data from a Process Data Table for Bulk Data Transfer
+                                            </h2>
+                                            <p>Process Data Tables are UniSim Design mechanisms permitting the efficient transfer of multiple values to and from a USD application. The SDK provides an abstraction permitting easy consumption of PDTs.
+                                            </p>
+                                            <p>The code examples below show how to read the names of all variables represented in an existing PDT, how to extract all values of a nominated PDT, and how to extract a subset of values.
+                                            </p>
+                                            <p>Within a Process Data Table tags are marked read-only or read/write; often separate tables are set up consisting exclusively of one type or the other. For example, in OTS applications when using PDTs to send values to external control applications and receive data, an 'MV' (Measured Variable) table consists of tags to be read from USD and sent as input to the control application, while an FCE table (Final Control Element) is used to write values from the control application back into the UniSimDesign process model. Appropriate methods <code>get_all_read_tags()</code> and <code>get_all_write_tags()</code> are available on the ProcessDataTable API wrapper class to access the variable types.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Determine the tag names present in a PDT</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Access a pre-existing PDT by requesting by name
+pdt = usd.get_pdt('MV TABLE')
+
+# Extract all the read_tags from the table
+taginfo = pdt.get_all_read_tags()
+
+# Now iterate through the returned list of lists to extract the info
+for i in range len(taginfo):
+    name, value, unit, _ = taginfo[i]
+    print(f'Name {name} {value} {unit}')</pre>
+                                                </div>
+                                            </div>
+                                            <p>Reading the entire collection of variables within a PDT is not necessary. Once the contents of a table are established, selectively request desired tags:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Determine the tag names present in a PDT</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Access a pre-existing PDT by requesting by name
+pdt = usd.get_pdt('MV TABLE')
+
+# Extract all the read_tags from the table
+taginfo = pdt.get_all_read_tags()
+
+# Now iterate through the returned list of lists and set up a request list - every fourth entry
+request_collection = {}
+for i in range len(taginfo):
+    if (i % 4 == 0):
+        name, _, _, _ = taginfo[i]
+        request_collection[name] = i
+
+# Now just grab info from the reduced list
+selected_tags = pdt.get_values(request_collection)
+
+# And unravel the returned lists to print out results
+for i in range len(selected_tags):
+    name, value, unit, _ = selected_tags[i]
+    print(f'Name {name} {value} {unit}')</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DAWritePdt">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:WriteDatatoaProcessDataTableforBulkDataTransfer"><a name="How20"></a>How To: Write Data to a Process Data Table for Bulk Data Transfer
+                                            </h2>
+                                            <p>Process Data Tables are UniSim Design mechanisms permitting the efficient transfer of multiple values to and from a USD application. The SDK provides an abstraction permitting easy consumption of PDTs.
+                                            </p>
+                                            <p>The code examples below show how to read the write data of all variables represented in an existing PDT, and how to write a subset of values.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Write values to a PDT</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Access a pre-existing PDT by requesting by name
+pdt = usd.get_pdt('FCE TABLE')
+
+# Extract all the read_tags from the table
+taginfo = pdt.get_all_write_tags()
+
+# Now iterate through the returned list of lists and set up a request list - for every fourth entry increase the existing value by 0.2
+request_collection = {}
+for i in range len(taginfo):
+    if (i % 4 == 0):
+        name, value, unit, _ = taginfo[i]
+        request_collection[name] = [i, value + 0.2, unit]
+
+# Now just grab info from the reduced list
+selected_tags = pdt.set_values(request_collection)
+
+# And get the updated values just to confirm everything went OK
+selected_tags = pdt.get_values(request_collection) # Unused fields will be ignored.
+
+# And unravel the returned lists to print out results
+for i in range len(selected_tags):
+    name, value, unit, _ = selected_tags[i]
+    print(f'Name {name} {value} {unit}')</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DAPdtEdit">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Create,Remove,PopulateandModifyProcessDataTables"><a name="How21"></a>How To: Create, Remove, Populate and Modify Process Data Tables</h2>
+                                            <p>Although the working UniSim Design model may already have Process Data Tables suitably defined, there may be occasions where it is necessary to directly specify the tables. This section discusses the programmatic approaches to these tasks which can be performed dynamically as part of a script execution or simply used as a convenient means to set up a UniSim Design Case Process Data Tables without manually performing the tasks within the USD UI.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Add a new Process Data Table</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Create a PDT by supplying the required name
+newpdt = usd.add_pdt('ReadTable')</pre>
+                                                </div>
+                                            </div>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Remove a Process Data Table</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Remove a PDT by supplying the required name
+usd.remove_pdt('WriteTable')</pre>
+                                                </div>
+                                            </div>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Add a new variable to a Process Data Table</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Access a pre-existing PDT by requesting by name
+pdt = usd.get_pdt('ReadTable')
+
+# Simplest approach is to use the make_tag_info() method to create the data structure needed for add_variable()
+# Here we supply only the tag.parameter, and optionally supply the required unit, a description and the name of any mapped tag from an external application
+tag_info = pdt.make_tag_info('VLV-100.PressureDrop')
+
+# Now use the returned tag_info dictionary to add the entry, along with the required mode (read or read_write) and whether we suspend internal updates to the PDT
+# as a result of calculation changes within the model. (Passing True ensures the only changes in the PDT are as a result of an external write)
+pdt.add_variable(tag_info, 'read', False)
+
+# Alternatively, this can be done the hard way if all the required information is available (make_tag_info() is preferred as it gets the moniker)
+taginfo2 = {'tag': 'VLV-101.PressureDrop',
+            'moniker': 'FlowSht.1/UnitOpObject.400(VLV-101):PressureDrop.500',
+            'unit': 'kPa',
+            'external_tag': 'NoDcsTag',
+            'description': 'Total Delta P'}
+
+pdt.add_variable(tag_info2, 'read_write', False)</pre>
+                                                </div>
+                                            </div>
+                                            <p>The most convenient way to specify many variables for PDT inclusion is by defining a csv (comma separated variable) file and using that in the <code>populate_from_csv()</code> method call:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Populate a new Process Data Table via a csv file</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Create a new pdt
+newpdt = usd.add_pdt('ReadTable')
+
+# And pass a csv specification file to populate the pdt with multiple variables
+csv_name = 'pdtdata.csv'
+csv_path = os.path.abspath(f'samples\\{csv_name}')
+
+newpdt.populate_from_csv(csv_path, 'read', False)
+
+tags = newpdt.get_all_read_tags()</pre>
+                                                </div>
+                                            </div>
+                                            <p>The csv file format must contain four columns, with the headers exactly as defined below:</p>
+                                            <ul>
+                                                <li><strong>Name</strong> - Name of the required variable in tag.parameter format</li>
+                                                <li><strong>Unit</strong> - Required Unit of Measure - may be left blank - default display unit of measure will be used in the PDT</li>
+                                                <li><strong>Description</strong> - Any description to clarify the purpose of the variable</li>
+                                                <li><strong>External</strong> - When using PDTs to exchange data between USD and an external model or process it is sometimes convenient to note the name of the external tag mapped to the USD tag.parameter. This can be left blank if not required</li>
+                                            </ul>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Example csv file for PDT population</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">Name,Unit,Description,External
+VLV-100.PressureDrop,kPa,Delta P Drop,None
+VLV-101.PressureDrop,kPa,Delta P Drop,None</pre>
+                                                </div>
+                                            </div>
+                                            <p>To work at a lower level of abstraction, the following approaches can be used:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Populate a new Process Data Table</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Create a new pdt
+newpdt = usd.add_pdt('ReadTable')
+
+# Create a couple of dictionaries to encapsulate the required pd variable info
+taginfo1 = {'tag': 'VLV-100.PressureDrop',
+            'moniker': 'FlowSht.1/UnitOpObject.400(VLV-100):PressureDrop.500',
+            'unit': 'kPa',
+            'external_tag': 'NoDcsTag',
+            'description': 'Total Delta P'}
+
+taginfo2 = {'tag': 'VLV-101.PressureDrop',
+            'moniker': 'FlowSht.1/UnitOpObject.400(VLV-101):PressureDrop.500',
+            'unit': 'kPa',
+            'external_tag': 'NoDcsTag',
+            'description': 'Total Delta P'}
+
+# Put the dictionaries into the list using the add_variables() method
+newpdt.add_variables([taginfo1, taginfo2], 'read', False)
+
+# Could make life a little simpler by using the make_tag_info() convenience method
+taginfo1 = newpdt.make_tag_info('PIC-100.SP')
+taginfo2 = newpdt.make_tag_info('PIC-102.SP')
+taginfo3 = newpdt.make_tag_info('PIC-104.PV')
+taginfo4 = newpdt.make_tag_info('PIC-106.PV')
+taglist = [taginfo1, taginfo2 ,taginfo3 ,taginfo4]
+
+newpdt.add_variables(taglist, 'read', False)</pre>
+                                                </div>
+                                            </div>
+                                            <p>Removing variables from Process Data Tables is a less common activity. Nevertheless the API provides a means to do so:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Remove a Variable from a Process Data Table</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Get existing pdt
+pdt = usd.get_pdt('ReadTable')
+
+# Remove a PDT variable by supplying its' full moniker
+pdt.remove_variable('FlowSht.1/UnitOpObject.400(VLV-100):PressureDrop.500')
+
+# Monikers are nasty. You probably won't know what it is. Try this approach:
+taginfo = pdt.make_tag_info('VLV-101.PressureDrop')
+pdt.remove_variable(taginfo['moniker'])</pre>
+                                                </div>
+                                            </div>
+                                            <p>
+                                            </p>
+                                            <h2 id="HowTo(Python)-HowTo:UseaCSVFiletodefineVariables/ValuestobePushedandPulledfromaCase"><a name="How22"></a>How To: Use a CSV File to define Variables/Values to be Pushed and Pulled from a Case
+                                            </h2>
+                                            <p>Although Process Data tables see (<a class="createlink" href="https://confluence.honeywell.com/pages/createpage.action?spaceKey=CUSD&amp;title=DAPdtRead&amp;linkCreation=true&amp;fromPageId=550473600">Reading PDT Tables</a> and <a href="#HowTo(Python)-DAWritePdt">Writing to PDT tables</a>) are useful and efficient when dealing with bulk data transfer - they do require some overhead on the part of the user to configure correctly. Sometimes a quicker and simpler route is needed. The SDK supports a simple file definition convention allowing the specification of variables in a model for value getting and setting.
+                                            </p>
+                                            <p>Define requirements in a csv (comma separated variable) file, according to the following conventions:
+                                            </p>
+                                            <ul>
+                                                <li>The first column represents the variable (tag.parameter) you wish to read or write. The column header must be <strong>Name</strong>
+                                                </li>
+                                                <li>The second column represents how the variable should be treated. The column header must be <strong>Type</strong>. Possible values are <em>OUTPUT</em>, <em>MODEL</em> or <em>CALC</em> (implying variables whose values to read) and <em>INPUT</em>, <em>MEAS</em> or <em>CONST</em> for those to write
+                                                </li>
+                                                <li>The third column represents a unit of measure to use in the read or write operation of the target variable. The column header must be <strong>Unit</strong>
+                                                </li>
+                                                <li>The fourth column must be a nominated value. This is mainly used for variables whose value to set but might also be used to compare received values. The column header must be <strong>DataSet1</strong>
+                                                </li>
+                                                <li>Subsequent columns are optional. If present, they are value lists as per DataSet1. They should be named <strong>DataSet2</strong>, <strong>DataSet3</strong>, <strong>DataSet4</strong>, etc.
+                                                </li>
+                                            </ul>
+                                            <p>The following code snippets demonstrate the use of the <code>UniSimDesign</code> class's <code>read_csv()</code>, <code>get_csv_output_data()</code> and <code>set_csv_output_data()</code> methods.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Use a csv file to specify values to read</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+csv_name = 'test-usd.csv'
+csv_path = os.path.abspath(f'samples\\{csv_name}')
+
+# CSV file takes the form ('#' comment delimiters not included):
+# Name,Type,Units,DataSet1
+# CatBed-100.Diameter,OUTPUT,m,0.1
+# CatBed-100.Length,OUTPUT,m,2
+# CatBed-100.PressureDrop,OUTPUT,kPa,0
+# CatBed-100.EnvironmentTemperature,OUTPUT,C,52
+# CatBed-100.Inlet:Fluid.Temperature,INPUT,C,468
+# CatBed-100.Inlet:Fluid.Pressure,INPUT,kPa,102
+
+# Read the CSV file
+usd.read_csv(csv_path)
+
+# Get all the outputs as a list of values
+outputs = usd.get_csv_output_data()</pre>
+                                                </div>
+                                            </div>
+                                            <p>To use the values specified within a data set of a csv file use the <code>UniSimDesign</code> class <code>set_csv_output_data()</code> method</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Use a csv file to specify values to write</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+csv_name = 'test-usd.csv'
+csv_path = os.path.abspath(f'samples\\{csv_name}')
+
+# Read the CSV file
+usd.read_csv(csv_path)
+
+# Set all the outputs as a list of values
+outputs = usd.set_csv_output_data('Dataset1')</pre>
+                                                </div>
+                                            </div>
+                                            <h1 id="HowTo(Python)-WorkingwithSteadyStateCases">Working with Steady State Cases</h1>
+                                            <h2 id="HowTo(Python)-SSsolving">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Determineifacaseiscurrentlysolving"><a name="How23"></a>How To: Determine if a case is currently solving</h2>
+                                            <p>When working with Steady State simulations you often want to wait until a solution has been calculated before injecting new values or extracting results from the simulation. The <code>UniSimDesign</code> class <code>is_solving()</code> method returns the current status.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Determine if simulation is busy solving</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Don't do anything until the case has finished solving after load
+while usd.is_solving():
+    time.sleep(1)
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-SShold">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:PreventaCasefromSolving"><a name="How25"></a>How To: Prevent a Case from Solving</h2>
+                                            <p>When working with Steady State simulations, a number of specification adjustments may be needed, and once complete only then the solver should be triggered - rather than it automatically recalculating when each change is detected. Use the <code>UniSimDesign</code> class <code>solve_hold()</code> method or set the <code>can_solve</code> property false to hold the solver and prevent any recalculation until instructed to do so. This is the programmatic equivalent of clicking the red traffic light in the USD user interface.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Disable the Solver</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+...
+
+# Disable the solver so a series of changes can be made without triggering the solver at each change
+usd.solve_hold() # could also use: usd.can_solve = False
+
+sg = usd.get_stream('SOUR GAS')
+sg.temperature = 45
+sg.pressure = 500
+
+# After making changes, solve flowsheet
+usd.solve() # could also use: usd.can_solve = True, but solve() with probe for is_solving() before returning
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-SSsolve">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:ForceaCasetoSolve"><a name="How26"></a>How To: Force a Case to Solve</h2>
+                                            <p>If the UniSim Design solver is disabled then, once finished with any modifications, activate the solver again. Use the <code>UniSimDesign</code> class <code>solve()</code>method or set the <code>can_solve</code> property to True. This is the equivalent of clicking the green traffic light in the UniSim Design user interface.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Enable the Solver</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+...
+
+# Somewhere in the code you've set the solver to hold ...
+# Now let's turn the solver back on
+
+usd.can_solve = True # could also use usd.solve()
+
+# Best to wait until the solver has finished before doing anything else ...
+while usd.is_solving():
+    time.sleep(1)
+
+# Now we can carry on ...
+</pre>
+                                                </div>
+                                            </div>
+                                            <p>
+                                            </p>
+                                            <h2 id="HowTo(Python)-HowTo:AccesstheOptimizer"><a name="How27"></a>How To: Access the Optimizer</h2>
+                                            <p>The SDK provides the means to access the Optimizer often used in Steady State cases. Access it by referencing the <code>optimizer</code> property of the <code>UniSimDesign </code>class.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Access the Optimzer</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'r-13optdox.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+opt = usd.optimizer
+...</pre>
+                                                </div>
+                                            </div>
+                                            <p>
+                                            </p>
+                                            <h2 id="HowTo(Python)-HowTo:SettheOptimizerEngine"><a name="How28"></a>How To: Set the Optimizer Engine</h2>
+                                            <p><code>UniSimDesign</code> offers two Optimizer Engine types:</p>
+                                            <ul>
+                                                <li>Nova</li>
+                                                <li>Honeywell</li>
+                                            </ul>
+                                            <p>Use the <code>set_engine()</code> method of the <code>Optimizer</code> class to select the required engine.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Set the Optimizer Engine</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'r-13optdox.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+opt = usd.optimizer
+
+# Set the engine type to Nova
+opt.set_engine('Nova')
+
+# Or set the engine type to Honeywell
+opt.set_engine('Honeywell')
+...</pre>
+                                                </div>
+                                            </div>
+                                            <p>
+                                            </p>
+                                            <h2 id="HowTo(Python)-HowTo:ExecutetheOptimizer"><a name="How29"></a>How To: Execute the Optimizer</h2>
+                                            <p>Start the Optimizer by calling the <code>execute()</code> method of the <code>Optimizer</code> class.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Execute the Optimizer</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'r-13optdox.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+opt = usd.optimizer
+opt.set_engine('Nova')
+
+# Start execution
+opt.execute()
+...</pre>
+                                                </div>
+                                            </div>
+                                            <p>
+                                            </p>
+                                            <h2 id="HowTo(Python)-HowTo:StoptheOptimizer"><a name="How30"></a>How To: Stop the Optimizer</h2>
+                                            <p>Halt a running Optimizer by calling the <code>stop()</code> method of the <code>Optimizer</code>class.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Stop the Optimizer from executing</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'r-13optdox.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+opt = usd.optimizer
+opt.set_engine('Nova')
+opt.execute()
+
+# Stop if execution taking longer than 25 secs
+while count &lt; 25:
+    if opt.is_running():
+        time.sleep(0.2)
+        count += 0.2
+    else:
+        break
+
+if opt.is_running():
+    opt.stop()
+...</pre>
+                                                </div>
+                                            </div>
+                                            <p>
+                                            </p>
+                                            <h2 id="HowTo(Python)-HowTo:DetermineiftheOptimizerisExecuting"><a name="How31"></a>How To: Determine if the Optimizer is Executing</h2>
+                                            <p>Determine if the Optimizer is in mid-calculation by calling the <code>is_running()</code> method of the <code>Optimizer</code> class. The method returns <code>True</code> if running and <code>False</code> if not.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Determine if Optimizer is active</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'r-13optdox.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+opt = usd.optimizer
+opt.set_engine('Nova')
+opt.execute()
+
+# Don't do anything until the Optimizer has completed
+while (opt.is_running()):
+    time.sleep(0.2)
+
+# Optimizer finished - do more stuff
+</pre>
+                                                </div>
+                                            </div>
+                                            <p>
+                                            </p>
+                                            <h2 id="HowTo(Python)-HowTo:ObtaintheOptimizerStatus"><a name="How32"></a>How To: Obtain the Optimizer Status</h2>
+                                            <p>Determine the status of the Optimizer by calling the <code>status()</code> method of the <code>Optimizer</code>class. The method returns a string describing the current status. Possible return values include:</p>
+                                            <ul>
+                                                <li>OK</li>
+                                                <li>Impossible</li>
+                                                <li>No variables</li>
+                                                <li>Step convergence</li>
+                                                <li>Cost convergence</li>
+                                                <li>Flat</li>
+                                                <li>Gradient convergence</li>
+                                                <li>Globally infeasible</li>
+                                                <li>Infeasible</li>
+                                                <li>Unbounded</li>
+                                                <li>Time out</li>
+                                                <li>Not run</li>
+                                                <li>Stopped</li>
+                                                <li>Relaxed OK</li>
+                                                <li>No constraints</li>
+                                                <li>Error</li>
+                                            </ul>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Get the Optimizer Status</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'r-13optdox.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+opt = usd.optimizer
+opt.set_engine('Nova')
+opt.execute()
+
+while (opt.is_running()):
+    time.sleep(0.2)
+
+# Print out the status
+print(f'Optimizer Status: {opt.status()}')
+...</pre>
+                                                </div>
+                                            </div>
+                                            <h1 id="HowTo(Python)-WorkingwithDynamicCases">Working with Dynamic Cases</h1>
+                                            <h2 id="HowTo(Python)-DYrunHowTo:Unfreeze(Run)theSimulation"><a name="How33"></a>How To: Unfreeze (Run) the Simulation</h2>
+                                            <p>Dynamic Simulation cases are configured so to only integrate on demand. Interact with the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property to unfreeze the simulation and initiate the integrator.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Unfreeze the simulation</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+usd.simcase.integrator.run()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DYpause">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Freeze(Pause)theSimulation"><a name="How34"></a>How To: Freeze (Pause) the Simulation</h2>
+                                            <p>To stop integration and freeze the simulation to observe its state at different time points, the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property is used.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Freeze the simulation</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+usd.simcase.integrator.run()
+
+time.sleep(2) # let the simulation rack up 2 seconds of wall-clock time
+usd.simcase.integrator.freeze()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DYrt">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Runthesimulationatrealtime"><a name="How35"></a>How To: Run the simulation at real time</h2>
+                                            <p>To observe the simulation operating in (approximate) real time rather than executing in a manner constrained only by available CPU, interact with the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property to instruct the simulator to execute in real time.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Run the simulation Real Time</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+usd.simcase.integrator.set_real_time(True) # when run() is called it's in real time
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DYaccelerate">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Runthesimulationfaster/slowerthanrealtime"><a name="How36"></a>How To: Run the simulation faster/slower than real time</h2>
+                                            <p>To vary the speed at which the simulation occurs, possibly for easier visualization, interact with the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property to change execution time relative to real time.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Change the Real Time factor</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+usd.simcase.integrator.set_real_time(True) # ensure first we are running real time
+usd.simcase.integrator.set_speed(2)        # run twice as fast as real time, to use halve speed use 0.5 etc.
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DYrunfastas">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Runthesimulationasfastaspossible"><a name="How37"></a>How To: Run the simulation as fast as possible</h2>
+                                            <p>To simulate and observe how a process operates over a long period without waiting for that amount of time to pass in real time, use the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property to remove any time constraints.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Unconstrained Simulation Speed</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+usd.simcase.integrator.set_real_time(False)
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DYsetstep">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Settheexecutionsteptime"><a name="How38"></a>How To: Set the integrator step size</h2>
+                                            <p>To set the numerical integration step size, use the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property to modify the default step size of the case.</span>
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Set the Simulation Step Size</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+usd.simcase.integrator.set_step_size(1.0) # change from default of 0.5
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DYstep">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Stepthesimulationonce"><a name="How39"></a>How To: Step the simulation once</h2>
+                                            <p>To execute a single step and observe variable values, interact with the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property to execute a single step.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Step the simulation</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Take 10 steps with default 0.5 step size - this is equal to 5 secs simulation time
+for i in range 10:
+    usd.simcase.integrator.step()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DYstepMulti">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Stepthesimulationmultipletimes"><a name="How40"></a>How To: Step the simulation multiple times</h2>
+                                            <p>To execute a multiple integration steps, interact with the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property to specify how many steps to execute.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Step Multiple Times</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Set the number of steps to execute
+usd.simcase.integrator.set_multiple_step_count(10)
+
+# Now execute them
+usd.simcase.integrator.step_multiple()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DYrunfor">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Runthesimulationforadefinedperiod"><a name="How41"></a>How To: Run the simulation for a defined period
+                                            </h2>
+                                            <p>To execute a dynamic simulation for a prescribed time period then freeze and observe any changes, interact with the <code>integrator</code> class of the <code>UniSimDesign</code><code>simcase</code> property to specify how many seconds to execute via the set_<code>run_timespan()</code> method. To ensure the simulation has stopped executing and the integrator is now holding - use the <code>runwait()</code> method of the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Run the Simulation for a Defined Time Period</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Set how long we want to run for (in simulation seconds)
+usd.simcase.integrator.set_run_timespan(60)
+
+# Now run - we'll automatically freeze once 60 simulation seconds have elapsed -  until then this is a blocking call
+usd.simcase.integrator.runwait()
+</pre>
+                                                </div>
+                                            </div>
+                                            <p>When running dynamic simulations, their is often the need to extract data at regular intervals to monitor the progress, or inject variable specification data to change the simulation course.</p>
+                                            <p>The code fragment below shows how to arrange for the simulation to be run continuously, but in bursts so that any required data exchange can be performed after specified time intervals.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Run the Simulation at regular intervals</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os, time
+from unisimconnect.usdapi import UniSimDesign
+
+def run_sim(usd:UniSimDesign, run_time:float):
+    tic = time.perf_counter()
+    integrator = usd.simcase.integrator
+    integrator.set_run_timespan(run_time)
+    integrator.runwait()
+
+    # Now do other stuff of interest
+    simtime = integrator.get_time()
+    simtime = time.strftime("%H:%M:%S", time.gmtime(simtime))
+    # Get current wall clock time
+    wallclocktime = time.strftime("%H:%M:%S")
+    # Print latest and greatest news
+    print(f'\nClock Time {wallclocktime} Sim Time: {simtime}: after {run_time} simulation secs)
+
+    # Here we could suck in new values via process data tables of some other exchange mechanism
+    # and transfer them into the model or extract values to be relayed elsewhere
+
+    # Now figure out how long these calls to the simulation took and subtract that from the simulation time executed
+    # Then sleep that long so we effectively execute every run_time wall clock seconds
+    toc = time.perf_counter()
+    sim_call_time = toc - tic
+    sleep_time = run_time - sim_call_time
+    print(f'Simulation calls took {sim_call_time:0.4f} seconds, Sleeping {sleep_time:0.4f} seconds to align with wall clock time')
+    time.sleep(sleep_time)
+
+if __name__ == '__main__':
+    case_name = 'comploop.usc'
+    case_path = os.path.abspath(f'samples\\{case_name}')
+    usd = UniSimDesign(case_path)
+
+    time_to_run = 180000  # 10 hours in seconds
+
+    while time_to_run &gt; 0: # Now run for the next 10 hours, executing and exchanging data every 5 minutes
+        run_sim(usd, 300)
+        time_to_run -= 300
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-DYgettime">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Obtainthesimulationtime"><a name="How42"></a>How To: Obtain the simulation time
+                                            </h2>
+                                            <p>To obtain the current simulation time, interact with the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property to find out the current simulation time.</span>
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Get Simulation Time</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Get current simulation time (in seconds)
+sim_secs = usd.simcase.integrator.get_time()
+</pre>
+                                                </div>
+                                            </div>
+                                            <p>
+                                            </p>
+                                            <h2 id="HowTo(Python)-HowTo:Changethesimulationtime"><a name="How43"></a>How To: Change the simulation time
+                                            </h2>
+                                            <p>To change or reset the current (starting) simulation time, interact with the <code>integrator</code> class of the <code>UniSimDesign</code> <code>simcase</code> property to specify the simulation time.</span>
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Set Simulation Time</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Reset the current simulation time to 0
+usd.simcase.integrator.set_time(0)
+</pre>
+                                                </div>
+                                            </div>
+                                            <h1 id="HowTo(Python)-WorkingwithPlotsinDynamicCases">Working with Plots in Dynamic Cases</h1>
+                                            <p>Plots configured in the target UniSim Design case can be queried and reproduced by applications utilizing the UniSim API. The API offers an abstraction of the UniSim Design plot by means of the <code>StripChart</code> class, which offers access to:</p>
+                                            <ul>
+                                                <li>The names of each of the tags included in the plot</li>
+                                                <li>The unit of measure associated with each tag in the class</li>
+                                                <li>Access to the raw history of each tag</li>
+                                                <li>A means to specify the size and therefore the length of the history for each tag in the plot</li>
+                                                <li>Maintenance of values sampled at different intervals for each tag in the class; for example, given 1000 points sampled at 1, 5, and 10 second intervals</li>
+                                                <li>A means to scale the values of each tag into a range 0 - 100 so that they may all be represented on the same chart, via a specified minimum and maximum tag value</li>
+                                            </ul>
+                                            <h2 id="HowTo(Python)-HowTo:Findoutavailableplotsfromcase"><a name="How44"></a>How To: Find out available plots from case</h2>
+                                            <p>The API does not currently allow you to define, configure and add new plots to a UniSimDesign case. However, access to existing plot configurations is permitted. The code snippet below illustrates how to query the names of existing plots in a target case and how to subsequently initialize the appropriate class through which to access the plot data. To find out the names of the available strip charts use the <code>get_stripchart_names()</code> method of the <code>UnSimDesign</code> class. Create an encapsulation of the plot by using the <code>StripChart</code>class.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Query for Plot names</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign, StripChart
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Get list of strings containing the names of the plots configured in case
+plot_names = usd.get_stripchart_names()
+
+# Create chart object from first entry in list
+chart = StripChart(usd.simcase, plot_names[0])
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:Determineavailablevariables,unitsandcurrentvaluesofplot"><a name="How45"></a>How To: Determine available variables, units and current values of plot</h2>
+                                            <p>A list of strings representing the tag names included in the plot and a list of associated units (in an order corresponding to that given by the tag name list) can be obtained using the <code>get_tags()</code> and <code>get_units()</code> respectively of the <code>StripChart</code> class.</p>
+                                            <p>More useful, however, may be to access the <code>tag_info</code> collection which contains the name, unit, available history at different sample rates and the last known value of the tag. Examples are presented in the fragment below.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Get Variable information</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign, StripChart
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+plot_names = usd.get_stripchart_names()
+chart = StripChart(usd.simcase, plot_names[0])
+
+tags = chart.get_tags()    # Get a list of tag names
+units = chart.get_units()  # Get a list of units associated with the tags
+vals = chart.get_history() # Get a list of lists representing the available history of each tag
+
+# Print out the tag name, the associated unit of measure and every 200th value in the 1000 value buffer
+for idx, tag in enumerate(tags):
+    print(f'{tag} {units[idx]} {vals[idx][::200]}')
+
+# Do something similar to above using the Tag_Info class - just print the current (last) known value
+tags = chart.tag_info
+for tag in tags:
+    print(f'{tag.name} {tag.unit} {tag.current}')
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:GetPlotHistory"><a name="How46"></a>How To: Get Plot History</h2>
+                                            <p>Use the <code>get_history()</code> method of the <code>StripChart</code> class to obtain the values associated with each tag specified in the chart. The result is returned as a list of lists of floats, each value list returned corresponding to the order in which the tag names are specified. <code>Get_history()</code> returns the raw data associated with the chart as retained by the corresponding USD plot. If access to the data arranged according to a different sampling interval (timebase) is needed, use the <code>TagInfo</code> property of the <code>StripChart</code>. Refer to the <code>update()</code> method detailed below to do that. The number of points returned is governed by the maximum number of points specified to be stored, and the maximum number of points configured and available from UniSim Design.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Get raw history information</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign, StripChart
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+plot_names = usd.get_stripchart_names()
+chart = StripChart(usd.simcase, plot_names[0])
+tags = chart.get_tags()
+units = chart.get_units()
+
+# Get a list of lists representing the available history of each tag, order of values matches order of tags and units
+vals = chart.get_history()
+
+# Print out the tag name, the associated unit of measure and the last 10 values of each tag
+for idx, tag in enumerate(tags):
+    print(f'{tag} {units[idx]} {vals[idx][-10:]}')
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:GetPlotUpdates"><a name="How47"></a>How To: Get Plot Updates</h2>
+                                            <p>When running in dynamic mode, the plot history needs to be updated as time progresses in order to observe any direction of change. The <code>update()</code> method of the <code>StripChart</code> class modifies the list of available values by including those values made available since the previous request. If the maximum buffer size has been reached then an equivalent number of the oldest values are removed to make way for the newest values. <code>update()</code> calls methods on the <code>StripChart</code> superclass to obtain the values. The data collections associated with the timebase for each tag variable in the chart are updated. Usually a call to <code>update()</code> would follow with calls to <code>get_values()</code> or <code>get_scaled_values()</code> to obtain the history of the tags for a specified sampling interval.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Get updated history information</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign, StripChart
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+plot_names = usd.get_stripchart_names()
+chart = StripChart(usd.simcase, plot_names[0])
+
+# Query to find out what the sampling rates automatically assigned by the system. (Based on the corresponding USD sampling interval for chart)
+intervals = chart.intervals     # Get the default assigned intervals.  Depends on USD sample rate. 
+                                # e.g., &lt; 0.5 intervals are 1, 5, 10 secs. Default USD 20 sec plot sample returns 20, 60, 120 secs
+most_frequent = intervals[0]    # Smallest sample interval is first in returned list
+least_frequent = intervals[-1]  # Largest sample interval is last in returned list &#160;# Record the most frequent and least frequent intervals by taking the first and last
+
+# Set to real time and set multiple step count to one minute of simulation (assume delta is 0.5)
+stepsize = usd.simcase.integrator.get_step_size()
+target = int (60 / stepsize)
+usd.simcase.integrator.set_multiple_step_count(target)
+
+# Go into a loop for 10 mins of simulation. Every 60 seconds print out the latest raw and scaled values for each tag at the shortest and longest sampling interval
+for x in range(10):
+    usd.simcase.integrator.step_multiple()
+    chart.update()
+    secs = usd.simcase.integrator.get_time()
+    print(f'Simulation Time: {secs}')
+
+    # Get the latest values
+    mf_raw_vals = chart.get_values(most_frequent)
+    lf_raw_vals = chart.get_values(least_frequent)
+    mf_scaled_vals = chart.get_scaled_values(most_frequent)
+    lf_scaled_vals = chart.get_scaled_values(least_frequent)
+
+    tags = chart.tag_info
+    for idx, tag in enumerate(tags):
+        print(f'{tag.name} {tag.unit} Last 5 most frequently sampled raw values {mf_raw_vals[idx][-5:]}') # Could also use tag.timebases[0]
+        print(f'{tag.name} {tag.unit} Last 5 least frequently sampled raw values {lf_raw_vals[idx][-5:]}') # Could also use tag.timebases[-1]
+        print(f'{tag.name} {tag.unit} Last 5 most frequently sampled scaled values {mf_scaled_vals[idx][-5:]}')
+        print(f'{tag.name} {tag.unit} Last 5 least frequently sampled scaled values {mf_scaled_vals[idx][-5:]}')
+</pre>
+                                                </div>
+                                            </div>
+                                            <h1 id="HowTo(Python)-WorkingwiththeSimulationBasisManager">Working with the Simulation Basis Manager</h1>
+                                            <h2 id="HowTo(Python)-HowTo:AccesstheBasisManager"><a name="How48"></a>How To: Access the Basis Manager</h2>
+                                            <p>In order to interact with any element of the Simulation Basis Manager you first have to access the Simulation Basis Manager itself. Use the <code>basis_manager</code> property from the <code>simcase</code> property of your initialized <code>UniSimDesign</code> class to obtain an instance of the <code>BasisManager</code> class.</p>
+                                            <p>Before performing any actions on the Simulation Basis Manager, first indicate activity by calling the <code>start_basis_change()</code> method and concluding your tasks with the <code>end_basis_change()</code> method.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Access the Basis Manager</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# Access the Basis Manager
+bm = usd.simcase.basis_manager
+
+# Flag starting basis manager interactions
+bm.start_basis_change()
+
+# Perform interactions ...
+
+# Flag finished with basis manager interactions
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:AccessFluidPackages"><a name="How49"></a>How To: Access Fluid Packages</h2>
+                                            <p>To access the Fluid Packages associated with a simulation case, obtain a dictionary (keyed by the available fluid package names) and use that to interact with the required package. The <code>BasisManager</code> class method <code>get_fluid_packages()</code> is used for this purpose.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Access Available Fluid Packages</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+# Get the dictionary of available fluid packages
+fps = bm.get_fluid_packages()
+
+# Obtain an instance of class FluidPackage 'water'
+water_fp = fps['water']
+
+# Do stuff with the fluid package, set/interact with property package, component list etc....
+# ...
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:CreateFluidPackages"><a name="How50"></a>How To: Create Fluid Packages</h2>
+                                            <p>To add a new fluid package to the target simulation case, use the <code>add_fluid_package()</code> method from the <code>BasisManager</code> class, supplying the name of the Fluid Package you wish to create, and the Properties Package you wish to associate with it. Properties Packages are discussed more fully in the appropriate sections. Use the <a href="#HowTo(Python)-PropsTab">Property Package Table</a> to learn about supported Property Packages and how to refer to them.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Create Fluid Package</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+# Create a new Fluid Package using the Peng-Robinson Property Package
+bm.add_fluid_package('new-fp', 'PengRob')
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:AccessComponentLists"><a name="How51"></a>How To: Access Component Lists</h2>
+                                            <p>To access the names of the Component List collections available from a UniSim Design case you use the <code>get_component_lists()</code> method from the <code>BasisManager</code> class. Once the names are obtained, access the components of the lists by using the Component List name.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Access Component Lists</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+# Access the names of the current component lists
+comp_lists = bm.get_componenet_lists() # Get a list of the component list names
+
+# validate they are what is expected
+expected = ['Master Component List', 'feed', 'water', 'Component List - 1']
+
+if comp_lists == expected:
+    pass
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:CreateComponentLists"><a name="How52"></a>How To: Create Component Lists</h2>
+                                            <p>To add a new component list to a UniSim Design case, as a precursor to populating it with your selected component slate, use the <code>add_component_list()</code> method of the <code>BasisManager</code> class.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Add a new Component List</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+# Add a new component list
+bm.add_component_list('test component list')
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:AddComponentstoaComponentList"><a name="How53"></a>How To: Add Components to a Component List</h2>
+                                            <p>To add components to an existing populated or empty component list,  use the <code>add_components()</code> method from the <code>BasisManager</code> class. Pass the name of the component List to modify, together with a list of required component names.</p>
+                                            <p>When adding components, use the component name displayed in the Simulation Name field available in the UniSim Design UI under the master component list for the component package.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Add Components to a Component List</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+bm.add_component_list('test component list')
+
+# Add components to the Component List
+bm.add_components('test component list', ['CO2','Methane'])
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:RemoveComponentsfromaComponentList"><a name="How54"></a>How To: Remove Components from a Component List</h2>
+                                            <p>To remove components from an existing component list, use the <code>remove_components()</code> method from the <code>BasisManager</code> class. Pass the name of the component List to modify, together with a list of component names no longer required.</p>
+                                            <p>When removing components, use the component name displayed in the Simulation Name field available in the UniSim Design UI under the master component list for the component package.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Remove Components from a Component List</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+# Modify a Component List by removing components
+bm.remove_components('test component list', ['CO2','Methane'])
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:AccesstheComponentListofaFluidPackage"><a name="How55"></a>How To: Access the Component List of a Fluid Package</h2>
+                                            <p>To access the Component List associated with a nominated Fluid Package use the <code>get_component_list()</code> method of the target <code>FluidPackage</code> class.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Get the Component List of a Fluid Package</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+# Get the collection of available fluid package names
+fluid_packages = bm.get_fluid_packages()
+fp = fluid_packages['column']
+
+complistname = fp.get_component_list()
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:AssociateaComponentListwithaFluidPackage"><a name="How56"></a>How To: Associate a Component List with a Fluid Package</h2>
+                                            <p>To associate Component List with a Fluid Package use the <code>set_component_list()</code> method of the target <code>FluidPackage</code> class.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Set the Component List of a Fluid Package</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+fluid_packages = bm.get_fluid_packages()
+fp = fluid_packages['column']
+
+complistname = fp.set_component_list('water')
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:AccessthePropertyPackageofaFluidPackage"><a name="How57"></a>How To: Access the Property Package of a Fluid Package</h2>
+                                            <p>To access the Property Package associated with a specific Fluid Package use the <code>get_property_package(</code>) method of the associated <code>FluidPackage</code> class.</p>
+                                            <p>The returned Property Package is a specialized wrapper class corresponding to the specific type of Property Package employed with the target Fluid Package. The <a href="#HowTo(Python)-PropsTab">Property Package Table</a> describes the available Property Packages, their short names and the classes used to represent them.</p>
+                                            <p>Use the IDE intellisense to discover available settings and parameters for a particular property package.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Access the Property Package of a Fluid Package</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+fluid_packages = bm.get_fluid_packages()
+fp = fluid_packages['column']
+
+prop_pkg = fp.get_property_package()
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:SetthePropertyPackageofaFluidPackage"><a name="How58"></a>How To: Set the Property Package of a Fluid Package</h2>
+                                            <p>To specify the Property Package to be associated with a specific Fluid Package use the <code>set_property_package()</code> method of the target <code>FluidPackage</code> class.</p>
+                                            <p>The Property Package is specified by using the the short name associated with the target Property Package. The <a href="#HowTo(Python)-PropsTab">Property Package Table</a> describes the available Property Packages, their short names and the classes used to represent them.</p>
+                                            <p>Once you set the package, call <code>get_property_package()</code> and use the IDE intellisense to discover and modify the available settings and parameters for that particular property package.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Set the Property Package of a Fluid Package</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+fluid_packages = bm.get_fluid_packages()
+fp = fluid_packages['column']
+
+fp.set_property_package('PRTwu')
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:Get/SetParametersofaPropertyPackage"><a name="How59"></a>How To: Get/Set Parameters of a Property Package</h2>
+                                            <p>
+                                            </p>
+                                            <p>Interact with the parameters of a particular Fluid Package's Property Package by operating on the Property Package class returned from the <code>get_property_package()</code> method on the <code>FluidPackage</code> class described above. Each parameter is exposed as a simple python class property.</p>
+                                            <p>Available parameters vary depending on the Property Package being employed. The IDE intellisense reveals the type of Property Package and also the available parameters.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Set the Property Package of a Fluid Package</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+fluid_packages = bm.get_fluid_packages()
+fp = fluid_packages['PR-LK']
+
+pp = fp.get_property_package()
+pp.EnthalpyMethod = 1
+
+newval = pp.EnthalpyMethod
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:Get/SetMatrixParametersofaPropertyPackage"><a name="How59b"></a>How To: Get/Set Matrix Parameters of a Property Package</h2>
+                                            <p>At present there is a mismatch between Python and .Net typing leading to special manipulation being necessary to set matrix-style values such as the binary coefficients associated with some packages.</p>
+                                            <p>Obtaining values does not present a problem. Values returned from a call to the kij property of the Peng-Robinson package returns a python list of list of float values.</p>
+                                            <p>However if you wish to manipulate the entire matrix or nominate a new one - providing a raw python list of list of floats does not work. Instead an explicit .Net List class needs to be created and populated with .Net Lists of doubles as illustrated in the fragment below.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Setting Matrix Parameters of a Property Package</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+
+fluid_packages = bm.get_fluid_packages()
+pkg = fluid_packages['feed']
+prop_pkg = pkg.get_property_package()
+
+# Get the kij matrix - no problem we get back a python list of list of floats
+kij = prop_pkg.Kij
+
+# And we can manipulate the received values to tweak the Props Package
+kij[0][2] = 0.41234
+kij[2][0] = 0.41234
+
+# But sending this python kij list of list of floats back does not currently work
+# Convert it to native .Net Lists
+from System.Collections.Generic import List
+cl = List[List[float]]()
+for i, ival in enumerate(kij):
+    arr = List[float]()
+    for j, jval in enumerate(ival):
+        arr.Add(jval)
+    cl.Add(arr)
+
+# Now we have .Net-compliant data structure to pass
+prop_pkg.Kij = cl
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:Get/SetPropertyVectorsinaFluidPackage"><a name="How60"></a>How To: Get/Set Property Vectors in a Fluid Package</h2>
+                                            <p>To obtain or set the list of values associated with a particular property vector of a fluid package use the <code>get_property_vector_values()</code> or <code>set_property_vector_values()</code> methods of the <code>FluidPackage</code> class. Supply the name of the Property vector as it appears in the USD user interface. Currently, individual elements of the property vector cannot be manipulated - instead set the entire vector as illustrated in the examples below.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Get/Set Property Vector Values</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'OtsSteadyState.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+bm = usd.simcase.basis_manager
+bm.start_basis_change()
+fluid_packages = bm.get_fluid_packages()
+fp = fluid_packages['column']
+
+# Get the required Property Vector values
+propvals = pkg.get_property_vector_values('Twu Parameter L')
+
+# Now change some of the values
+propvals[0] = 0.04
+propvals[1] = 0.06
+propvals[2] = 0.9
+
+# Push the changed values into USD
+pkg.set_property_vector_values('Twu Parameter L', propvals)
+
+bm.end_basis_change()
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-PropertyPackageTable">Property Package Table</h2>
+                                            <p>
+                                            </p>
+                                            <p>Import any of the following classes from propspkgs</p>
+                                            <div class="table-wrap">
+                                                <table class="TableStyle-HDLSTable" style="width: 71.8821%;mc-table-style: url('../Resources/TableStyles/HDLSTable.css');" cellspacing="2">
+                                                    <colgroup> <col style="width: 19.4927%;" /> <col style="width: 31.0779%;" /> <col style="width: 20.8608%;" /> <col style="width: 28.6531%;" /> </colgroup>
+                                                    <tbody>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <th class="TableStyle-HDLSTable-BodyE-Regular-RowA">Package</th>
+                                                            <th class="TableStyle-HDLSTable-BodyE-Regular-RowA">Short Name</th>
+                                                            <th class="TableStyle-HDLSTable-BodyE-Regular-RowA">Class</th>
+                                                            <th colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">Module</th>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">Peng-Robinson</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">PengRob</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdPengRob</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usdpengrob_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">PR Twu</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">PRTwu</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">UsdPRTwu</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">propspkgs.usdprtwu_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">SRK</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">SRK</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdSRK</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usdsrk_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">Sour PR</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">SourPR</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">UsdSourPR</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">propspkgs.usdsourpr_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">Sour SRK</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">SourSRK</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdSourSRK</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usdsoursrk_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">Kabbadi-Danner</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">KDSRK</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">UsdKDSRK</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">propspkgs.usdkdsrk_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">Zudevitch Joffre</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">ZJRK</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdZJRK</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usdzjrk_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">MBWR</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">MBWR</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">UsdMBWR</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">propspkgs.usdmbwr_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">SRK Twu</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">SRKTwu</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdSRKTwu</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usdsrktwu_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">Glycol Package</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">GLYCOLPKG</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">UsdGLYCOLPKG</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">propspkgs.usdglycolpkg_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">BWRS</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">BWRS</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdBWRS</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usdbwrs_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">Cubic Plus Association</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">CPA</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">UsdCPA</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">propspkgs.usdcpa_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">Chien Null</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">ChienNull</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdChienNull</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usdchiennull_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">NRTL</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">NRTL</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">UsdNRTL</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">propspkgs.usdnrtl_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">Extended NRTL</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">ExtNRTL</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdExtNRTL</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usdextnrtl_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">General NRTL</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">GenNRTL</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">UsdGenNRTL</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">propspkgs.usdgennrtl_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UNIQUAC</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UNIQUAC</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdUNIQUAC</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usduniquac_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowA">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">Van Laar</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">VanLaar</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowA">UsdVanLaar</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowA">propspkgs.usdvanlaar_propspkg</td>
+                                                        </tr>
+                                                        <tr class="TableStyle-HDLSTable-Body-RowB">
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">Wilson</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">Wilson</td>
+                                                            <td class="TableStyle-HDLSTable-BodyE-Regular-RowB">UsdWilson</td>
+                                                            <td colspan="1" class="TableStyle-HDLSTable-BodyD-Regular-RowB">propspkgs.usdwilson_propspkg</td>
+                                                        </tr>
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                            <h1 id="HowTo(Python)-WorkingwithEO">Working with EO</h1>
+                                            <h2 id="HowTo(Python)-EOengType">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Get/SettheEOSolverenginetype(Simultaneous,Sequentialetc.)">How To: Get/Set the EO Solver engine type (Simultaneous, Sequential)</h2>
+                                            <p>With EO models the type of engine to use to solve a flowsheet can be configured as <em> <strong>Sequential</strong> </em>, <em> <strong>Simultaneous</strong> </em>, or <em> <strong>Optimization</strong> </em>. Use the <code>set_eo_engine_type()</code> and <code>get_eo_engine_type()</code> methods on the <code>UniSimDesign</code> class to determine or specify the engine type.</span>
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Change the EO Engine Type</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesignEo
+
+case_name = 'catbedeo.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesignEo(case_path)
+
+# Set the EO engine on the EO-100 sub-flowsheet
+usd.set_eo_engine('E-100', 'Simultaneous')
+
+usd.set_eo_engine('E-100', 'Sequential')
+
+usd.set_eo_engine('E-100', 'Optimization')
+
+current_engine_type = usd.get_eo_engine('E-100')
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-EOsolvmode">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Get/SettheEOSolverMode">How To: Get/Set the EO Solver Mode</h2>
+                                            <p>To control when each individual EO sub-flowsheet is allowed to solve, for example, when making a number of specification changes such that the solver doesn't attempt to solve between each change, the mode option can be used by setting it to Manual and restricting solver execution until the run button is hit. Use the <code>set_eo_engine_mode()</code> and <code>get_eo_engine_mode()</code> and methods on the <code>UniSimDesign</code> class to specify or determine the engine mode.</span>
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Determine the EO Sub-Flowsheet Mode</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'catbedeo.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesignEo(case_path)
+
+# Mode always 'Automatic' in Sequential mode. So ensure we are using Simultaneous or Optimization
+usd.set_eo_engine('EO-100', 'Simultaneous')
+
+# Get current mode
+mode = usd.get_eo_mode('EO-100')
+
+# Switch to Manual if necessary
+if mode == 'Automatic':
+    usd.set_eo_mode('EO-100', 'Manual')
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-EOholdrestart">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:Hold/Restartthesolver">How To: Hold/Restart the solver</h2>
+                                            <p>Sometimes we want to make a number of changes on a sub-flowsheet and refrain from solving the problem until all changes have been made. If doing this from the UI we would first ensure the EO engine type is Simultaneous and the mode is Manual. This causes the Run/Stop buttons to appear on the UI, such that all specification changes can be done and then the Run button can be hit to start solving. The API allows us to do the same thing:
+                                            </p>
+                                            <ol>
+                                                <li value="1">Ensure the solver type is Simultaneous (or Optimization) via the <code>set_eo_engine()</code> method
+                                                </li>
+                                                <li value="2">Ensure the solver mode is Manual via the <code>set_eo_mode()</code> method
+                                                </li>
+                                                <li value="3">Set variables to new values
+                                                </li>
+                                                <li value="4">Call the <code>solve()</code> method, optionally passing in the name of the EO sub-flowsheet we want to solve
+                                                </li>
+                                            </ol>
+                                            <p>The code fragment below demonstrates these steps.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Start the Solver on a sub-flowsheet</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesignEo
+from unisimconnect.usdopseo import UsdEoCatalyticFixedBedReactor
+
+case_name = 'catbedeo.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesignEo(case_path)
+
+# Get a variable - changing it will cause a request to re-solve
+cat = UsdEoCatalyticFixedBedReactor(usd.simcase, 'CatBed-100', 'EO-100')
+val = cat.Inlet.Temperature
+
+# 1-2. change the engine type and mode
+eo_engine = usd.get_eo_engine('EO-100')
+if eo_engine == 'Sequential':
+    usd.set_eo_engine('EO-100', 'Simultaneous')
+    usd.set_eo_mode('EO-100', 'Manual')
+
+# 3. change a value, engine will hold
+cat.Inlet.Temperature = val + 20.0
+
+# 4. trigger solve on the sub-flowsheet
+usd.solve('E-100')
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-EOinlets">
+                                            </h2>
+                                            <h2 id="HowTo(Python)-HowTo:WorkwithInlet/Outletfluidconnections">How To: Work with Inlet/Outlet fluid connections</h2>
+                                            <p>EO Ports are the connection points of the stream-like fluid connections in an EO model analogous to the Stream construct in non-EO USD models. The SDK provides a wrapper class which allows access to the member variables of a port data structure. The <code>EOPort</code> class of the <code>unisimconnect.usdopseo</code> package encapsulates this information. The methods and properties available on this class can be determined by means of intellisense and auto-completion features of the IDE.
+                                            </p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Using the EoPort class</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesignEo
+from unisimconnect.usdopseo import UsdEoCatalyticFixedBedReactor
+
+case_name = 'catbedeo.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesignEo(case_path)
+
+# Get various values from a catbed's inlet and outlet ports
+op = UsdEoCatalyticFixedBedReactor(usd.simcase, 'CatBed-100', 'EO-100')
+comps = op.Inlet.MoleFractions
+visc = op.Inlet.Viscosity
+cp = op.Outlet.MolarCp
+cv = op.Outlet.MolarCv
+press = op.Outlet.Pressure
+
+# To access an alternate (display) unit of measure, use the appropriate get_value() method
+tempF = op.get_value('Outlet:Fluid.Temperature', 'F')</pre>
+                                                </div>
+                                            </div>
+                                            <h1 id="HowTo(Python)-Miscellaneous">Miscellaneous</h1>
+                                            <p>The following section describes various tasks that do not fit in the other sections.</p>
+                                            <h2 id="HowTo(Python)-HowTo:Get/SetPreferences"><a name="How61"></a>How To: Get/Set Preferences</h2>
+                                            <p>Get or set current UniSim preferences from the API with the <code>UniSimDesign</code> class <code>get_preference()</code> and <code>set_preference()</code> methods. Note, the correct text representation of the preference you are attempting to obtain or modify is of no concern.</p>
+                                            <p>The snippet below illustrates the getting and setting of various preferences.</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Get/Set Preferences</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'comploop.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+delim = usd.get_preference('ReportTextDelimiter')
+
+trace_len = usd.get_preference('TraceLength')
+
+# Invalid set returns false - check the return
+res = usd.set_preference('NumRowsOrColumns', 3)
+
+# Invalid get raises an exception - you may wish to protect against that ...
+try:
+    usd.get_preference('RecentNewcastleUnitedTrophies')
+except:
+    print('Not since 1969 pal (sigh)')
+</pre>
+                                                </div>
+                                            </div>
+                                            <h2 id="HowTo(Python)-HowTo:UseRawScriptingtodriveUSD"><a name="How62"></a>How To: Use Raw Scripting to drive USD</h2>
+                                            <p>Sometimes you cannot figure out how to do what you wish to do with the UniSim API facilities - or else the target task is as yet unsupported by the classes and methods exposed by the UniSim API. In these circumstances it is possible to direct the UniSim API to execute the same raw statements used by the UniSim Design Scripting facility. To capture the necessary commands, enable the Script Manager in the USD UI and perform the required actions. Next use the statements generated by the script manager in the output script file to build a command or commands you can use with the <code>play_script_command()</code> or <code>play_script_commands()</code> of the <code>UniSimDesign</code> class.</p>
+                                            <p>In addition you can, if required, instruct the UniSim API to execute an entire script file by employing the <code>play_script()</code> method.</p>
+                                            <p>Here is an example of using the <code>play_script_command()</code> methods:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Execute a Script command or commands</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'processdatatable.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+usd = UniSimDesign(case_path)
+
+# An example line obtained from a script recording ... Set the temperature of stream 'SourH2O' Feed to 40 deg C
+raw_script_line = f'Specify "FlowSht.1/StreamObject.400(SourH2O Feed)" ":Temperature.502.0" 40.0'
+
+# Ask USD to execute the referenced script command
+usd.play_script_command(raw_script_line)
+
+# Confirm that we managed it ...
+temp = usd.get_stream('SourH2O Feed').temperature
+if temp != 40.0:
+    print 'Could not set temperature via scripting ...
+
+# This time execute more than a single raw script command:
+raw_script_command1 = f'Specify "FlowSht.1/StreamObject.400(SourH2O Feed)" ":Temperature.502.0" 45.0'
+raw_script_command2 = f'Specify "FlowSht.1/StreamObject.400(SourH2O Feed)" ":Pressure.502.0" 280.0'
+
+# Pass a list of commands for multiple execution ...
+usd.play_script_commands([raw_script_command1, raw_script_command2])
+usd.quit()
+</pre>
+                                                </div>
+                                            </div>
+                                            <p>Below is an example of executing an entire script file:</p>
+                                            <div class="code panel pdl conf-macro output-block" style="border-width: 1px;">
+                                                <div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Execute a Script File</b>
+                                                </div>
+                                                <div class="codeContent panelContent pdl"><pre class="syntaxhighlighter-pre" xml:space="preserve">import os
+from unisimconnect.usdapi import UniSimDesign
+
+case_name = 'processdatatable.usc'
+case_path = os.path.abspath(f'samples\\{case_name}')
+
+script_name = 'CreateAndSaveCase.scp'
+script_path = os.path.abspath(f'samples\\{script_name}')
+
+usd = UniSimDesign(case_path)
+
+# Ask USD to execute the referenced script file
+usd.play_script(script_path)
+usd.quit()
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p> </p>
+                                    <p> </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

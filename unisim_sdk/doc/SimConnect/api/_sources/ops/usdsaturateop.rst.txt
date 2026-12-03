@@ -1,0 +1,5 @@
+``UsdSaturateOp`` class
+=========================
+
+.. autoclass:: unisimconnect.usdops.usdsaturateop.UsdSaturateOp
+	:members:

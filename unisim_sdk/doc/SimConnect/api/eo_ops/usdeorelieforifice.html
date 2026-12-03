@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdEoReliefOrifice class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdEoReliefValve class" href="usdeoreliefvalve.html" />
+    <link rel="prev" title="UsdEoPump class" href="usdeopump.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Area"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.Area</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Cd"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.Cd</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdBackPressure"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.CdBackPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdLiq"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.CdLiq</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdLiquidViscosityCorrection"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.CdLiquidViscosityCorrection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdUpstreamRupture"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.CdUpstreamRupture</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdVap"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.CdVap</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Diameter"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.Diameter</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.ExitMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitPressure"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.ExitPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitTemperature"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.ExitTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitVelocity"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.ExitVelocity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.ExitVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Inlet"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.Inlet</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.MWratio"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.MWratio</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.OrificeAreaTypes"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.OrificeAreaTypes</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Outlet"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.Outlet</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.PressureFlowModel"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.PressureFlowModel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.State"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.State</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.VapourMassFraction"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice.VapourMassFraction</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/eo_ops/usdeorelieforifice.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdeorelieforifice-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class<a class="headerlink" href="#usdeorelieforifice-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdopseo.usdeorelieforifice.</span></span><span class="sig-name descname"><span class="pre">UsdEoReliefOrifice</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdopseo/usdeorelieforifice.html#UsdEoReliefOrifice"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD EO ReliefOrifice Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD EO ReliefOrifice Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice" title="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice" title="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Area">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Area</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Area" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice Area.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Cd">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Cd</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Cd" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice Cd.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdBackPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CdBackPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdBackPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice CdBackPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdLiq">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CdLiq</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdLiq" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice CdLiq.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdLiquidViscosityCorrection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CdLiquidViscosityCorrection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdLiquidViscosityCorrection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice CdLiquidViscosityCorrection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdUpstreamRupture">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CdUpstreamRupture</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdUpstreamRupture" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice CdUpstreamRupture.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdVap">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CdVap</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.CdVap" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice CdVap.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Diameter">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Diameter</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Diameter" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice Diameter.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExitMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice ExitMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExitPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice ExitPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExitTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice ExitTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitVelocity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExitVelocity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitVelocity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice ExitVelocity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExitVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.ExitVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice ExitVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Inlet">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Inlet</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="usdeoport.html#unisimconnect.usdopseo.usdeoport.UsdEoPort" title="unisimconnect.usdopseo.usdeoport.UsdEoPort"><span class="pre">UsdEoPort</span></a></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Inlet" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the ReliefOrifice Inlet.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.MWratio">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MWratio</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.MWratio" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice MWratio.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.OrificeAreaTypes">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OrificeAreaTypes</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.OrificeAreaTypes" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice OrificeAreaTypes.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Outlet">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Outlet</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="usdeoport.html#unisimconnect.usdopseo.usdeoport.UsdEoPort" title="unisimconnect.usdopseo.usdeoport.UsdEoPort"><span class="pre">UsdEoPort</span></a></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.Outlet" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the ReliefOrifice Outlet.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.PressureFlowModel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureFlowModel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.PressureFlowModel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice PressureFlowModel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.State">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">State</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.State" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice State.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.VapourMassFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMassFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice.VapourMassFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ReliefOrifice VapourMassFraction.</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdeopump.html" class="btn btn-neutral float-left" title="UsdEoPump class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdeoreliefvalve.html" class="btn btn-neutral float-right" title="UsdEoReliefValve class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

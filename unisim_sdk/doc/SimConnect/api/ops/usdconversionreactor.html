@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdConversionReactor class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdConveyor class" href="usdconveyor.html" />
+    <link rel="prev" title="UsdController_RATO class" href="usdcontroller_rato.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.BalanceError"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.BalanceError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.BottomOfHeater"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.BottomOfHeater</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.C0calculated"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.C0calculated</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ComponentMoleWgt"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ComponentMoleWgt</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.Components"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.Components</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLiquidFlowControlMaxFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ControlValveLiquidFlowControlMaxFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLiquidFlowControlMinFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ControlValveLiquidFlowControlMinFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLiquidFlowSP"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ControlValveLiquidFlowSP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLocalFlowType"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ControlValveLocalFlowType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLocalVapourFlowType"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ControlValveLocalVapourFlowType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveVapourFlowControlMaxFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ControlValveVapourFlowControlMaxFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveVapourFlowControlMinFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ControlValveVapourFlowControlMinFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveVapourFlowSP"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ControlValveVapourFlowSP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.FractionCalculator"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.FractionCalculator</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyAvailableUA"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyAvailableUA</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyDutySP"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyDutySP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyDutySourceSelection"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyDutySourceSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyHeatCapacity"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyHeatCapacity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyInletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyInletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMaxDutyAvailable"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyMaxDutyAvailable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMaxMoleFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyMaxMoleFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMinDutyAvailable"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyMinDutyAvailable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMinMoleFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyMinMoleFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMoleFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyMoleFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyOutletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyOutletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyTemperatureApproach"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyTemperatureApproach</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyUtilityHoldUp"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HXDutyUtilityHoldUp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HeatFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HeatFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HeaterType"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HeaterType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HvyLiqMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HvyLiqMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HvyLiqMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HvyLiqMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HvyLiqVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.HvyLiqVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LevelCalculator"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.LevelCalculator</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.LiquidMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.LiquidMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMoleFraction"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.LiquidMoleFraction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMoles"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.LiquidMoles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidVolume"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.LiquidVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.LiquidVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.MolecularWeight"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.MolecularWeight</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.PressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.PressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.Reaction1"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.Reaction1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ReactionHeat"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ReactionHeat</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ReactionPhase"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ReactionPhase</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ReactionRank"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.ReactionRank</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSetAttached"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.RxnSetAttached</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSetStatus"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.RxnSetStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSpecConvC0"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.RxnSpecConvC0</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSpecConvC1"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.RxnSpecConvC1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSpecConvC2"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.RxnSpecConvC2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnStatus"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.RxnStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SSLiquidVolume"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.SSLiquidVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SelectedReaction"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.SelectedReaction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SeparatorType"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.SeparatorType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SinglePhaseFlag"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.SinglePhaseFlag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.StoichCoeff"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.StoichCoeff</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.TopOfHeater"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.TopOfHeater</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.TotalMoles"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.TotalMoles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UpdateColumnStageStream"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.UpdateColumnStageStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UseDefaultC0"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.UseDefaultC0</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UseDefaultC1"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.UseDefaultC1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UseDefaultC2"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.UseDefaultC2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.VapourMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.VapourMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourMoleFraction"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.VapourMoleFraction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.VapourVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VesselPressure"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.VesselPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VesselTemperature"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.VesselTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VesselType"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.VesselType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.Volume"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.Volume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.attach_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_EnergyStreamProduct"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.attach_EnergyStreamProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.attach_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_HvyLiqProduct"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.attach_HvyLiqProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_LiquidProduct"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.attach_LiquidProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_VapourProduct"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.attach_VapourProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.get_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_EnergyStreamProduct"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.get_EnergyStreamProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_FeedStreams"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.get_FeedStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_HvyLiqProduct"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.get_HvyLiqProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_LiquidProduct"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.get_LiquidProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_VapourProduct"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor.get_VapourProduct()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdconversionreactor.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdconversionreactor-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class<a class="headerlink" href="#usdconversionreactor-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdconversionreactor.</span></span><span class="sig-name descname"><span class="pre">UsdConversionReactor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD ConversionReactor Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD ConversionReactor Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor" title="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor" title="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.BalanceError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BalanceError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.BalanceError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor BalanceError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.BottomOfHeater">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomOfHeater</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.BottomOfHeater" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor BottomOfHeater.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.C0calculated">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">C0calculated</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.C0calculated" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor C0calculated.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ComponentMoleWgt">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ComponentMoleWgt</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ComponentMoleWgt" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ComponentMoleWgt.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.Components">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Components</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.Components" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor Components.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLiquidFlowControlMaxFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlValveLiquidFlowControlMaxFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLiquidFlowControlMaxFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ControlValveLiquidFlowControlMaxFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLiquidFlowControlMinFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlValveLiquidFlowControlMinFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLiquidFlowControlMinFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ControlValveLiquidFlowControlMinFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLiquidFlowSP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlValveLiquidFlowSP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLiquidFlowSP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ControlValveLiquidFlowSP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLocalFlowType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlValveLocalFlowType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLocalFlowType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ControlValveLocalFlowType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLocalVapourFlowType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlValveLocalVapourFlowType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveLocalVapourFlowType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ControlValveLocalVapourFlowType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveVapourFlowControlMaxFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlValveVapourFlowControlMaxFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveVapourFlowControlMaxFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ControlValveVapourFlowControlMaxFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveVapourFlowControlMinFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlValveVapourFlowControlMinFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveVapourFlowControlMinFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ControlValveVapourFlowControlMinFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveVapourFlowSP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlValveVapourFlowSP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ControlValveVapourFlowSP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ControlValveVapourFlowSP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.FractionCalculator">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FractionCalculator</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.FractionCalculator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor FractionCalculator.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyAvailableUA">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyAvailableUA</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyAvailableUA" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyAvailableUA.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyDutySP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyDutySP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyDutySP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyDutySP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyDutySourceSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyDutySourceSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyDutySourceSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyDutySourceSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyHeatCapacity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyHeatCapacity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyHeatCapacity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyHeatCapacity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyInletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyInletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyInletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyInletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMaxDutyAvailable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMaxDutyAvailable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMaxDutyAvailable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyMaxDutyAvailable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMaxMoleFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMaxMoleFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMaxMoleFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyMaxMoleFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMinDutyAvailable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMinDutyAvailable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMinDutyAvailable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyMinDutyAvailable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMinMoleFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMinMoleFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMinMoleFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyMinMoleFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMoleFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMoleFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyMoleFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyMoleFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyOutletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyOutletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyOutletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyOutletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyTemperatureApproach">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyTemperatureApproach</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyTemperatureApproach" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyTemperatureApproach.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyUtilityHoldUp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyUtilityHoldUp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HXDutyUtilityHoldUp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HXDutyUtilityHoldUp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HeatFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HeatFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HeatFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HeaterType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeaterType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HeaterType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HeaterType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HvyLiqMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HvyLiqMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HvyLiqMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HvyLiqMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HvyLiqMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HvyLiqMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HvyLiqMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HvyLiqMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HvyLiqVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HvyLiqVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.HvyLiqVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor HvyLiqVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LevelCalculator">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LevelCalculator</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LevelCalculator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor LevelCalculator.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor LiquidMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor LiquidMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMoleFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMoleFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMoleFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor LiquidMoleFraction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMoles">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMoles</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidMoles" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor LiquidMoles.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor LiquidVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.LiquidVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor LiquidVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.MolecularWeight">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MolecularWeight</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.MolecularWeight" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor MolecularWeight.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.PressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.PressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor PressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.Reaction1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Reaction1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.Reaction1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor Reaction1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ReactionHeat">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionHeat</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ReactionHeat" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ReactionHeat.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ReactionPhase">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionPhase</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ReactionPhase" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ReactionPhase.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ReactionRank">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionRank</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.ReactionRank" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor ReactionRank.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSetAttached">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RxnSetAttached</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSetAttached" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor RxnSetAttached.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSetStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RxnSetStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSetStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor RxnSetStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSpecConvC0">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RxnSpecConvC0</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSpecConvC0" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor RxnSpecConvC0.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSpecConvC1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RxnSpecConvC1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSpecConvC1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor RxnSpecConvC1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSpecConvC2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RxnSpecConvC2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnSpecConvC2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor RxnSpecConvC2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RxnStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.RxnStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor RxnStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SSLiquidVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SSLiquidVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SSLiquidVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor SSLiquidVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SelectedReaction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SelectedReaction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SelectedReaction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor SelectedReaction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SeparatorType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SeparatorType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SeparatorType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor SeparatorType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SinglePhaseFlag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SinglePhaseFlag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.SinglePhaseFlag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor SinglePhaseFlag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.StoichCoeff">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StoichCoeff</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.StoichCoeff" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor StoichCoeff.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.TopOfHeater">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopOfHeater</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.TopOfHeater" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor TopOfHeater.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.TotalMoles">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TotalMoles</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.TotalMoles" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor TotalMoles.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UpdateColumnStageStream">
+<span class="sig-name descname"><span class="pre">UpdateColumnStageStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.UpdateColumnStageStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UpdateColumnStageStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the ConversionReactor UpdateColumnStageStream message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UseDefaultC0">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultC0</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UseDefaultC0" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor UseDefaultC0.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UseDefaultC1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultC1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UseDefaultC1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor UseDefaultC1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UseDefaultC2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultC2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UseDefaultC2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor UseDefaultC2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor VapourMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor VapourMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourMoleFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMoleFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourMoleFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor VapourMoleFraction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VapourVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor VapourVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VesselPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VesselPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VesselPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor VesselPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VesselTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VesselTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VesselTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor VesselTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VesselType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VesselType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.VesselType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor VesselType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.Volume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Volume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.Volume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the ConversionReactor Volume.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_EnergyStream">
+<span class="sig-name descname"><span class="pre">attach_EnergyStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.attach_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EnergyStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_EnergyStreamProduct">
+<span class="sig-name descname"><span class="pre">attach_EnergyStreamProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.attach_EnergyStreamProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_EnergyStreamProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EnergyStreamProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_FeedStream">
+<span class="sig-name descname"><span class="pre">attach_FeedStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.attach_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set FeedStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_HvyLiqProduct">
+<span class="sig-name descname"><span class="pre">attach_HvyLiqProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.attach_HvyLiqProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_HvyLiqProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set HvyLiqProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_LiquidProduct">
+<span class="sig-name descname"><span class="pre">attach_LiquidProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.attach_LiquidProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_LiquidProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set LiquidProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_VapourProduct">
+<span class="sig-name descname"><span class="pre">attach_VapourProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.attach_VapourProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_VapourProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set VapourProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_EnergyStream">
+<span class="sig-name descname"><span class="pre">get_EnergyStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.get_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_EnergyStreamProduct">
+<span class="sig-name descname"><span class="pre">get_EnergyStreamProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.get_EnergyStreamProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_EnergyStreamProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_FeedStreams">
+<span class="sig-name descname"><span class="pre">get_FeedStreams</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.get_FeedStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_FeedStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_HvyLiqProduct">
+<span class="sig-name descname"><span class="pre">get_HvyLiqProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.get_HvyLiqProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_HvyLiqProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_LiquidProduct">
+<span class="sig-name descname"><span class="pre">get_LiquidProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.get_LiquidProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_LiquidProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_VapourProduct">
+<span class="sig-name descname"><span class="pre">get_VapourProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdconversionreactor.html#UsdConversionReactor.get_VapourProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_VapourProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdcontroller_rato.html" class="btn btn-neutral float-left" title="UsdController_RATO class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdconveyor.html" class="btn btn-neutral float-right" title="UsdConveyor class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

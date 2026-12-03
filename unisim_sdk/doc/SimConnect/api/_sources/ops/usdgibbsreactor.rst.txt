@@ -1,0 +1,5 @@
+``UsdGibbsReactor`` class
+===========================
+
+.. autoclass:: unisimconnect.usdops.usdgibbsreactor.UsdGibbsReactor
+	:members:

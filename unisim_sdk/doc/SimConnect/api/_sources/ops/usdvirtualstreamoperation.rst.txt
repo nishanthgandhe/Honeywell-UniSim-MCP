@@ -1,0 +1,5 @@
+``UsdVirtualstreamOperation`` class
+=====================================
+
+.. autoclass:: unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation
+	:members:

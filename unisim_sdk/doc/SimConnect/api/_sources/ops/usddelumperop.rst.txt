@@ -1,0 +1,5 @@
+``UsdDelumperOp`` class
+=========================
+
+.. autoclass:: unisimconnect.usdops.usddelumperop.UsdDelumperOp
+	:members:

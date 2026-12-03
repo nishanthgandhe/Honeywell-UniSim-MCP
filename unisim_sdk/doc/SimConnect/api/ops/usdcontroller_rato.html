@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdController_RATO class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdConversionReactor class" href="usdconversionreactor.html" />
+    <link rel="prev" title="UsdController_MPC class" href="usdcontroller_mpc.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ATDerivative"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ATDerivative</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ATGain"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ATGain</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ATReset"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ATReset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ActionSelect"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ActionSelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmDeadband"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AlarmDeadband</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmHigh"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AlarmHigh</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmHighHigh"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AlarmHighHigh</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmLow"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AlarmLow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmLowLow"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AlarmLowLow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmResults"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AlarmResults</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlgoSelection"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AlgoSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlphaParam"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AlphaParam</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AmplitudeParam"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AmplitudeParam</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AutoAccept"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.AutoAccept</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.BetaParam"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.BetaParam</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CallUpVariableNavigator"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.CallUpVariableNavigator()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CascadeControl"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.CascadeControl</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ColdInitOutputValue"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ColdInitOutputValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ControlInterval"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ControlInterval</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CtrlMode"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.CtrlMode</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CurrentMPCModel"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.CurrentMPCModel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CurrentRatio"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.CurrentRatio</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CurrentSPSignal"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.CurrentSPSignal</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.DesignTC"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.DesignTC</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.DesignType"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.DesignType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnableLimits"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.EnableLimits</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnablePVLimits"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.EnablePVLimits</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnableRatio"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.EnableRatio</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnableRemoteSP"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.EnableRemoteSP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.Execution"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.Execution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.FacePlateOutputValue"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.FacePlateOutputValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.FacePlatePVValue"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.FacePlatePVValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.FacePlateSPValue"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.FacePlateSPValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToHideUnits"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ForceFacePlateToHideUnits()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToHideValues"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ForceFacePlateToHideValues()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToShowUnits"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ForceFacePlateToShowUnits()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToShowValues"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ForceFacePlateToShowValues()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.HysteresisParam"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.HysteresisParam</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.IMCDerivative"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.IMCDerivative</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.IMCGain"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.IMCGain</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.IMCReset"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.IMCReset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.InputAlarmStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.InputAlarmStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.MaximumPVValue"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.MaximumPVValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.MinimumPVValue"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.MinimumPVValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.NoiseStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.NoiseStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.NoiseVariance"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.NoiseVariance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OPSpinnerIndex"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.OPSpinnerIndex</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OpenTheFacePlate"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.OpenTheFacePlate()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputAlarmStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.OutputAlarmStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputHighLimit"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.OutputHighLimit</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputLowLimit"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.OutputLowLimit</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputVariable"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.OutputVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputVariableMoniker"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.OutputVariableMoniker</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.PV"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.PV</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ParamSchedule"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ParamSchedule</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.PhiParam"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.PhiParam</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessDelay"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ProcessDelay</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessGain"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ProcessGain</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessModelFile"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ProcessModelFile</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessTime"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ProcessTime</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RampingTime"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.RampingTime</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.Ratio"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.Ratio</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RemoteSetpointAlarmStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.RemoteSetpointAlarmStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RemoteSetpointMoniker"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.RemoteSetpointMoniker</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RemoteSetpointVariable"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.RemoteSetpointVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SP"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPLocal"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SPLocal</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPManual"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SPManual</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPMode"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SPMode</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPSpinnerIndex"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SPSpinnerIndex</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedDerivative"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SchedDerivative</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedGain"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SchedGain</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedHighLim"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SchedHighLim</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedLowLim"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SchedLowLim</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedReset"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SchedReset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ScheduleBasis"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.ScheduleBasis</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SelectedRange"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SelectedRange</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SensorInputMoniker"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SensorInputMoniker</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SensorInputVariable"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SensorInputVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetFontForScalableFacePlate"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SetFontForScalableFacePlate()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetModeToAutoTune"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SetModeToAutoTune()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetModeToOff"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SetModeToOff()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetModeToSuppliedSetting"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SetModeToSuppliedSetting()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetPointTrack_PV"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SetPointTrack_PV</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetpointAlarmStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SetpointAlarmStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.Signal"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.Signal</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalFilterStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SignalFilterStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalFilterTime"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SignalFilterTime</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalType"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SignalType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalVal"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SignalVal</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SpinnerInput"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SpinnerInput</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.StartRamping"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.StartRamping()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.StopAutotuner"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.StopAutotuner</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.StopRamping"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.StopRamping()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SwitchToRemoteSP"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.SwitchToRemoteSP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TargetSP"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.TargetSP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TunerActive"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.TunerActive</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TuningDerivative"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.TuningDerivative</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TuningGain"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.TuningGain</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TuningReset"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.TuningReset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.UnitsForPV"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.UnitsForPV</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.UpdateTheStepModelsFromAFIO"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO.UpdateTheStepModelsFromAFIO()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdcontroller_rato.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdcontroller-rato-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class<a class="headerlink" href="#usdcontroller-rato-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdcontroller_rato.</span></span><span class="sig-name descname"><span class="pre">UsdController_RATO</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD Controller_RATO Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD Controller_RATO Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO" title="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdController_RATO</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO" title="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdController_RATO</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ATDerivative">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ATDerivative</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ATDerivative" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ATDerivative.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ATGain">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ATGain</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ATGain" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ATGain.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ATReset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ATReset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ATReset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ATReset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ActionSelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActionSelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ActionSelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ActionSelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmDeadband">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmDeadband</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmDeadband" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AlarmDeadband.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmHigh">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmHigh</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmHigh" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AlarmHigh.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmHighHigh">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmHighHigh</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmHighHigh" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AlarmHighHigh.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmLow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmLow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmLow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AlarmLow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmLowLow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmLowLow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmLowLow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AlarmLowLow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmResults">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmResults</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlarmResults" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AlarmResults.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlgoSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlgoSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlgoSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AlgoSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlphaParam">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlphaParam</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AlphaParam" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AlphaParam.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AmplitudeParam">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AmplitudeParam</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AmplitudeParam" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AmplitudeParam.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AutoAccept">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AutoAccept</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.AutoAccept" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO AutoAccept.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.BetaParam">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BetaParam</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.BetaParam" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO BetaParam.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CallUpVariableNavigator">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigator</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.CallUpVariableNavigator"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CallUpVariableNavigator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO CallUpVariableNavigator message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CascadeControl">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CascadeControl</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CascadeControl" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO CascadeControl.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ColdInitOutputValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ColdInitOutputValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ColdInitOutputValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ColdInitOutputValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ControlInterval">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlInterval</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ControlInterval" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ControlInterval.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CtrlMode">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CtrlMode</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CtrlMode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO CtrlMode.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CurrentMPCModel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentMPCModel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CurrentMPCModel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO CurrentMPCModel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CurrentRatio">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentRatio</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CurrentRatio" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO CurrentRatio.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CurrentSPSignal">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentSPSignal</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.CurrentSPSignal" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO CurrentSPSignal.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.DesignTC">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignTC</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.DesignTC" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO DesignTC.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.DesignType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.DesignType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO DesignType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnableLimits">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnableLimits</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnableLimits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO EnableLimits.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnablePVLimits">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnablePVLimits</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnablePVLimits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO EnablePVLimits.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnableRatio">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnableRatio</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnableRatio" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO EnableRatio.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnableRemoteSP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnableRemoteSP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.EnableRemoteSP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO EnableRemoteSP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.Execution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Execution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.Execution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO Execution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.FacePlateOutputValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FacePlateOutputValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.FacePlateOutputValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO FacePlateOutputValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.FacePlatePVValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FacePlatePVValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.FacePlatePVValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO FacePlatePVValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.FacePlateSPValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FacePlateSPValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.FacePlateSPValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO FacePlateSPValue.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToHideUnits">
+<span class="sig-name descname"><span class="pre">ForceFacePlateToHideUnits</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.ForceFacePlateToHideUnits"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToHideUnits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO ForceFacePlateToHideUnits message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToHideValues">
+<span class="sig-name descname"><span class="pre">ForceFacePlateToHideValues</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.ForceFacePlateToHideValues"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToHideValues" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO ForceFacePlateToHideValues message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToShowUnits">
+<span class="sig-name descname"><span class="pre">ForceFacePlateToShowUnits</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.ForceFacePlateToShowUnits"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToShowUnits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO ForceFacePlateToShowUnits message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToShowValues">
+<span class="sig-name descname"><span class="pre">ForceFacePlateToShowValues</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.ForceFacePlateToShowValues"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ForceFacePlateToShowValues" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO ForceFacePlateToShowValues message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.HysteresisParam">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HysteresisParam</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.HysteresisParam" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO HysteresisParam.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.IMCDerivative">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IMCDerivative</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.IMCDerivative" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO IMCDerivative.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.IMCGain">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IMCGain</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.IMCGain" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO IMCGain.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.IMCReset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IMCReset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.IMCReset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO IMCReset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.InputAlarmStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputAlarmStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.InputAlarmStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO InputAlarmStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.MaximumPVValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MaximumPVValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.MaximumPVValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO MaximumPVValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.MinimumPVValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MinimumPVValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.MinimumPVValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO MinimumPVValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.NoiseStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NoiseStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.NoiseStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO NoiseStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.NoiseVariance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NoiseVariance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.NoiseVariance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO NoiseVariance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OPSpinnerIndex">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OPSpinnerIndex</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OPSpinnerIndex" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO OPSpinnerIndex.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OpenTheFacePlate">
+<span class="sig-name descname"><span class="pre">OpenTheFacePlate</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.OpenTheFacePlate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OpenTheFacePlate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO OpenTheFacePlate message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputAlarmStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputAlarmStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputAlarmStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO OutputAlarmStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputHighLimit">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputHighLimit</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputHighLimit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO OutputHighLimit.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputLowLimit">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputLowLimit</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputLowLimit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO OutputLowLimit.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO OutputVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputVariableMoniker">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputVariableMoniker</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.OutputVariableMoniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO OutputVariableMoniker.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.PV">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PV</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.PV" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO PV.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ParamSchedule">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ParamSchedule</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ParamSchedule" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ParamSchedule.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.PhiParam">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PhiParam</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.PhiParam" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO PhiParam.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessDelay">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProcessDelay</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessDelay" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ProcessDelay.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessGain">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProcessGain</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessGain" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ProcessGain.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessModelFile">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProcessModelFile</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessModelFile" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ProcessModelFile.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessTime">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProcessTime</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ProcessTime" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ProcessTime.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RampingTime">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RampingTime</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RampingTime" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO RampingTime.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.Ratio">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Ratio</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.Ratio" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO Ratio.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RemoteSetpointAlarmStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RemoteSetpointAlarmStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RemoteSetpointAlarmStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO RemoteSetpointAlarmStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RemoteSetpointMoniker">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RemoteSetpointMoniker</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RemoteSetpointMoniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO RemoteSetpointMoniker.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RemoteSetpointVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RemoteSetpointVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.RemoteSetpointVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO RemoteSetpointVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPLocal">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SPLocal</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPLocal" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SPLocal.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPManual">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SPManual</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPManual" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SPManual.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPMode">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SPMode</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPMode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SPMode.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPSpinnerIndex">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SPSpinnerIndex</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SPSpinnerIndex" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SPSpinnerIndex.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedDerivative">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SchedDerivative</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedDerivative" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SchedDerivative.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedGain">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SchedGain</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedGain" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SchedGain.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedHighLim">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SchedHighLim</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedHighLim" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SchedHighLim.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedLowLim">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SchedLowLim</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedLowLim" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SchedLowLim.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedReset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SchedReset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SchedReset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SchedReset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ScheduleBasis">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ScheduleBasis</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.ScheduleBasis" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO ScheduleBasis.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SelectedRange">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SelectedRange</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SelectedRange" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SelectedRange.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SensorInputMoniker">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SensorInputMoniker</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SensorInputMoniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SensorInputMoniker.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SensorInputVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SensorInputVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SensorInputVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SensorInputVariable.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetFontForScalableFacePlate">
+<span class="sig-name descname"><span class="pre">SetFontForScalableFacePlate</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.SetFontForScalableFacePlate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetFontForScalableFacePlate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO SetFontForScalableFacePlate message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetModeToAutoTune">
+<span class="sig-name descname"><span class="pre">SetModeToAutoTune</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.SetModeToAutoTune"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetModeToAutoTune" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO SetModeToAutoTune message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetModeToOff">
+<span class="sig-name descname"><span class="pre">SetModeToOff</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.SetModeToOff"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetModeToOff" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO SetModeToOff message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetModeToSuppliedSetting">
+<span class="sig-name descname"><span class="pre">SetModeToSuppliedSetting</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.SetModeToSuppliedSetting"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetModeToSuppliedSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO SetModeToSuppliedSetting message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetPointTrack_PV">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SetPointTrack_PV</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetPointTrack_PV" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SetPointTrack_PV.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetpointAlarmStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SetpointAlarmStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SetpointAlarmStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SetpointAlarmStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.Signal">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Signal</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.Signal" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO Signal.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalFilterStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SignalFilterStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalFilterStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SignalFilterStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalFilterTime">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SignalFilterTime</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalFilterTime" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SignalFilterTime.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SignalType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SignalType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalVal">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SignalVal</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SignalVal" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SignalVal.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SpinnerInput">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SpinnerInput</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SpinnerInput" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SpinnerInput.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.StartRamping">
+<span class="sig-name descname"><span class="pre">StartRamping</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.StartRamping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.StartRamping" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO StartRamping message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.StopAutotuner">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StopAutotuner</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.StopAutotuner" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO StopAutotuner.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.StopRamping">
+<span class="sig-name descname"><span class="pre">StopRamping</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.StopRamping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.StopRamping" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO StopRamping message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SwitchToRemoteSP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SwitchToRemoteSP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.SwitchToRemoteSP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO SwitchToRemoteSP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TargetSP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetSP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TargetSP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO TargetSP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TunerActive">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TunerActive</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TunerActive" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO TunerActive.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TuningDerivative">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TuningDerivative</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TuningDerivative" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO TuningDerivative.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TuningGain">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TuningGain</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TuningGain" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO TuningGain.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TuningReset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TuningReset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.TuningReset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO TuningReset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.UnitsForPV">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UnitsForPV</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.UnitsForPV" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_RATO UnitsForPV.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.UpdateTheStepModelsFromAFIO">
+<span class="sig-name descname"><span class="pre">UpdateTheStepModelsFromAFIO</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_rato.html#UsdController_RATO.UpdateTheStepModelsFromAFIO"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_rato.UsdController_RATO.UpdateTheStepModelsFromAFIO" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_RATO UpdateTheStepModelsFromAFIO message.</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdcontroller_mpc.html" class="btn btn-neutral float-left" title="UsdController_MPC class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdconversionreactor.html" class="btn btn-neutral float-right" title="UsdConversionReactor class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

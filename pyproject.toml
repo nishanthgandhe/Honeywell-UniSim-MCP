@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "unisimconnect-mcp"
+version = "0.1.0"
+description = "MCP server exposing Honeywell UniSim Design through the UniSim Connect SDK"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: Microsoft :: Windows",
+]
+dependencies = [
+    # Not on PyPI: ships with the UniSim Connect SDK. Install with --find-links unisim_sdk
+    "unisimconnect>=2.3.54,<2.4",
+    "mcp>=2.2,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+unisimconnect-mcp = "unisimconnect_mcp.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/unisimconnect_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "live: needs a local UniSim Design install (set UNISIM_MCP_LIVE=1 to run)",
+    "sdk: needs the unisimconnect SDK package importable (skipped otherwise, e.g. in CI)",
+]

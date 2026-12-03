@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdCauseAndEffect class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdCentrifuge class" href="usdcentrifuge.html" />
+    <link rel="prev" title="UsdBooleanXOr class" href="usdbooleanxor.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AddASwitchOnlyInput"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AddASwitchOnlyInput()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AddAnEffectWithNoOutputConnection"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AddAnEffectWithNoOutputConnection()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmEnable1Disable0AllAlarms"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmEnable1Disable0AllAlarms</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmGroup"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmGroup</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputEnable1Disable0"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputEnable1Disable0</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputNegRateLimit"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputNegRateLimit</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputNegRatePriority"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputNegRatePriority</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputPosRateLimit"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputPosRateLimit</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputPosRatePriority"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputPosRatePriority</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputPreAlarmPriority"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputPreAlarmPriority</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateDeadBand"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputRateDeadBand</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateMaximum"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputRateMaximum</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateMinimum"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputRateMinimum</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateStatus"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputRateStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputTripPriority"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputTripPriority</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueDeadBand"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputValueDeadBand</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueMaximum"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputValueMaximum</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueMinimum"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputValueMinimum</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueStatus"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmInputValueStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputEnable1Disable0"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmOutputEnable1Disable0</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputNormalState"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmOutputNormalState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputOffCustomState"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmOutputOffCustomState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputOnCustomState"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmOutputOnCustomState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputPriority"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmOutputPriority</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputState"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmOutputState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputStatus"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmOutputStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputType"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlarmOutputType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlwaysUpdateOutputObject"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.AlwaysUpdateOutputObject</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.BypassAllOutputs"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.BypassAllOutputs</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorForExportedVariable"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.CallUpVariableNavigatorForExportedVariable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorForImportedVariable"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.CallUpVariableNavigatorForImportedVariable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorToInputAVariable"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.CallUpVariableNavigatorToInputAVariable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorToOutputVariable"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.CallUpVariableNavigatorToOutputVariable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ControlPeriod"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.ControlPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ControlStepSize"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.ControlStepSize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DefaultForOutputInvert"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.DefaultForOutputInvert</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DeleteAnExportedVariableAttachment"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.DeleteAnExportedVariableAttachment()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DeleteAnImportedVariableAttachment"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.DeleteAnImportedVariableAttachment()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.Elements"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.Elements</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ExcludeFromColdInitialize"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.ExcludeFromColdInitialize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.FirstOut"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.FirstOut</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.FirstOutTag"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.FirstOutTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.HandSwitchPulseDuration"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.HandSwitchPulseDuration</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputAlarm"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputAlarm</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputComments"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputComments</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputDescription"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputDescription</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputHandswitchState"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputHandswitchState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputHigh"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputHigh</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputInv"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputInv</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputInvert"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputInvert</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputOR"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputOR</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputORTag"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputORTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputObjectsVariable"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputObjectsVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputOffDelay"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputOffDelay</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputStatus"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputSw"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputSw</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputSwTag"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputSwTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputTag"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputTrip"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputTrip</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputValue"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.InputValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.LocalSwitch"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.LocalSwitch</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.LockedOut"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.LockedOut</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputBy"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputBy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputByTag"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputByTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputComments"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputComments</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputDescription"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputDescription</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputFirstOutCausecorrespondingRowNumber"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputFirstOutCausecorrespondingRowNumber</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputInv"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputInv</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputObjectsVariable"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputObjectsVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputRes"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputRes</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputResQ"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputResQ</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputResTag"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputResTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputResult10"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputResult10</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputStatus"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputSw"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputSw</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputSwTag"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputSwTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputTag"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.OutputTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.PulsedBehavior"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.PulsedBehavior</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ResetAllOutputs"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.ResetAllOutputs</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.Tagged"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.Tagged</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedFirstOutTag"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedFirstOutTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputAlarmThreshold"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedInputAlarmThreshold</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputHandswitchState"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedInputHandswitchState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputInvert"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedInputInvert</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputObjectsValue"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedInputObjectsValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputPulseOption"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedInputPulseOption</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputTimeDelay"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedInputTimeDelay</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputTripThreshold"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedInputTripThreshold</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputTripWhenHigh"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedInputTripWhenHigh</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputInvert"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedOutputInvert</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputLocalSwitchState"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedOutputLocalSwitchState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputObjectsValue"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedOutputObjectsValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputUseReset"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.TrackedOutputUseReset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UseDefaultPeriods"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.UseDefaultPeriods</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UseLocalSwitchesForOutputs"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.UseLocalSwitchesForOutputs</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UseOutputResets"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.UseOutputResets</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UsePreferenceUnit"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect.UsePreferenceUnit</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdcauseandeffect.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdcauseandeffect-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class<a class="headerlink" href="#usdcauseandeffect-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdcauseandeffect.</span></span><span class="sig-name descname"><span class="pre">UsdCauseAndEffect</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcauseandeffect.html#UsdCauseAndEffect"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD CauseAndEffect Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD CauseAndEffect Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect" title="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect" title="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code></a></p>
+</dd>
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AddASwitchOnlyInput">
+<span class="sig-name descname"><span class="pre">AddASwitchOnlyInput</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcauseandeffect.html#UsdCauseAndEffect.AddASwitchOnlyInput"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AddASwitchOnlyInput" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CauseAndEffect AddASwitchOnlyInput message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AddAnEffectWithNoOutputConnection">
+<span class="sig-name descname"><span class="pre">AddAnEffectWithNoOutputConnection</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcauseandeffect.html#UsdCauseAndEffect.AddAnEffectWithNoOutputConnection"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AddAnEffectWithNoOutputConnection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CauseAndEffect AddAnEffectWithNoOutputConnection message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmEnable1Disable0AllAlarms">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmEnable1Disable0AllAlarms</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmEnable1Disable0AllAlarms" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmEnable1Disable0AllAlarms.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmGroup">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmGroup</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmGroup" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmGroup.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputEnable1Disable0">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputEnable1Disable0</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputEnable1Disable0" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputEnable1Disable0.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputNegRateLimit">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputNegRateLimit</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputNegRateLimit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputNegRateLimit.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputNegRatePriority">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputNegRatePriority</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputNegRatePriority" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputNegRatePriority.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputPosRateLimit">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputPosRateLimit</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputPosRateLimit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputPosRateLimit.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputPosRatePriority">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputPosRatePriority</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputPosRatePriority" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputPosRatePriority.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputPreAlarmPriority">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputPreAlarmPriority</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputPreAlarmPriority" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputPreAlarmPriority.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateDeadBand">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputRateDeadBand</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateDeadBand" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputRateDeadBand.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateMaximum">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputRateMaximum</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateMaximum" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputRateMaximum.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateMinimum">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputRateMinimum</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateMinimum" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputRateMinimum.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputRateStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputRateStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputRateStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputTripPriority">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputTripPriority</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputTripPriority" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputTripPriority.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueDeadBand">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputValueDeadBand</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueDeadBand" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputValueDeadBand.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueMaximum">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputValueMaximum</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueMaximum" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputValueMaximum.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueMinimum">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputValueMinimum</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueMinimum" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputValueMinimum.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmInputValueStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmInputValueStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmInputValueStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputEnable1Disable0">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmOutputEnable1Disable0</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputEnable1Disable0" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmOutputEnable1Disable0.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputNormalState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmOutputNormalState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputNormalState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmOutputNormalState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputOffCustomState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmOutputOffCustomState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputOffCustomState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmOutputOffCustomState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputOnCustomState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmOutputOnCustomState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputOnCustomState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmOutputOnCustomState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputPriority">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmOutputPriority</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputPriority" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmOutputPriority.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmOutputState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmOutputState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmOutputStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmOutputStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmOutputType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlarmOutputType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlarmOutputType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlwaysUpdateOutputObject">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlwaysUpdateOutputObject</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AlwaysUpdateOutputObject" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect AlwaysUpdateOutputObject.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.BypassAllOutputs">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BypassAllOutputs</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.BypassAllOutputs" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect BypassAllOutputs.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorForExportedVariable">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorForExportedVariable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcauseandeffect.html#UsdCauseAndEffect.CallUpVariableNavigatorForExportedVariable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorForExportedVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CauseAndEffect CallUpVariableNavigatorForExportedVariable message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorForImportedVariable">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorForImportedVariable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcauseandeffect.html#UsdCauseAndEffect.CallUpVariableNavigatorForImportedVariable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorForImportedVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CauseAndEffect CallUpVariableNavigatorForImportedVariable message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorToInputAVariable">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorToInputAVariable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcauseandeffect.html#UsdCauseAndEffect.CallUpVariableNavigatorToInputAVariable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorToInputAVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CauseAndEffect CallUpVariableNavigatorToInputAVariable message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorToOutputVariable">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorToOutputVariable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcauseandeffect.html#UsdCauseAndEffect.CallUpVariableNavigatorToOutputVariable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorToOutputVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CauseAndEffect CallUpVariableNavigatorToOutputVariable message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ControlPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ControlPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect ControlPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ControlStepSize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlStepSize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ControlStepSize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect ControlStepSize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DefaultForOutputInvert">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DefaultForOutputInvert</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DefaultForOutputInvert" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect DefaultForOutputInvert.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DeleteAnExportedVariableAttachment">
+<span class="sig-name descname"><span class="pre">DeleteAnExportedVariableAttachment</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcauseandeffect.html#UsdCauseAndEffect.DeleteAnExportedVariableAttachment"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DeleteAnExportedVariableAttachment" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CauseAndEffect DeleteAnExportedVariableAttachment message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DeleteAnImportedVariableAttachment">
+<span class="sig-name descname"><span class="pre">DeleteAnImportedVariableAttachment</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcauseandeffect.html#UsdCauseAndEffect.DeleteAnImportedVariableAttachment"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DeleteAnImportedVariableAttachment" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CauseAndEffect DeleteAnImportedVariableAttachment message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.Elements">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Elements</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.Elements" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect Elements.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ExcludeFromColdInitialize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExcludeFromColdInitialize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ExcludeFromColdInitialize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect ExcludeFromColdInitialize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.FirstOut">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FirstOut</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.FirstOut" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect FirstOut.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.FirstOutTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FirstOutTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.FirstOutTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect FirstOutTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.HandSwitchPulseDuration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HandSwitchPulseDuration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.HandSwitchPulseDuration" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect HandSwitchPulseDuration.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputAlarm">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputAlarm</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputAlarm" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputAlarm.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputComments">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputComments</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputComments" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputComments.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputDescription">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputDescription</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputDescription" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputDescription.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputHandswitchState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputHandswitchState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputHandswitchState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputHandswitchState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputHigh">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputHigh</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputHigh" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputHigh.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputInv">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputInv</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputInv" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputInv.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputInvert">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputInvert</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputInvert" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputInvert.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputOR">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputOR</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputOR" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputOR.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputORTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputORTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputORTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputORTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputObjectsVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputObjectsVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputObjectsVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputObjectsVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputOffDelay">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputOffDelay</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputOffDelay" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputOffDelay.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputSw">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputSw</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputSw" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputSw.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputSwTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputSwTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputSwTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputSwTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputTrip">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputTrip</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputTrip" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputTrip.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.InputValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect InputValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.LocalSwitch">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LocalSwitch</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.LocalSwitch" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect LocalSwitch.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.LockedOut">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LockedOut</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.LockedOut" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect LockedOut.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputBy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputBy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputBy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputBy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputByTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputByTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputByTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputByTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputComments">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputComments</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputComments" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputComments.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputDescription">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputDescription</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputDescription" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputDescription.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputFirstOutCausecorrespondingRowNumber">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputFirstOutCausecorrespondingRowNumber</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputFirstOutCausecorrespondingRowNumber" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputFirstOutCausecorrespondingRowNumber.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputInv">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputInv</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputInv" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputInv.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputObjectsVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputObjectsVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputObjectsVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputObjectsVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputRes">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputRes</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputRes" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputRes.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputResQ">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputResQ</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputResQ" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputResQ.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputResTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputResTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputResTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputResTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputResult10">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputResult10</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputResult10" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputResult10.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputSw">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputSw</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputSw" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputSw.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputSwTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputSwTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputSwTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputSwTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.OutputTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect OutputTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.PulsedBehavior">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PulsedBehavior</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.PulsedBehavior" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect PulsedBehavior.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ResetAllOutputs">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ResetAllOutputs</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.ResetAllOutputs" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect ResetAllOutputs.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.Tagged">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Tagged</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.Tagged" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect Tagged.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedFirstOutTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedFirstOutTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedFirstOutTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedFirstOutTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputAlarmThreshold">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedInputAlarmThreshold</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputAlarmThreshold" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedInputAlarmThreshold.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputHandswitchState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedInputHandswitchState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputHandswitchState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedInputHandswitchState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputInvert">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedInputInvert</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputInvert" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedInputInvert.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputObjectsValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedInputObjectsValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputObjectsValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedInputObjectsValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputPulseOption">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedInputPulseOption</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputPulseOption" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedInputPulseOption.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputTimeDelay">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedInputTimeDelay</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputTimeDelay" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedInputTimeDelay.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputTripThreshold">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedInputTripThreshold</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputTripThreshold" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedInputTripThreshold.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputTripWhenHigh">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedInputTripWhenHigh</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedInputTripWhenHigh" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedInputTripWhenHigh.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputInvert">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedOutputInvert</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputInvert" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedOutputInvert.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputLocalSwitchState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedOutputLocalSwitchState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputLocalSwitchState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedOutputLocalSwitchState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputObjectsValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedOutputObjectsValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputObjectsValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedOutputObjectsValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputUseReset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedOutputUseReset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.TrackedOutputUseReset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect TrackedOutputUseReset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UseDefaultPeriods">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultPeriods</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UseDefaultPeriods" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect UseDefaultPeriods.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UseLocalSwitchesForOutputs">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseLocalSwitchesForOutputs</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UseLocalSwitchesForOutputs" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect UseLocalSwitchesForOutputs.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UseOutputResets">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseOutputResets</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UseOutputResets" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect UseOutputResets.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UsePreferenceUnit">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UsePreferenceUnit</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.UsePreferenceUnit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CauseAndEffect UsePreferenceUnit.</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdbooleanxor.html" class="btn btn-neutral float-left" title="UsdBooleanXOr class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdcentrifuge.html" class="btn btn-neutral float-right" title="UsdCentrifuge class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+``UsdCrusher`` class
+======================
+
+.. autoclass:: unisimconnect.usdops.usdcrusher.UsdCrusher
+	:members:

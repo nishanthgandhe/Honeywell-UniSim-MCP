@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>unisimconnect.usdapi.unisimdesigneoapi &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
+        <script src="../../../_static/jquery.js"></script>
+        <script src="../../../_static/underscore.js"></script>
+        <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../../_static/doctools.js"></script>
+        <script src="../../../_static/sphinx_highlight.js"></script>
+    <script src="../../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link href="../../../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../../../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../../../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../../index.html" class="icon icon-home"></a></li>
+          <li class="breadcrumb-item"><a href="../../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">unisimconnect.usdapi.unisimdesigneoapi</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for unisimconnect.usdapi.unisimdesigneoapi</h1><div class="highlight"><pre>
+<span></span><span class="sd">&quot;&quot;&quot; UniSim EO API</span>
+<span class="sd">    Copyright (c) 2023-2025 Honeywell International</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="kn">import</span> <span class="nn">sys</span><span class="o">,</span> <span class="nn">time</span><span class="o">,</span> <span class="nn">re</span>
+<span class="kn">from</span> <span class="nn">.unisimdesignapi</span> <span class="kn">import</span> <span class="n">UniSimDesign</span>
+<span class="kn">from</span> <span class="nn">unisimconnect.usdopseo.usdeounitop</span> <span class="kn">import</span> <span class="n">UsdEoOperation</span>
+
+<div class="viewcode-block" id="UniSimDesignEo"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo">[docs]</a><span class="k">class</span> <span class="nc">UniSimDesignEo</span><span class="p">(</span><span class="n">UniSimDesign</span><span class="p">):</span>
+    <span class="sd">&quot;&quot;&quot;USD EO accessor class wrapper</span>
+
+<span class="sd">    The object :class:`UniSimDesignEo` provides top level access to launch a new</span>
+<span class="sd">    instance of UniSim Design (USD) that includes EO methods, or attach to an</span>
+<span class="sd">    existing running instance. Various methods are provided to allow you to</span>
+<span class="sd">    directly interact with the underlying USD model or to access other classes to</span>
+<span class="sd">    perform specific activities. All scripts using the API employ</span>
+<span class="sd">    :class:`UniSimDesignEo` as the major gateway component to application interaction.</span>
+
+<span class="sd">    :param case_path: Full path to UniSim Design case file (.usc) or a process</span>
+<span class="sd">        ID corresponding to a running instance of USD</span>
+<span class="sd">    :type case_path: str (denoting the path to a .usc file) or int (denoting the</span>
+<span class="sd">        process ID of a running USD instance), optional</span>
+<span class="sd">    :param preference_file: Full path to a UniSim Design preference file</span>
+<span class="sd">    :type preference_file: str, optional</span>
+<span class="sd">    :param visible: Whether the launched application should be made visible on</span>
+<span class="sd">        screen. Defaults to ``True``</span>
+<span class="sd">    :type visible: bool, optional</span>
+<span class="sd">    :param use_logger: Whether to log diagnostics to file. Defaults to ``False``</span>
+<span class="sd">    :type use_logger: bool, optional</span>
+<span class="sd">    :param logger: Users logger instance to use for logging</span>
+<span class="sd">    :type logger: logging.Logger, optional</span>
+<span class="sd">    :param load_flowsheet: Whether to load flowsheet metadata. Defaults to</span>
+<span class="sd">        ``True``</span>
+<span class="sd">    :type load_flowsheet: bool, optional</span>
+<span class="sd">    :param load_basismanager: Whether to load basis manager. Recommend to </span>
+<span class="sd">        disable when using EO. Defaults to ``True``</span>
+<span class="sd">    :type load_basismanager: bool, optional</span>
+<span class="sd">    :param use_remote: Whether to use remote communicator. Defaults to ``False``</span>
+<span class="sd">    :type use_remote: bool, optional</span>
+<span class="sd">    :param url: Web address of properly configured remote server.</span>
+<span class="sd">    :type url: str, optional</span>
+<span class="sd">    :param auth: Authentication credentials of remote server (username,</span>
+<span class="sd">        password, orderkey)</span>
+<span class="sd">    :type auth: tuple (str,str,str), optional</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">case_path</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">preference_file</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">visible</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+            <span class="n">use_logger</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">logger</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">load_flowsheet</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">load_basismanager</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+            <span class="n">use_remote</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">use_azure</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">url</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">auth</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Constructor</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">case_path</span><span class="p">,</span> <span class="n">preference_file</span><span class="p">,</span> <span class="n">visible</span><span class="p">,</span> <span class="n">use_logger</span><span class="p">,</span> <span class="n">logger</span><span class="p">,</span>
+            <span class="n">load_flowsheet</span><span class="p">,</span> <span class="n">load_basismanager</span><span class="p">,</span> <span class="n">use_remote</span><span class="p">,</span> <span class="n">use_azure</span><span class="p">,</span>
+            <span class="n">url</span><span class="p">,</span> <span class="n">auth</span><span class="p">)</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">_eo_ops</span> <span class="o">=</span> <span class="p">{}</span> <span class="c1"># for caching parent EO unit op</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_eo_modes</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;Automatic&#39;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">&#39;Manual&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">}</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_eo_engine_types</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;Sequential&#39;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">&#39;Simultaneous&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;Optimization&#39;</span><span class="p">:</span> <span class="mi">3</span><span class="p">}</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_eo_optvar_types</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;Decision&#39;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s1">&#39;Dependent&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">}</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_eo_opt_cases</span> <span class="o">=</span> <span class="p">{}</span>
+
+    <span class="k">def</span> <span class="nf">__run_eo_solver</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Run the EO engine solver for provided EO flowsheet</span>
+
+<span class="sd">        **Internal use only**</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+
+<span class="sd">        .. note:: This method only sends a message to UniSim Design if the EO</span>
+<span class="sd">            engine is in Manual mode</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="s1">&#39;Manual&#39;</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">get_eo_mode</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">):</span>
+            <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+            <span class="n">eop</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="s1">&#39;Run&#39;</span><span class="p">)</span>
+
+    <span class="c1"># override base</span>
+<div class="viewcode-block" id="UniSimDesignEo.solve"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.solve">[docs]</a>    <span class="k">def</span> <span class="nf">solve</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Explicitly instruct the simulation to solve</span>
+
+<span class="sd">        :param eo_fs: EO flowsheet name to solve</span>
+<span class="sd">        :type eo_fs: str, optional</span>
+
+<span class="sd">        .. note:: If no EO flowsheet name is provided the action applies to</span>
+<span class="sd">            the entire simulation case. If the EO flowsheet name is provided,</span>
+<span class="sd">            the action is applied only to the named EO flowsheet.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_solver</span><span class="o">.</span><span class="n">CanSolve</span> <span class="o">=</span> <span class="kc">True</span> <span class="c1"># sends message</span>
+
+        <span class="n">eo_flowsheet</span> <span class="o">=</span> <span class="n">eo_fs</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">eo_flowsheet</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">__run_eo_solver</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+
+        <span class="c1"># wait until finished</span>
+        <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_delayTime</span><span class="p">)</span>
+        <span class="n">solving</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_solver</span><span class="o">.</span><span class="n">IsSolving</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+        <span class="k">while</span> <span class="n">solving</span><span class="p">:</span>
+            <span class="n">solving</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_solver</span><span class="o">.</span><span class="n">IsSolving</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+            <span class="n">time</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_delayTime</span><span class="p">)</span></div>
+
+    <span class="k">def</span> <span class="nf">_get_eo_object</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">UsdEoOperation</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get raw :class:`UsdEoOperation` object</span>
+
+<span class="sd">        **Internal use only**</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: reference to existing instantiated :class:`UsdEoOperation` object</span>
+<span class="sd">        :rtype: :class:`UsdEoOperation`</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_mode"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_mode">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_mode</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get the current mode of the engine for the provided EO flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :returns: ``&#39;Automatic&#39;`` or ``&#39;Manual&#39;``</span>
+<span class="sd">        :rtype: str</span>
+
+<span class="sd">        .. note:: When the engine type is set to ``&#39;Simultaneous&#39;`` or </span>
+<span class="sd">            ``&#39;Optimization&#39;``, the mode can be ``&#39;Automatic&#39;`` or ``&#39;Manual&#39;``.</span>
+<span class="sd">            If the engine type is ``&#39;Sequential&#39;`` the returned mode is always</span>
+<span class="sd">            ``&#39;Automatic&#39;``</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="s1">&#39;:Enum.503&#39;</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_mode"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_mode">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_mode</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">mode</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set the mode of the engine for the provide EO flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param mode: Desired mode for EO engine: ``&#39;Automatic&#39;`` or ``&#39;Manual&#39;``</span>
+<span class="sd">        :type mode: str</span>
+
+<span class="sd">        .. note:: :func:`set_eo_mode` is only relevant when the engine type is</span>
+<span class="sd">            set to ``&#39;Simultaneous&#39;`` or ``&#39;Optimization&#39;``. Any argument for a</span>
+<span class="sd">            mode other than ``&#39;Automatic&#39;`` or ``&#39;Manual&#39;`` is ignored</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">mode_as_int</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_modes</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">mode</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">mode_as_int</span> <span class="o">!=</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+            <span class="n">cur_val</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_modes</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="s1">&#39;:Enum.503&#39;</span><span class="p">))</span>
+            <span class="k">if</span> <span class="n">mode_as_int</span> <span class="o">!=</span> <span class="n">cur_val</span><span class="p">:</span>
+                <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="s1">&#39;:Enum.503&#39;</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">mode_as_int</span><span class="p">))</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_engine"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_engine</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span><span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get the current engine type for the provided EO flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: ``&#39;Sequential&#39;``, ``&#39;Simultaneous&#39;`` or ``&#39;Optimization&#39;``</span>
+<span class="sd">        :rtype: str</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="s1">&#39;:Enum.500&#39;</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_engine"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_engine">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_engine</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">engine</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set the engine type for the provided EO flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param engine: Desired EO engine type: ``&#39;Sequential&#39;``,</span>
+<span class="sd">            ``&#39;Simultaneous&#39;`` or ``&#39;Optimization&#39;``</span>
+<span class="sd">        :type engine: str</span>
+
+<span class="sd">        .. note:: No action is taken if an invalid engine type is provided</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eng_as_int</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_engine_types</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">engine</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">eng_as_int</span> <span class="o">!=</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+            <span class="n">cur_val</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_engine_types</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="s1">&#39;:Enum.500&#39;</span><span class="p">))</span>
+            <span class="k">if</span> <span class="n">eng_as_int</span> <span class="o">!=</span> <span class="n">cur_val</span><span class="p">:</span>
+                <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="s1">&#39;:Enum.500&#39;</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="n">eng_as_int</span><span class="p">))</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_specset"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_specset">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_specset</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get name of currently active specification set for the provided EO</span>
+<span class="sd">        flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: Name of currently active specification set</span>
+<span class="sd">        :rtype: str</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="s1">&#39;Document.EngineTracker.SpecManager.ActiveSpecSet.Name&#39;</span>
+        <span class="k">return</span> <span class="nb">str</span><span class="p">(</span><span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.505.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">))</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_specset"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_specset">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_specset</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set an existing specification set for the provided EO flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param name: Name of existing specification set</span>
+<span class="sd">        :type name: str</span>
+
+<span class="sd">        .. note:: Specification sets can be linked to engine, thus changing the</span>
+<span class="sd">            EO engine can cause the active specification to change</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">message</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;SetCaseActiveSpecSet </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">eop</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">message</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_optproblem"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_optproblem</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get name of currently set EO optimization problem from the provided</span>
+<span class="sd">        EO flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: Name of currently set EO optimization problem</span>
+<span class="sd">        :rtype: str</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="s1">&#39;:Enum.505&#39;</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_optproblem"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_optproblem</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set the target EO optimization problem from the set of existing</span>
+<span class="sd">        problems</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param name: Name of desired EO optimization problem</span>
+<span class="sd">        :type name: str</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="s1">&#39;Document._ExternalSimUpdater.OptEngineNames&#39;</span>
+        <span class="n">probnames</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.505.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">).[]&#39;</span><span class="p">)</span>
+        <span class="n">myprob</span> <span class="o">=</span> <span class="n">name</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">myprob</span> <span class="ow">in</span> <span class="nb">set</span><span class="p">(</span><span class="n">probnames</span><span class="p">):</span>
+            <span class="n">idx</span> <span class="o">=</span> <span class="n">probnames</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="n">myprob</span><span class="p">)</span>
+            <span class="n">cur_idx</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="s1">&#39;:Enum.505&#39;</span><span class="p">)</span>
+            <span class="n">is_current</span> <span class="o">=</span> <span class="p">(</span><span class="n">cur_idx</span> <span class="o">==</span> <span class="n">idx</span><span class="p">)</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">is_current</span><span class="p">:</span>
+                <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="s1">&#39;:Enum.505&#39;</span><span class="p">,</span> <span class="n">idx</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_optproblem_var"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_optproblem_var</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vunits</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get EO optimization problem decision variable current value</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization decision variable tag in format</span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vunits: EO optimization decision variable units of measure</span>
+<span class="sd">        :type vunits: str, optional</span>
+<span class="sd">        :return: EO optimization decision variable current value</span>
+<span class="sd">        :rtype: float</span>
+
+<span class="sd">        .. note::</span>
+<span class="sd">            - The variable name ``&#39;vname&#39;`` format must be provided as a</span>
+<span class="sd">              combination of unitop (element) and variable name</span>
+<span class="sd">            - For example, a unitop (element) ``&#39;Orifice-100&#39;`` and variable</span>
+<span class="sd">              ``&#39;Diameter&#39;``, requires a ``&#39;vname&#39;`` of ``&#39;Orifice-100.Diameter&#39;``</span>
+<span class="sd">            - If the variable was an inlet port and we wanted the fluid temperature,</span>
+<span class="sd">              the provide ``&#39;vname&#39;`` would be: ``&#39;Orifice.Inlet:Fluid.Temperature&#39;``</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.DecisionRealVariables[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+
+        <span class="k">return</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_optproblem_var"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_optproblem_var</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vvalue</span><span class="p">,</span> <span class="n">vunits</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set EO optimization problem decision variable value (guess)</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization decision variable tag in format</span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vvalue: Value of decision variable</span>
+<span class="sd">        :type vvalue: float</span>
+<span class="sd">        :param vunits: EO optimization decision variable units of measure</span>
+<span class="sd">        :type vunits: str, optional</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.DecisionRealVariables[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+        <span class="n">current_val</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">current_val</span> <span class="o">!=</span> <span class="n">vvalue</span><span class="p">:</span>
+            <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vvalue</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_optproblem_var_status"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_status">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_optproblem_var_status</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vtype</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get EO optimization problem variable activity status</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization variable tag in format </span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vtype: EO optimization variable type (Decision or Dependent)</span>
+<span class="sd">        :type vtype: str</span>
+<span class="sd">        :return: EO optimization variable activity status (inactive=0 or active=1)</span>
+<span class="sd">        :rtype: int</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">vtype_as_int</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_optvar_types</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">vtype</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">vtype_as_int</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_empty</span><span class="p">)</span>
+
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.</span><span class="si">{</span><span class="n">vtype</span><span class="si">}</span><span class="s1">VariablesActive[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+
+        <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">))</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_optproblem_var_status"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_status">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_optproblem_var_status</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vtype</span><span class="p">,</span> <span class="n">vstatus</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set EO optimization problem variable status to inactive or active</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization variable tag in format</span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vtype: EO optimization variable type (Decision or Dependent)</span>
+<span class="sd">        :type vtype: str</span>
+<span class="sd">        :param vstatus: EO optimization variable activity status (inactive=0 or</span>
+<span class="sd">            active=1)</span>
+<span class="sd">        :type vstatus: int</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">vtype_as_int</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_optvar_types</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">vtype</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">vtype_as_int</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">return</span>
+
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.</span><span class="si">{</span><span class="n">vtype</span><span class="si">}</span><span class="s1">VariablesActive[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+        <span class="n">current_status</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">current_status</span> <span class="o">!=</span> <span class="n">vstatus</span><span class="p">:</span>
+            <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vstatus</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_optproblem_var_maxstep"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_maxstep">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_optproblem_var_maxstep</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vtype</span><span class="p">,</span>
+                                      <span class="n">vunits</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get EO optimization problem variable maxstep value</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization variable tag in format</span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vtype: EO optimization variable type (Decision or Dependent)</span>
+<span class="sd">        :type vtype: str</span>
+<span class="sd">        :param vunits: EO optimization variable units of measure</span>
+<span class="sd">        :type vunits: str, optional</span>
+<span class="sd">        :return: EO optimization variable maxstep value</span>
+<span class="sd">        :rtype: float</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">vtype_as_int</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_optvar_types</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">vtype</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">vtype_as_int</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_empty</span>
+
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.</span><span class="si">{</span><span class="n">vtype</span><span class="si">}</span><span class="s1">MaxSteps[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+
+        <span class="k">return</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_optproblem_var_maxstep"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_maxstep">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_optproblem_var_maxstep</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vtype</span><span class="p">,</span> <span class="n">vmstep</span><span class="p">,</span>
+                                      <span class="n">vunits</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set EO optimization problem variable maxstep value</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization variable tag in format</span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vtype: EO optimization variable type (Decision or Dependent)</span>
+<span class="sd">        :type vtype: str</span>
+<span class="sd">        :param vmstep: EO optimization variable maxstep value</span>
+<span class="sd">        :type vmstep: float</span>
+<span class="sd">        :param vunits: EO optimization variable units of measure</span>
+<span class="sd">        :type vunits: str, optional</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">vtype_as_int</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_optvar_types</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">vtype</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">vtype_as_int</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">return</span>
+
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.</span><span class="si">{</span><span class="n">vtype</span><span class="si">}</span><span class="s1">MaxSteps[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+        <span class="n">current_maxstep</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">current_maxstep</span> <span class="o">!=</span> <span class="n">vmstep</span> <span class="ow">and</span> <span class="n">vmstep</span> <span class="o">&gt;=</span> <span class="mf">0.</span><span class="p">:</span>
+            <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vmstep</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_optproblem_var_bounds"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_bounds">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_optproblem_var_bounds</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vtype</span><span class="p">,</span> <span class="n">vunits</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Get EO optimization problem variable lower and upper bounds</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization variable tag in format</span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vtype: EO optimization variable type (Decision or Dependent)</span>
+<span class="sd">        :type vtype: str</span>
+<span class="sd">        :param vunits: EO optimization variable units of measure</span>
+<span class="sd">        :type vunits: str, optional</span>
+<span class="sd">        :return: EO optimization variable lower and upper bounds (lb, ub)</span>
+<span class="sd">        :rtype: tuple (float, float)</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">vtype_as_int</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_optvar_types</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">vtype</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">vtype_as_int</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">return</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_empty</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_empty</span><span class="p">)</span>
+
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.</span><span class="si">{</span><span class="n">vtype</span><span class="si">}</span><span class="s1">LowerBounds[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+        <span class="n">lb</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.</span><span class="si">{</span><span class="n">vtype</span><span class="si">}</span><span class="s1">UpperBounds[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+        <span class="n">ub</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="p">(</span><span class="n">lb</span><span class="p">,</span> <span class="n">ub</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_optproblem_var_bounds"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_bounds">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_optproblem_var_bounds</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vtype</span><span class="p">,</span> <span class="n">vlb</span><span class="p">,</span> <span class="n">vub</span><span class="p">,</span>
+                                     <span class="n">vunits</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set EO optimization problem variable lower and upper bounds</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization variable tag in format</span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vtype: EO optimization variable type (Decision or Dependent)</span>
+<span class="sd">        :type vtype: str</span>
+<span class="sd">        :param vlb: EO optimization variable lower bound value</span>
+<span class="sd">        :type vlb: float</span>
+<span class="sd">        :param vub: EO optimization variable upper bound value</span>
+<span class="sd">        :type vub: float</span>
+<span class="sd">        :param vunits: EO optimization variable units of measure</span>
+<span class="sd">        :type vunits: str, optional</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">vtype_as_int</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_optvar_types</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">vtype</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">vtype_as_int</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">return</span>
+
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.</span><span class="si">{</span><span class="n">vtype</span><span class="si">}</span><span class="s1">LowerBounds[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+        <span class="n">current_lb</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">current_lb</span> <span class="o">!=</span> <span class="n">vlb</span><span class="p">:</span>
+            <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vlb</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span>
+
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.</span><span class="si">{</span><span class="n">vtype</span><span class="si">}</span><span class="s1">UpperBounds[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+        <span class="n">current_ub</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">current_ub</span> <span class="o">!=</span> <span class="n">vub</span><span class="p">:</span>
+            <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vub</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_optproblem_cost"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_cost">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_optproblem_cost</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vunits</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get EO optimization problem objective function cost parameter</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization variable tag in format</span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vunits: EO optimization objective function cost units of measure</span>
+<span class="sd">        :type vunits: str, optional</span>
+<span class="sd">        :return: chosen EO optimization objective function value</span>
+<span class="sd">        :rtype: float</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.ObjectiveFunctionShell.ObjectiveFunction.ObjectiveEquation.y[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+
+        <span class="k">return</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_optproblem_cost"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_cost">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_optproblem_cost</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">pname</span><span class="p">,</span> <span class="n">vname</span><span class="p">,</span> <span class="n">vcost</span><span class="p">,</span> <span class="n">vunits</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set EO optimization problem objective function cost parameter</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param pname: Name of EO optimization problem</span>
+<span class="sd">        :type pname: str</span>
+<span class="sd">        :param vname: Name of EO optimization variable tag in format</span>
+<span class="sd">            ``&#39;EoUnitOpName.VarName&#39;``</span>
+<span class="sd">        :type vname: str</span>
+<span class="sd">        :param vcost: EO optimization objective value</span>
+<span class="sd">        :type vcost: float</span>
+<span class="sd">        :param vunits: EO optimization objective function cost units of measure</span>
+<span class="sd">        :type vunits: str, optional</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">element</span><span class="p">,</span> <span class="n">evarname</span> <span class="o">=</span> <span class="n">vname</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">maxsplit</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+        <span class="n">varname</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Elements[</span><span class="si">{</span><span class="n">element</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">evarname</span><span class="si">}</span><span class="s1">&#39;</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Document.Engines[</span><span class="si">{</span><span class="n">pname</span><span class="si">}</span><span class="s1">].OptimisationProblem.ObjectiveFunctionShell.ObjectiveFunction.ObjectiveEquation.y[</span><span class="si">{</span><span class="n">varname</span><span class="si">}</span><span class="s1">]&#39;</span>
+        <span class="n">moniker</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span>
+        <span class="n">current_cost</span> <span class="o">=</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">current_cost</span> <span class="o">!=</span> <span class="n">vcost</span><span class="p">:</span>
+            <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="n">moniker</span><span class="p">,</span> <span class="n">vcost</span><span class="p">,</span> <span class="n">vunits</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_engine_status"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_status">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_engine_status</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get the engine solution status for the provide EO flowsheet</span>
+
+<span class="sd">        Gets the internal engine convergence status</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: ``True`` if the engine has successfully converged, ``False``</span>
+<span class="sd">            otherwise</span>
+<span class="sd">        :rtype: bool</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="s1">&#39;Document.EngineTracker.DefaultEngines[Process].IsConverged&#39;</span>
+        <span class="k">return</span> <span class="nb">bool</span><span class="p">(</span><span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">))</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_engine_dof"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_dof">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_engine_dof</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get the engine degrees of freedom (DOF) for the provide EO flowsheet</span>
+
+<span class="sd">        Get the internal simultaneous (or optimization) problem DOF</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: DOF of the (simultaneous or optimization) problem attached to</span>
+<span class="sd">            the engine</span>
+<span class="sd">        :rtype: int</span>
+
+<span class="sd">        .. note:: :func:`get_eo_engine_dof` is only applicable for an engine</span>
+<span class="sd">            type of ``Simultaneous`` or ``Optimization``</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="s1">&#39;Document.EngineTracker.DefaultEngines[Process].DoF&#39;</span>
+        <span class="n">engineType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">get_eo_engine</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">engineType</span> <span class="o">==</span> <span class="s1">&#39;Simultaneous&#39;</span> <span class="ow">or</span> <span class="n">engineType</span> <span class="o">==</span> <span class="s1">&#39;Optimization&#39;</span><span class="p">:</span>
+            <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">))</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="k">return</span> <span class="mi">0</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_solver_iters"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_iters">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_solver_iters</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get the engine solvers iteration count for the provide EO flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: Iteration count from the Newton solver</span>
+<span class="sd">        :rtype: int</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="s1">&#39;Document.EngineTracker.DefaultEngines[Process].Solver.TotalIterations&#39;</span>
+        <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">))</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_solver_totaltime"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_totaltime">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_solver_totaltime</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get the engine solvers total solution time for the provide EO</span>
+<span class="sd">        flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: Total solution time from the Newton solver</span>
+<span class="sd">            (includes all model structure changes)</span>
+<span class="sd">        :rtype: float</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="s1">&#39;Document.EngineTracker.DefaultEngines[Process].Solver.TotalSolveTime&#39;</span>
+        <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">))</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_solver_time"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_time">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_solver_time</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get the engine solvers solution time of the last converged instance</span>
+<span class="sd">        for the provide EO flowsheet</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: Solution time from the Newton solver (last converged instance</span>
+<span class="sd">            only)</span>
+<span class="sd">        :rtype: float</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="n">token</span> <span class="o">=</span> <span class="s1">&#39;Document.EngineTracker.DefaultEngines[Process].Solver.SolveTime&#39;</span>
+        <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">))</span></div>
+
+    <span class="k">def</span> <span class="nf">__get_eo_op</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">UsdEoOperation</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Cache the EO flowsheet (operation) reference to avoid conjuring up</span>
+<span class="sd">        new instances whenever referenced</span>
+
+<span class="sd">        **Internal use only**</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :return: reference to existing instantiated :class:`UsdEoOperation` object</span>
+<span class="sd">        :rtype: :class:`UsdEoOperation`</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_eo_ops</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">eop</span> <span class="o">==</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">eop</span> <span class="o">=</span> <span class="n">UsdEoOperation</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_simcase</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">)</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_eo_ops</span><span class="p">[</span><span class="n">eo_fs</span><span class="p">]</span> <span class="o">=</span> <span class="n">eop</span>
+        <span class="k">return</span> <span class="n">eop</span>
+
+    <span class="k">def</span> <span class="nf">_validate_specified</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">eo_op</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Determine whether a variable, in provided EO flowsheet and unitop</span>
+<span class="sd">        (element), is specifiable</span>
+
+<span class="sd">        **Internal use only**</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param eo_op: Name of EO unit operation (element) within EO flowsheet</span>
+<span class="sd">        :type eo_op: str</span>
+<span class="sd">        :param name: Name of EO variable</span>
+<span class="sd">        :type name: str</span>
+<span class="sd">        :raises NameError: if eo_fs, eo_op or name cannot be resolved</span>
+<span class="sd">        :return: ``True`` or ``False``</span>
+<span class="sd">        :rtype: bool</span>
+
+<span class="sd">        .. warning:: This method is only for USD EO unitop variables in the</span>
+<span class="sd">            nominated EO flowsheet</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+            <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Elements[</span><span class="si">{</span><span class="n">eo_op</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span>
+            <span class="k">return</span> <span class="n">eop</span><span class="o">.</span><span class="n">can_set</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">NameError</span> <span class="k">as</span> <span class="n">err</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Cannot resolve moniker from </span><span class="si">{</span><span class="n">eo_fs</span><span class="si">}</span><span class="s1">, </span><span class="si">{</span><span class="n">eo_op</span><span class="si">}</span><span class="s1"> and </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="n">err</span><span class="p">)</span>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_value"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_value">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_value</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">eo_op</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">unit</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Get value of a variable from the provided EO flowsheet and</span>
+<span class="sd">        unit operation (element)</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param eo_op: Name of EO unit operation (element) within EO flowsheet</span>
+<span class="sd">        :type eo_op: str</span>
+<span class="sd">        :param name: Name of EO variable</span>
+<span class="sd">        :type name: str</span>
+<span class="sd">        :param unit: Unit of measure</span>
+<span class="sd">        :type unit: str, optional</span>
+<span class="sd">        :raises NameError: if eo_fs, eo_op or name cannot be resolved</span>
+<span class="sd">        :return: Value of requested variable name</span>
+<span class="sd">        :rtype: float or float[]</span>
+
+<span class="sd">        .. warning:: This method is only for USD EO unitop variables in the</span>
+<span class="sd">            nominated EO flowsheet</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+            <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Elements[</span><span class="si">{</span><span class="n">eo_op</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span>
+            <span class="k">return</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_value</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">,</span> <span class="n">unit</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">NameError</span> <span class="k">as</span> <span class="n">err</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Cannot resolve moniker from </span><span class="si">{</span><span class="n">eo_fs</span><span class="si">}</span><span class="s1">, </span><span class="si">{</span><span class="n">eo_op</span><span class="si">}</span><span class="s1"> or </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="n">err</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.set_eo_value"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_value">[docs]</a>    <span class="k">def</span> <span class="nf">set_eo_value</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">eo_op</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">val</span><span class="p">,</span> <span class="n">unit</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">):</span>
+        <span class="sd">&quot;&quot;&quot;Set value of a variable from the provided EO flowsheet and</span>
+<span class="sd">        unit operation (element)</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param eo_op: Name of EO unit operation (element) within EO flowsheet</span>
+<span class="sd">        :type eo_op: str</span>
+<span class="sd">        :param name: Name of EO variable</span>
+<span class="sd">        :type name: str</span>
+<span class="sd">        :param val: Require value</span>
+<span class="sd">        :type val: float</span>
+<span class="sd">        :param unit: Unit of measure</span>
+<span class="sd">        :type unit: str, optional</span>
+<span class="sd">        :raises NameError: if eo_fs, eo_op or name cannot be resolved</span>
+
+<span class="sd">        .. warning:: This method is only for USD EO unitop variables in the</span>
+<span class="sd">            nominated EO flowsheet</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_validate_specified</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">,</span> <span class="n">eo_op</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+                <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+                <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Elements[</span><span class="si">{</span><span class="n">eo_op</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span>
+                <span class="n">eop</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">,</span> <span class="n">val</span><span class="p">,</span> <span class="n">unit</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">NameError</span> <span class="k">as</span> <span class="n">err</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Cannot resolve moniker from </span><span class="si">{</span><span class="n">eo_fs</span><span class="si">}</span><span class="s1">, </span><span class="si">{</span><span class="n">eo_op</span><span class="si">}</span><span class="s1"> or </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="n">err</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UniSimDesignEo.get_eo_moniker"><a class="viewcode-back" href="../../../api/usdeoapi.html#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_moniker">[docs]</a>    <span class="k">def</span> <span class="nf">get_eo_moniker</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">eo_fs</span><span class="p">,</span> <span class="n">eo_op</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="sd">&quot;&quot;&quot;Get full internal moniker of the provide EO flowsheet variable</span>
+
+<span class="sd">        :param eo_fs: Name of EO flowsheet</span>
+<span class="sd">        :type eo_fs: str</span>
+<span class="sd">        :param eo_op: Name of EO unit operation (element) within EO flowsheet</span>
+<span class="sd">        :type eo_op: str</span>
+<span class="sd">        :param name: Name of EO variable</span>
+<span class="sd">        :type name: str</span>
+<span class="sd">        :raises NameError: if eo_fs, eo_op or name cannot be resolved</span>
+<span class="sd">        :return: USD EO full moniker string</span>
+<span class="sd">        :rtype: str</span>
+
+<span class="sd">        .. warning:: This method is only for USD EO unitop variables in the</span>
+<span class="sd">            nominated EO flowsheet</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="n">eop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__get_eo_op</span><span class="p">(</span><span class="n">eo_fs</span><span class="p">)</span>
+            <span class="n">token</span> <span class="o">=</span> <span class="sa">f</span><span class="s1">&#39;Elements[</span><span class="si">{</span><span class="n">eo_op</span><span class="si">}</span><span class="s1">].</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span>
+            <span class="k">return</span> <span class="n">eop</span><span class="o">.</span><span class="n">get_moniker</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;:ExtraData.500.(</span><span class="si">{</span><span class="n">token</span><span class="si">}</span><span class="s1">)&#39;</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">NameError</span> <span class="k">as</span> <span class="n">err</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Cannot resolve moniker from </span><span class="si">{</span><span class="n">eo_fs</span><span class="si">}</span><span class="s1">, </span><span class="si">{</span><span class="n">eo_op</span><span class="si">}</span><span class="s1"> or </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="n">err</span><span class="p">)</span></div></div>
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

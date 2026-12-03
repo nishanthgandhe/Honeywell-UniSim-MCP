@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdPumpOp class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdRecycle class" href="usdrecycle.html" />
+    <link rel="prev" title="UsdProcessStream class" href="usdprocessstream.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ActLikeATurbineInDynamics"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ActLikeATurbineInDynamics</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ActualVolFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ActualVolFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.AdiabaticEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.AdiabaticEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.AdiabaticFlagForGVF"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.AdiabaticFlagForGVF</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.BackflowFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.BackflowFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CMEBSetting"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.CMEBSetting</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CMEBStatus"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.CMEBStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Capacity"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.Capacity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CompositionPeriod"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.CompositionPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CreateAndViewNPSHCurve"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.CreateAndViewNPSHCurve()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CreateAndViewPumpCurve"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.CreateAndViewPumpCurve()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CreateNPSHCurve"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.CreateNPSHCurve()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CreatePumpCurve"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.CreatePumpCurve()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CurrentInletGVF"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.CurrentInletGVF</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CurveGVF"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.CurveGVF</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DPAllSlippage"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DPAllSlippage</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DPNoSlippage"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DPNoSlippage</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeleteNPSHCurve"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DeleteNPSHCurve</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeletePumpCurve"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DeletePumpCurve</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaP"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DeltaP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaPExcludingHead"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DeltaPExcludingHead</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaPUnits"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DeltaPUnits</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaT"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DeltaT</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeratingFactorCalc"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DeratingFactorCalc</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignCapacity"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DesignCapacity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DesignEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignEfficiencyFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DesignEfficiencyFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignFlowFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DesignFlowFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignHead"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DesignHead</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignHeadFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DesignHeadFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignPower"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DesignPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignSpeed"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DesignSpeed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DisenableUpset"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DisenableUpset()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DisplacementVolume"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.DisplacementVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.EfficiencyDeratingFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.EfficiencyDeratingFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.EnableNPSHCurves"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.EnableNPSHCurves</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.EnableUpset"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.EnableUpset()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Energy"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.Energy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.EnergyPeriod"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.EnergyPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ExcludeFromColdInitialize"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ExcludeFromColdInitialize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FeedPressure"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FeedPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FeedTemperature"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FeedTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FlowResistancek"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FlowResistancek</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FlowUnitType"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FlowUnitType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FluidHead"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FluidHead</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FluidPower"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FluidPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FluidTorque"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FluidTorque</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FrictionLossFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossFirstOrderTimeConstant"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FrictionLossFirstOrderTimeConstant</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossPower"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FrictionLossPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossTorque"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.FrictionLossTorque</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.GVFOption"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.GVFOption</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Head"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.Head</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.HeadDeratingFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.HeadDeratingFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Holdup"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.Holdup</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ImpellerDiameter"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ImpellerDiameter</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.InletPressureWithCompleteBackFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.InletPressureWithCompleteBackFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.InletPressureWithNoBackFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.InletPressureWithNoBackFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.InternalFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.InternalFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.InternalReliefValveFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.InternalReliefValveFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LinkerGearRatio"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.LinkerGearRatio</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LinkerPowerLoss"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.LinkerPowerLoss</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LiquidVolumeFlowUnits"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.LiquidVolumeFlowUnits</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowLowSpeedOfDesignSpeed"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.LowLowSpeedOfDesignSpeed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowNoSpeedFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.LowNoSpeedFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowNoSpeedResistanceK"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.LowNoSpeedResistanceK</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowSpeedFlowResistanceSizingMassFlowRate"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.LowSpeedFlowResistanceSizingMassFlowRate</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowSpeedFlowResistanceSizingPressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.LowSpeedFlowResistanceSizingPressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowSpeedOfDesignSpeed"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.LowSpeedOfDesignSpeed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionCurrentPerformance"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionCurrentPerformance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionCurrentPower"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionCurrentPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionCurrentSpeed"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionCurrentSpeed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionDelayTimeOverheating"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionDelayTimeOverheating</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionDelayTimePerformanceDeterioration"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionDelayTimePerformanceDeterioration</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionDelayTimeTotalFailure"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionDelayTimeTotalFailure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionEnableDisable10"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionEnableDisable10</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionFailedPerformancePerformanceDeterioration"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionFailedPerformancePerformanceDeterioration</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionMinimumFlowOverheating"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionMinimumFlowOverheating</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionRampIntervalOverheating"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionRampIntervalOverheating</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionRampIntervalPerformanceDeterioration"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionRampIntervalPerformanceDeterioration</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionStatus"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionStatusGlobalElectricalFailure"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionStatusGlobalElectricalFailure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionUpsetTypes"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionUpsetTypes</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionUseMalfunction"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MalfunctionUseMalfunction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MassFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.MolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Motor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.Motor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.NPSHAvailable"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.NPSHAvailable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.NPSHCurves"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.NPSHCurves</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.NPSHRequired"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.NPSHRequired</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.NSegments"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.NSegments</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffRampMethodSelection"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.OnOffRampMethodSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffShutdownFilter"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.OnOffShutdownFilter</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffStartupRamp"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.OnOffStartupRamp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffSwitch"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.OnOffSwitch</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDDisableInstantSizing"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDDisableInstantSizing</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDFluidMassHeatCapacity"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDFluidMassHeatCapacity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDNumOfOperatingPumps"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDNumOfOperatingPumps</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpAdiabaticEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpAdiabaticEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpConstruction"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpConstruction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpDriverType"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpDriverType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpElecFrequency"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpElecFrequency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpEstimatedEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpEstimatedEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpHead"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpHead</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpIsSpare"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpIsSpare</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpPressureIn"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpPressureIn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpPressureOut"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpPressureOut</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpRatedFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpRatedFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpRatingFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpRatingFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpShutoffDesignP"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpShutoffDesignP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpSpecificGravity"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpSpecificGravity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpType"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDPumpType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDSelectedPumpEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpMinFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDSelectedPumpMinFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpRequiredNPSH"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDSelectedPumpRequiredNPSH</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpSpeed"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDSelectedPumpSpeed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpTempRise"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PEDSelectedPumpTempRise</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PVWorkTermContribution"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PVWorkTermContribution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PVWorkTermEnableContribution"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PVWorkTermEnableContribution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PageTabsEnum"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PageTabsEnum</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PlotAllCurvesOption"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PlotAllCurvesOption</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PlotHeadEfficiencyCurves"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PlotHeadEfficiencyCurves</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PlotTypeHead0Efficiency1Selection"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PlotTypeHead0Efficiency1Selection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Power"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.Power</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PrepareToViewStreamMassCompositions"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PrepareToViewStreamMassCompositions()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PrepareToViewStreamMolarCompositions"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PrepareToViewStreamMolarCompositions()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PrepareToViewStreamVolCompositions"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PrepareToViewStreamVolCompositions()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PressureHead"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PressureHead</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PressureRatio"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PressureRatio</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ProductPressure"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ProductPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ProductTemperature"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ProductTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpCurveCoefficient"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PumpCurveCoefficient</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpCurves"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PumpCurves</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpDynamicCurveFitACoefficient"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PumpDynamicCurveFitACoefficient</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpDynamicCurveFitBCoefficient"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PumpDynamicCurveFitBCoefficient</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpDynamicCurveFitCCoefficient"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PumpDynamicCurveFitCCoefficient</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpStatus"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PumpStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpType"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PumpType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpedFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.PumpedFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.QuadraticCurveFlowBasis"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.QuadraticCurveFlowBasis</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RVOverPressure"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.RVOverPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RVSetPressure"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.RVSetPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RadiusOfGyration"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.RadiusOfGyration</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RestartPower"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.RestartPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RestartSpeed"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.RestartSpeed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RotationalInertia"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.RotationalInertia</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RotationalMass"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.RotationalMass</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ShowOperatingPointOnHeadEfficiencyCurves"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ShowOperatingPointOnHeadEfficiencyCurves</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.SlippageFactor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.SlippageFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.SolidMassFraction"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.SolidMassFraction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.SolidParticleMedianSize"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.SolidParticleMedianSize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Speed"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.Speed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.StaticHeadSetting"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.StaticHeadSetting</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.StdIdealLiqVolFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.StdIdealLiqVolFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ThresholdLinkerPowerLossForResistanceModel"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ThresholdLinkerPowerLossForResistanceModel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ThresholdPowerForResistanceModel"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ThresholdPowerForResistanceModel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ThresholdSpeedForResistanceModel"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ThresholdSpeedForResistanceModel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.TotalRotorTorque"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.TotalRotorTorque</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.TransientRotationalPower"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.TransientRotationalPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.TransientRotationalTorque"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.TransientRotationalTorque</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UnitsOfMalfunctionCurrentPower"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UnitsOfMalfunctionCurrentPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UnitsOfMalfunctionMinimumFlow"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UnitsOfMalfunctionMinimumFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseCharacteristicCurvesAsDynamicsSpec"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseCharacteristicCurvesAsDynamicsSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseCharacteristicCurvesInSteadyState"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseCharacteristicCurvesInSteadyState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseDPPowerCurveTypeOption"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseDPPowerCurveTypeOption</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseEfficiencyAsDynamicsSpec"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseEfficiencyAsDynamicsSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseElectricMotor"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseElectricMotor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseHeadAsDynamicsSpec"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseHeadAsDynamicsSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseIntegratorPeriods"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseIntegratorPeriods</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseLinkerPowerLossAsDynamicsSpec"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseLinkerPowerLossAsDynamicsSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseOldInertialPowerFormulation"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseOldInertialPowerFormulation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UsePowerAsDynamicsSpec"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UsePowerAsDynamicsSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UsePressureRatioAsDynamicsSpec"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UsePressureRatioAsDynamicsSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UsePressureRiseAsDynamicsSpec"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UsePressureRiseAsDynamicsSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseSlurryPump"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseSlurryPump</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseSpeedAsDynamicsSpec"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UseSpeedAsDynamicsSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UsingQuadraticCurve"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.UsingQuadraticCurve</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.VariableStroke"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.VariableStroke</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.VelocityHead"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.VelocityHead</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.VelocityOfFeed"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.VelocityOfFeed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.VelocityOfProduct"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.VelocityOfProduct</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewNPSHCurve"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ViewNPSHCurve()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewNPSHCurveonDoubleClick"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ViewNPSHCurveonDoubleClick()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewPumpCurve"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ViewPumpCurve()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewPumpCurveonDoubleClick"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.ViewPumpCurveonDoubleClick()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.attach_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.attach_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.attach_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.attach_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.attach_ProductStream"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.attach_ProductStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.get_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.get_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.get_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.get_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.get_ProductStream"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp.get_ProductStream()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdpumpop.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdpumpop-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class<a class="headerlink" href="#usdpumpop-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdpumpop.</span></span><span class="sig-name descname"><span class="pre">UsdPumpOp</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD PumpOp Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD PumpOp Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp" title="unisimconnect.usdops.usdpumpop.UsdPumpOp"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdPumpOp</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp" title="unisimconnect.usdops.usdpumpop.UsdPumpOp"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdPumpOp</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ActLikeATurbineInDynamics">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActLikeATurbineInDynamics</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ActLikeATurbineInDynamics" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ActLikeATurbineInDynamics.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ActualVolFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActualVolFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ActualVolFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ActualVolFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.AdiabaticEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AdiabaticEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.AdiabaticEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp AdiabaticEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.AdiabaticFlagForGVF">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AdiabaticFlagForGVF</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.AdiabaticFlagForGVF" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp AdiabaticFlagForGVF.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.BackflowFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BackflowFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.BackflowFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp BackflowFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.CMEBSetting">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CMEBSetting</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CMEBSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp CMEBSetting.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.CMEBStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CMEBStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CMEBStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp CMEBStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.Capacity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Capacity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Capacity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp Capacity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.CompositionPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CompositionPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CompositionPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp CompositionPeriod.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.CreateAndViewNPSHCurve">
+<span class="sig-name descname"><span class="pre">CreateAndViewNPSHCurve</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.CreateAndViewNPSHCurve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CreateAndViewNPSHCurve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp CreateAndViewNPSHCurve message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.CreateAndViewPumpCurve">
+<span class="sig-name descname"><span class="pre">CreateAndViewPumpCurve</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.CreateAndViewPumpCurve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CreateAndViewPumpCurve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp CreateAndViewPumpCurve message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.CreateNPSHCurve">
+<span class="sig-name descname"><span class="pre">CreateNPSHCurve</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.CreateNPSHCurve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CreateNPSHCurve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp CreateNPSHCurve message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.CreatePumpCurve">
+<span class="sig-name descname"><span class="pre">CreatePumpCurve</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.CreatePumpCurve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CreatePumpCurve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp CreatePumpCurve message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.CurrentInletGVF">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentInletGVF</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CurrentInletGVF" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp CurrentInletGVF.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.CurveGVF">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurveGVF</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.CurveGVF" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp CurveGVF.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DPAllSlippage">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DPAllSlippage</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DPAllSlippage" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DPAllSlippage.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DPNoSlippage">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DPNoSlippage</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DPNoSlippage" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DPNoSlippage.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DeleteNPSHCurve">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeleteNPSHCurve</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeleteNPSHCurve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DeleteNPSHCurve.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DeletePumpCurve">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeletePumpCurve</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeletePumpCurve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DeletePumpCurve.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeltaP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DeltaP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaPExcludingHead">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeltaPExcludingHead</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaPExcludingHead" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DeltaPExcludingHead.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaPUnits">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeltaPUnits</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaPUnits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DeltaPUnits.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaT">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeltaT</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeltaT" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DeltaT.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DeratingFactorCalc">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeratingFactorCalc</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DeratingFactorCalc" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DeratingFactorCalc.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignCapacity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignCapacity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignCapacity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DesignCapacity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DesignEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignEfficiencyFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignEfficiencyFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignEfficiencyFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DesignEfficiencyFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignFlowFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignFlowFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignFlowFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DesignFlowFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignHead">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignHead</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignHead" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DesignHead.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignHeadFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignHeadFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignHeadFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DesignHeadFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DesignPower.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignSpeed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DesignSpeed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DesignSpeed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DesignSpeed.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DisenableUpset">
+<span class="sig-name descname"><span class="pre">DisenableUpset</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.DisenableUpset"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DisenableUpset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp DisenableUpset message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.DisplacementVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DisplacementVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.DisplacementVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp DisplacementVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.EfficiencyDeratingFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EfficiencyDeratingFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.EfficiencyDeratingFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp EfficiencyDeratingFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.EnableNPSHCurves">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnableNPSHCurves</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.EnableNPSHCurves" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp EnableNPSHCurves.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.EnableUpset">
+<span class="sig-name descname"><span class="pre">EnableUpset</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.EnableUpset"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.EnableUpset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp EnableUpset message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.Energy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Energy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Energy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp Energy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.EnergyPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnergyPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.EnergyPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp EnergyPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ExcludeFromColdInitialize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExcludeFromColdInitialize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ExcludeFromColdInitialize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ExcludeFromColdInitialize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FeedPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FeedPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FeedPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FeedTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FeedTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FeedTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FlowResistancek">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FlowResistancek</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FlowResistancek" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FlowResistancek.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FlowUnitType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FlowUnitType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FlowUnitType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FlowUnitType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FluidHead">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FluidHead</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FluidHead" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FluidHead.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FluidPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FluidPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FluidPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FluidPower.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FluidTorque">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FluidTorque</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FluidTorque" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FluidTorque.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FrictionLossFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FrictionLossFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossFirstOrderTimeConstant">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FrictionLossFirstOrderTimeConstant</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossFirstOrderTimeConstant" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FrictionLossFirstOrderTimeConstant.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FrictionLossPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FrictionLossPower.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossTorque">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FrictionLossTorque</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.FrictionLossTorque" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp FrictionLossTorque.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.GVFOption">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">GVFOption</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.GVFOption" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp GVFOption.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.Head">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Head</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Head" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp Head.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.HeadDeratingFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeadDeratingFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.HeadDeratingFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp HeadDeratingFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.Holdup">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Holdup</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Holdup" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp Holdup.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ImpellerDiameter">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ImpellerDiameter</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ImpellerDiameter" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ImpellerDiameter.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.InletPressureWithCompleteBackFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InletPressureWithCompleteBackFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.InletPressureWithCompleteBackFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp InletPressureWithCompleteBackFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.InletPressureWithNoBackFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InletPressureWithNoBackFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.InletPressureWithNoBackFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp InletPressureWithNoBackFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.InternalFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InternalFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.InternalFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp InternalFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.InternalReliefValveFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InternalReliefValveFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.InternalReliefValveFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp InternalReliefValveFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.LinkerGearRatio">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LinkerGearRatio</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LinkerGearRatio" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp LinkerGearRatio.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.LinkerPowerLoss">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LinkerPowerLoss</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LinkerPowerLoss" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp LinkerPowerLoss.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.LiquidVolumeFlowUnits">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidVolumeFlowUnits</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LiquidVolumeFlowUnits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp LiquidVolumeFlowUnits.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.LowLowSpeedOfDesignSpeed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LowLowSpeedOfDesignSpeed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowLowSpeedOfDesignSpeed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp LowLowSpeedOfDesignSpeed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.LowNoSpeedFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LowNoSpeedFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowNoSpeedFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp LowNoSpeedFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.LowNoSpeedResistanceK">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LowNoSpeedResistanceK</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowNoSpeedResistanceK" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp LowNoSpeedResistanceK.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.LowSpeedFlowResistanceSizingMassFlowRate">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LowSpeedFlowResistanceSizingMassFlowRate</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowSpeedFlowResistanceSizingMassFlowRate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp LowSpeedFlowResistanceSizingMassFlowRate.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.LowSpeedFlowResistanceSizingPressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LowSpeedFlowResistanceSizingPressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowSpeedFlowResistanceSizingPressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp LowSpeedFlowResistanceSizingPressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.LowSpeedOfDesignSpeed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LowSpeedOfDesignSpeed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.LowSpeedOfDesignSpeed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp LowSpeedOfDesignSpeed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionCurrentPerformance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionCurrentPerformance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionCurrentPerformance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionCurrentPerformance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionCurrentPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionCurrentPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionCurrentPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionCurrentPower.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionCurrentSpeed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionCurrentSpeed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionCurrentSpeed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionCurrentSpeed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionDelayTimeOverheating">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionDelayTimeOverheating</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionDelayTimeOverheating" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionDelayTimeOverheating.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionDelayTimePerformanceDeterioration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionDelayTimePerformanceDeterioration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionDelayTimePerformanceDeterioration" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionDelayTimePerformanceDeterioration.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionDelayTimeTotalFailure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionDelayTimeTotalFailure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionDelayTimeTotalFailure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionDelayTimeTotalFailure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionEnableDisable10">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionEnableDisable10</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionEnableDisable10" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionEnableDisable10.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionFailedPerformancePerformanceDeterioration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionFailedPerformancePerformanceDeterioration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionFailedPerformancePerformanceDeterioration" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionFailedPerformancePerformanceDeterioration.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionMinimumFlowOverheating">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionMinimumFlowOverheating</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionMinimumFlowOverheating" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionMinimumFlowOverheating.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionRampIntervalOverheating">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionRampIntervalOverheating</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionRampIntervalOverheating" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionRampIntervalOverheating.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionRampIntervalPerformanceDeterioration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionRampIntervalPerformanceDeterioration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionRampIntervalPerformanceDeterioration" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionRampIntervalPerformanceDeterioration.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionStatusGlobalElectricalFailure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionStatusGlobalElectricalFailure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionStatusGlobalElectricalFailure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionStatusGlobalElectricalFailure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionUpsetTypes">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionUpsetTypes</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionUpsetTypes" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionUpsetTypes.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionUseMalfunction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionUseMalfunction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MalfunctionUseMalfunction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MalfunctionUseMalfunction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.MolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.MolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp MolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.Motor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Motor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Motor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp Motor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.NPSHAvailable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NPSHAvailable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.NPSHAvailable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp NPSHAvailable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.NPSHCurves">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NPSHCurves</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.NPSHCurves" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp NPSHCurves.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.NPSHRequired">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NPSHRequired</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.NPSHRequired" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp NPSHRequired.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.NSegments">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NSegments</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.NSegments" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp NSegments.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffRampMethodSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OnOffRampMethodSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffRampMethodSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp OnOffRampMethodSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffShutdownFilter">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OnOffShutdownFilter</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffShutdownFilter" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp OnOffShutdownFilter.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffStartupRamp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OnOffStartupRamp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffStartupRamp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp OnOffStartupRamp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffSwitch">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OnOffSwitch</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.OnOffSwitch" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp OnOffSwitch.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDDisableInstantSizing">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDDisableInstantSizing</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDDisableInstantSizing" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDDisableInstantSizing.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDFluidMassHeatCapacity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDFluidMassHeatCapacity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDFluidMassHeatCapacity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDFluidMassHeatCapacity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDNumOfOperatingPumps">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDNumOfOperatingPumps</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDNumOfOperatingPumps" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDNumOfOperatingPumps.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpAdiabaticEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpAdiabaticEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpAdiabaticEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpAdiabaticEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpConstruction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpConstruction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpConstruction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpConstruction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpDriverType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpDriverType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpDriverType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpDriverType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpElecFrequency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpElecFrequency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpElecFrequency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpElecFrequency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpEstimatedEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpEstimatedEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpEstimatedEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpEstimatedEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpHead">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpHead</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpHead" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpHead.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpIsSpare">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpIsSpare</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpIsSpare" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpIsSpare.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpPressureIn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpPressureIn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpPressureIn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpPressureIn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpPressureOut">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpPressureOut</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpPressureOut" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpPressureOut.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpRatedFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpRatedFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpRatedFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpRatedFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpRatingFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpRatingFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpRatingFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpRatingFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpShutoffDesignP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpShutoffDesignP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpShutoffDesignP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpShutoffDesignP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpSpecificGravity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpSpecificGravity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpSpecificGravity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpSpecificGravity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDPumpType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDPumpType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDPumpType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDSelectedPumpEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDSelectedPumpEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpMinFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDSelectedPumpMinFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpMinFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDSelectedPumpMinFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpRequiredNPSH">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDSelectedPumpRequiredNPSH</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpRequiredNPSH" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDSelectedPumpRequiredNPSH.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpSpeed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDSelectedPumpSpeed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpSpeed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDSelectedPumpSpeed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpTempRise">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEDSelectedPumpTempRise</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PEDSelectedPumpTempRise" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PEDSelectedPumpTempRise.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PVWorkTermContribution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PVWorkTermContribution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PVWorkTermContribution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PVWorkTermContribution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PVWorkTermEnableContribution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PVWorkTermEnableContribution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PVWorkTermEnableContribution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PVWorkTermEnableContribution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PageTabsEnum">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PageTabsEnum</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PageTabsEnum" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PageTabsEnum.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PlotAllCurvesOption">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PlotAllCurvesOption</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PlotAllCurvesOption" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PlotAllCurvesOption.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PlotHeadEfficiencyCurves">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PlotHeadEfficiencyCurves</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PlotHeadEfficiencyCurves" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PlotHeadEfficiencyCurves.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PlotTypeHead0Efficiency1Selection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PlotTypeHead0Efficiency1Selection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PlotTypeHead0Efficiency1Selection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PlotTypeHead0Efficiency1Selection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.Power">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Power</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Power" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp Power.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PrepareToViewStreamMassCompositions">
+<span class="sig-name descname"><span class="pre">PrepareToViewStreamMassCompositions</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.PrepareToViewStreamMassCompositions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PrepareToViewStreamMassCompositions" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp PrepareToViewStreamMassCompositions message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PrepareToViewStreamMolarCompositions">
+<span class="sig-name descname"><span class="pre">PrepareToViewStreamMolarCompositions</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.PrepareToViewStreamMolarCompositions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PrepareToViewStreamMolarCompositions" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp PrepareToViewStreamMolarCompositions message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PrepareToViewStreamVolCompositions">
+<span class="sig-name descname"><span class="pre">PrepareToViewStreamVolCompositions</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.PrepareToViewStreamVolCompositions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PrepareToViewStreamVolCompositions" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp PrepareToViewStreamVolCompositions message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PressureHead">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureHead</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PressureHead" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PressureHead.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PressureRatio">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureRatio</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PressureRatio" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PressureRatio.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ProductPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ProductPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ProductPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ProductTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ProductTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ProductTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpCurveCoefficient">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PumpCurveCoefficient</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpCurveCoefficient" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PumpCurveCoefficient.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpCurves">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PumpCurves</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpCurves" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PumpCurves.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpDynamicCurveFitACoefficient">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PumpDynamicCurveFitACoefficient</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpDynamicCurveFitACoefficient" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PumpDynamicCurveFitACoefficient.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpDynamicCurveFitBCoefficient">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PumpDynamicCurveFitBCoefficient</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpDynamicCurveFitBCoefficient" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PumpDynamicCurveFitBCoefficient.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpDynamicCurveFitCCoefficient">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PumpDynamicCurveFitCCoefficient</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpDynamicCurveFitCCoefficient" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PumpDynamicCurveFitCCoefficient.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PumpStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PumpStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PumpType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PumpType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpedFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PumpedFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.PumpedFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp PumpedFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.QuadraticCurveFlowBasis">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">QuadraticCurveFlowBasis</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.QuadraticCurveFlowBasis" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp QuadraticCurveFlowBasis.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.RVOverPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RVOverPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RVOverPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp RVOverPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.RVSetPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RVSetPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RVSetPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp RVSetPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.RadiusOfGyration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RadiusOfGyration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RadiusOfGyration" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp RadiusOfGyration.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.RestartPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RestartPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RestartPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp RestartPower.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.RestartSpeed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RestartSpeed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RestartSpeed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp RestartSpeed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.RotationalInertia">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RotationalInertia</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RotationalInertia" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp RotationalInertia.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.RotationalMass">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RotationalMass</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.RotationalMass" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp RotationalMass.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ShowOperatingPointOnHeadEfficiencyCurves">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ShowOperatingPointOnHeadEfficiencyCurves</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ShowOperatingPointOnHeadEfficiencyCurves" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ShowOperatingPointOnHeadEfficiencyCurves.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.SlippageFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SlippageFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.SlippageFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp SlippageFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.SolidMassFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SolidMassFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.SolidMassFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp SolidMassFraction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.SolidParticleMedianSize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SolidParticleMedianSize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.SolidParticleMedianSize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp SolidParticleMedianSize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.Speed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Speed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.Speed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp Speed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.StaticHeadSetting">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StaticHeadSetting</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.StaticHeadSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp StaticHeadSetting.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.StdIdealLiqVolFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StdIdealLiqVolFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.StdIdealLiqVolFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp StdIdealLiqVolFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ThresholdLinkerPowerLossForResistanceModel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ThresholdLinkerPowerLossForResistanceModel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ThresholdLinkerPowerLossForResistanceModel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ThresholdLinkerPowerLossForResistanceModel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ThresholdPowerForResistanceModel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ThresholdPowerForResistanceModel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ThresholdPowerForResistanceModel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ThresholdPowerForResistanceModel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ThresholdSpeedForResistanceModel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ThresholdSpeedForResistanceModel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ThresholdSpeedForResistanceModel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp ThresholdSpeedForResistanceModel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.TotalRotorTorque">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TotalRotorTorque</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.TotalRotorTorque" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp TotalRotorTorque.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.TransientRotationalPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TransientRotationalPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.TransientRotationalPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp TransientRotationalPower.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.TransientRotationalTorque">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TransientRotationalTorque</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.TransientRotationalTorque" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp TransientRotationalTorque.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UnitsOfMalfunctionCurrentPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UnitsOfMalfunctionCurrentPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UnitsOfMalfunctionCurrentPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UnitsOfMalfunctionCurrentPower.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UnitsOfMalfunctionMinimumFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UnitsOfMalfunctionMinimumFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UnitsOfMalfunctionMinimumFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UnitsOfMalfunctionMinimumFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseCharacteristicCurvesAsDynamicsSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseCharacteristicCurvesAsDynamicsSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseCharacteristicCurvesAsDynamicsSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseCharacteristicCurvesAsDynamicsSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseCharacteristicCurvesInSteadyState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseCharacteristicCurvesInSteadyState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseCharacteristicCurvesInSteadyState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseCharacteristicCurvesInSteadyState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseDPPowerCurveTypeOption">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDPPowerCurveTypeOption</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseDPPowerCurveTypeOption" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseDPPowerCurveTypeOption.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseEfficiencyAsDynamicsSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseEfficiencyAsDynamicsSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseEfficiencyAsDynamicsSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseEfficiencyAsDynamicsSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseElectricMotor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseElectricMotor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseElectricMotor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseElectricMotor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseHeadAsDynamicsSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseHeadAsDynamicsSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseHeadAsDynamicsSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseHeadAsDynamicsSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseIntegratorPeriods">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseIntegratorPeriods</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseIntegratorPeriods" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseIntegratorPeriods.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseLinkerPowerLossAsDynamicsSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseLinkerPowerLossAsDynamicsSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseLinkerPowerLossAsDynamicsSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseLinkerPowerLossAsDynamicsSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseOldInertialPowerFormulation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseOldInertialPowerFormulation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseOldInertialPowerFormulation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseOldInertialPowerFormulation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UsePowerAsDynamicsSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UsePowerAsDynamicsSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UsePowerAsDynamicsSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UsePowerAsDynamicsSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UsePressureRatioAsDynamicsSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UsePressureRatioAsDynamicsSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UsePressureRatioAsDynamicsSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UsePressureRatioAsDynamicsSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UsePressureRiseAsDynamicsSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UsePressureRiseAsDynamicsSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UsePressureRiseAsDynamicsSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UsePressureRiseAsDynamicsSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseSlurryPump">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseSlurryPump</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseSlurryPump" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseSlurryPump.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UseSpeedAsDynamicsSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseSpeedAsDynamicsSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UseSpeedAsDynamicsSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UseSpeedAsDynamicsSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.UsingQuadraticCurve">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UsingQuadraticCurve</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.UsingQuadraticCurve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp UsingQuadraticCurve.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.VariableStroke">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VariableStroke</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.VariableStroke" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp VariableStroke.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.VelocityHead">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VelocityHead</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.VelocityHead" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp VelocityHead.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.VelocityOfFeed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VelocityOfFeed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.VelocityOfFeed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp VelocityOfFeed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.VelocityOfProduct">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VelocityOfProduct</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.VelocityOfProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PumpOp VelocityOfProduct.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewNPSHCurve">
+<span class="sig-name descname"><span class="pre">ViewNPSHCurve</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.ViewNPSHCurve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewNPSHCurve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp ViewNPSHCurve message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewNPSHCurveonDoubleClick">
+<span class="sig-name descname"><span class="pre">ViewNPSHCurveonDoubleClick</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.ViewNPSHCurveonDoubleClick"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewNPSHCurveonDoubleClick" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp ViewNPSHCurveonDoubleClick message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewPumpCurve">
+<span class="sig-name descname"><span class="pre">ViewPumpCurve</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.ViewPumpCurve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewPumpCurve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp ViewPumpCurve message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewPumpCurveonDoubleClick">
+<span class="sig-name descname"><span class="pre">ViewPumpCurveonDoubleClick</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.ViewPumpCurveonDoubleClick"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.ViewPumpCurveonDoubleClick" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the PumpOp ViewPumpCurveonDoubleClick message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.attach_EnergyStream">
+<span class="sig-name descname"><span class="pre">attach_EnergyStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.attach_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.attach_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EnergyStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.attach_FeedStream">
+<span class="sig-name descname"><span class="pre">attach_FeedStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.attach_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.attach_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set FeedStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.attach_ProductStream">
+<span class="sig-name descname"><span class="pre">attach_ProductStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.attach_ProductStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.attach_ProductStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set ProductStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.get_EnergyStream">
+<span class="sig-name descname"><span class="pre">get_EnergyStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.get_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.get_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.get_FeedStream">
+<span class="sig-name descname"><span class="pre">get_FeedStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.get_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.get_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpumpop.UsdPumpOp.get_ProductStream">
+<span class="sig-name descname"><span class="pre">get_ProductStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpumpop.html#UsdPumpOp.get_ProductStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpumpop.UsdPumpOp.get_ProductStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdprocessstream.html" class="btn btn-neutral float-left" title="UsdProcessStream class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdrecycle.html" class="btn btn-neutral float-right" title="UsdRecycle class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

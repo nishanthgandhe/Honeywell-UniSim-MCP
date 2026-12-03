@@ -1,0 +1,5 @@
+``UsdController_MPC`` class
+=============================
+
+.. autoclass:: unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC
+	:members:

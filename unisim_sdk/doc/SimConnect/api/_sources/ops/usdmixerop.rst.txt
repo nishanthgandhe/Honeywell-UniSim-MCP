@@ -1,0 +1,5 @@
+``UsdMixerOp`` class
+======================
+
+.. autoclass:: unisimconnect.usdops.usdmixerop.UsdMixerOp
+	:members:

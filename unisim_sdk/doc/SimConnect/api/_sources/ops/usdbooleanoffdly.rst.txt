@@ -1,0 +1,5 @@
+``UsdBooleanOffDly`` class
+============================
+
+.. autoclass:: unisimconnect.usdops.usdbooleanoffdly.UsdBooleanOffDly
+	:members:

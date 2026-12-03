@@ -1,0 +1,5 @@
+``UsdConveyor`` class
+=======================
+
+.. autoclass:: unisimconnect.usdops.usdconveyor.UsdConveyor
+	:members:

@@ -1,0 +1,75 @@
+<h1>Setting up a Remote Server</h1>
+<p>Using the remote functionality of UniSim Connect (or Altview) requires provisioning a Windows Server instance, installing the required UniSim Design and SimServer applications and setting up the server for communication.</p>
+<p>This section describes the required software installation, configuration and licensing steps to establish a remote server.</p>
+<p>To set up a machine to securely host UniSim Design that can be accessed remotely by python scripts (or AltView) the following highlevel actions are needed:</p>
+<ul>
+  <li>Acquire an appropriate SSL (Secure Socket Layer) certificate and apply it appropriately to permit secure transmission of UniSim API calls</li>
+  <li>Install UniSim Design R520</li>
+  <li>Reference or configure an appropriate UniSim Design Licensing scheme. SimServer needs to reference a full (not run-time) UniSim Design License to launch UniSim Design</li>
+  <li>Install and configure the UniSim Connect server-side application SimServer from the SDK</li>
+  <li>Add SimServer to the list of services administered by Internet Information Services (IIS)</li>
+  <li>Add specific nominated users to the SimServer Access Control List (simservice.acl)</li>
+  <li>Test that the SimServer is set up correctly and ready to host UniSim Design</li>
+</ul>
+<h2>Pre-Requisites</h2>
+<p>To run SimServer, the following components are needed on a Windows Server machine/instance:</p>
+<ul>
+  <li>UniSim Design R520</li>
+  <li>UniSim Design Full License access (local, ULM server or via WebULM)</li>
+  <li>SimServer component from the UniSim Connect SDK</li>
+  <li>A valid SSL certificate</li>
+  <li>Microsoft IIS (Version 10.0 or later) configured with .net extensibility and asp.net</li>
+  <li>Asp.net core runtime (8.0.x) - install Hosting Bundle: dotnet-hosting-8.0.x-win.exe from <a href="https://dotnet.microsoft.com/en-us/download/dotnet/8.0">https://dotnet.microsoft.com/en-us/download/dotnet/8.0</a></li>
+  <li>Appropriate local or internet connectivity</li>
+</ul>
+<h2>Configuring the Secure Socket Layer (SSL) and Firewall</h2>
+<p>Perform the following steps to obtain and configure SSL:</p>
+<ol>
+  <li>Obtain an SSL certificate from a licensed provider (e.g., DigiCert, Symantec, etc.) For example, if the server is named usd-server-nufc4psg1 and your company domain is magpies.com then use usd-server-nufc4psg1.magpies.com in the certificate request</li>
+  <li>If you <strong>did</strong> generate the certificate setting request (CSR) from the target server machine then copy the certificate onto the server machine as directed by the supplier</li>
+  <li>If you <strong>did not</strong> generate the certificate setting request (CSR) from the target server then you need to manually install the private key for the certificate by exporting the certificate from the computer that did create the CSR</li>
+  <li>From the license obtain the thumbnail code (32 digit hyphen-separated hexadecimal key). Open a command prompt (with Administrator privileges) and issue the following command:</li>
+</ol>
+<blockquote>
+<p><code>netsh http add sslcert ipport=0.0.0.0:443 certhash=Thumbnail code appid={F3DE2213-BAF5-4070-B51D-1D2F7FE6B6CF}</code> (where the code appid is your own thumbnail code)</p>
+</blockquote>
+<ol start="5">
+  <li>Configure the firewall for communications: Open port <strong>443</strong></li>
+</ol>
+<h2>Installing and Configuring SimServer</h2>
+<p>Follow the steps below to configure SimServer:</p>
+<ol>
+  <li>Install the SimServer using the provided installer to a preferred location (defaults to c:\SimServer)</li>
+  <li>Edit the folder permissions to allow <strong>IIS_IUSRS</strong> to read/write (if needed)</li>
+  <li>Open file <strong>appsettings.json</strong> (in folder c:\SimServer) and modify the 'Hostname' and 'Jwt:Issuer' value fields so they contains the URL of your nominated server machine</li>
+  <li>Open file <strong>simservice.acl</strong> (in folder c:\SimServer) and add each email address (on a separate line) of a valid WebULM registered user</li>
+</ol>
+<blockquote>
+<p>Note: Any user nominated to use the server must have appropriate WebULM credentials; these credentials will be passed by any client application (script or AltView) to the server and only those the server knows about via the acl file will be granted access</p>
+</blockquote>
+<h2>Configuring IIS</h2>
+<p>Perform the following steps to configure IIS:</p>
+<ol>
+  <li>Open the IIS Management console and from the Connected tab to the left of the console right-click Add website</li>
+  <li>Provide an appropriate name in the Site Name field to identify the service (e.g., SimServer)</li>
+  <li>In the Physical path field type in the path of the folder containing the actual executable (e.g., c:\SimServer)</li>
+  <li>In the Binding section set the Type to https from the drop-down and provide the url in the Host name field (e.g., <em><strong>usd-server-nufc4psg1.magpies.com</strong></em>)</li>
+  <li>In the SSL certificate field select the certificate added for this service</li>
+  <li>In the <strong>Application Pool defaults</strong> enable 32-bit applications</li>
+  <li>Verify the service is being correctly managed by IIS by opening a web browser (on another machine within your network) and typing yourdomainname/usdRemoteHub (e.g., <em><strong>usd-server-nufc4psg1.magpies.com/usdRemoteHub</strong></em>). The system should respond either with a prompt to sign in or a 401 Authorization message - either serves to prove the server is up and running</li>
+</ol>
+<h2>Model Location</h2>
+<p>Models are stored in the Models sub-folder of the SimServer installation (e.g., <strong>c:\SimServer\Models</strong>.)</p>
+<ol>
+  <li>If you are hosting models activated by your own scripts then you place the cases directly into the Models folder</li>
+  <li>If you are employing AltView then sub-folders will be created for each AltView configuration in the Models folder - and case and configuration information can be found there</li>
+</ol>
+<h2>UniSim Design Licensing</h2>
+<p>The server may employ one of three licensing modes:</p>
+<ol>
+  <li><strong>Local ULM server</strong> - Either hosted on the server itself or on a machine connected via a local area network. Clients connecting to such arrangements provide the host, username and password credentials of a user - no product order key is required</li>
+  <li><strong>Online license installed manually on the server</strong> - In this situation, an administrator uses WebULM tools to obtain an appropriate license from Honeywell and activates it on the machine. Note such licenses need refreshing every 5 days if not used - otherwise it auto-expires) (No order key required)</li>
+  <li><strong>Online license requested at launch time</strong> - In this scenario, a client connects with the WebULM credentials <strong>and a valid order key</strong>. The order key is used to contact Honeywell in order to activate a license. Internet connectivity is required for a model server employed in this manner</li>
+</ol>
+<p>If you are employing a license server then ensure the local ULM configuration nominates the correct license server.</p>
+<p>Ensure you have the following firewall ports open to permit license server access: <em><strong>5710, 5711, 5712</strong></em></p>

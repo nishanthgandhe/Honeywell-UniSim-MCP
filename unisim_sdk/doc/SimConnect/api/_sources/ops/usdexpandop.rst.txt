@@ -1,0 +1,5 @@
+``UsdExpandOp`` class
+=======================
+
+.. autoclass:: unisimconnect.usdops.usdexpandop.UsdExpandOp
+	:members:

@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdRecycle class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdReliefValve class" href="usdreliefvalve.html" />
+    <link rel="prev" title="UsdPumpOp class" href="usdpumpop.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.AccelerationDelay"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.AccelerationDelay</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.AssayTolerance"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.AssayTolerance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.BadSlatePropertyInfo"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.BadSlatePropertyInfo</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CalculatedOutletSortedByIteration"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.CalculatedOutletSortedByIteration</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CalculatedOutletSortedByVariable"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.CalculatedOutletSortedByVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CompSensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.CompSensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.ComponentSensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.ComponentSensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CompositionTransferDirection"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.CompositionTransferDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.ConnectionType"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.ConnectionType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.ConvergeOnProperty"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.ConvergeOnProperty</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CurrentInletSortedByVariable"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.CurrentInletSortedByVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CurrentOutletSortedByVariable"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.CurrentOutletSortedByVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.EnthSensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.EnthSensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.EnthalpyTransferDirection"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.EnthalpyTransferDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.EntropySensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.EntropySensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.EntropyTransferDirection"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.EntropyTransferDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.FlowSensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.FlowSensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.FlowTransferDirection"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.FlowTransferDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.HeatFlowSensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.HeatFlowSensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.HeatFlowTransferDirection"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.HeatFlowTransferDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.HistoricPoints"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.HistoricPoints</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.InletValuePlots"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.InletValuePlots</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.InletValueRawData"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.InletValueRawData</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.IterationNumber"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.IterationNumber</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.IterationNumberRawData"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.IterationNumberRawData</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.IterationNumberSortedByVariable"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.IterationNumberSortedByVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.Iterations"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.Iterations</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.MaximumIterations"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.MaximumIterations</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.NewValue"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.NewValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.NumberOfHistoryPoints"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.NumberOfHistoryPoints</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.OldValue"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.OldValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.OutletValuePlots"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.OutletValuePlots</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.OutletValueRawData"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.OutletValueRawData</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PSDPropertiesTolerance"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.PSDPropertiesTolerance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PlotIterations"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.PlotIterations</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PresSensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.PresSensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PressureTransferDirection"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.PressureTransferDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PropertyCurrentValue"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.PropertyCurrentValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PropertyTolerance"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.PropertyTolerance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.RecycleAccelType"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.RecycleAccelType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.RecycleConvergence"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.RecycleConvergence</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.RecycleFlashType"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.RecycleFlashType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.RestartTheRecycle"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.RestartTheRecycle()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.SimRecycleType"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.SimRecycleType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.SlatePropertyDiffIndex"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.SlatePropertyDiffIndex</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.SlatePropsSensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.SlatePropsSensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.SlatePropsTransferDirection"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.SlatePropsTransferDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.StoreVariableData"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.StoreVariableData</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.TakePartialSteps"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.TakePartialSteps</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.TempSensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.TempSensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.TemperatureTransferDirection"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.TemperatureTransferDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.UseComponentSensitivities"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.UseComponentSensitivities</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.VapFracSensitivity"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.VapFracSensitivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.VapourFractionTransferDirection"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.VapourFractionTransferDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.VariableError"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.VariableError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.ViewVariableData"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.ViewVariableData</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.WegsteinCount"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.WegsteinCount</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.WegsteinMaxBound"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.WegsteinMaxBound</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.WegsteinMinBound"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.WegsteinMinBound</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.attach_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.attach_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.attach_ProductStream"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.attach_ProductStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.get_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.get_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.get_ProductStream"><code class="docutils literal notranslate"><span class="pre">UsdRecycle.get_ProductStream()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdrecycle.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdrecycle-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class<a class="headerlink" href="#usdrecycle-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdrecycle.</span></span><span class="sig-name descname"><span class="pre">UsdRecycle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdrecycle.html#UsdRecycle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD Recycle Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD Recycle Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle" title="unisimconnect.usdops.usdrecycle.UsdRecycle"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdRecycle</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdrecycle.UsdRecycle" title="unisimconnect.usdops.usdrecycle.UsdRecycle"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdRecycle</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.AccelerationDelay">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AccelerationDelay</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.AccelerationDelay" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle AccelerationDelay.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.AssayTolerance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AssayTolerance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.AssayTolerance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle AssayTolerance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.BadSlatePropertyInfo">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BadSlatePropertyInfo</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.BadSlatePropertyInfo" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle BadSlatePropertyInfo.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.CalculatedOutletSortedByIteration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CalculatedOutletSortedByIteration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CalculatedOutletSortedByIteration" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle CalculatedOutletSortedByIteration.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.CalculatedOutletSortedByVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CalculatedOutletSortedByVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CalculatedOutletSortedByVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle CalculatedOutletSortedByVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.CompSensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CompSensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CompSensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle CompSensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.ComponentSensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ComponentSensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.ComponentSensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle ComponentSensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.CompositionTransferDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CompositionTransferDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CompositionTransferDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle CompositionTransferDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.ConnectionType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConnectionType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.ConnectionType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle ConnectionType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.ConvergeOnProperty">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConvergeOnProperty</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.ConvergeOnProperty" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle ConvergeOnProperty.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.CurrentInletSortedByVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentInletSortedByVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CurrentInletSortedByVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle CurrentInletSortedByVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.CurrentOutletSortedByVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentOutletSortedByVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.CurrentOutletSortedByVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle CurrentOutletSortedByVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.EnthSensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnthSensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.EnthSensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle EnthSensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.EnthalpyTransferDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnthalpyTransferDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.EnthalpyTransferDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle EnthalpyTransferDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.EntropySensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EntropySensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.EntropySensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle EntropySensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.EntropyTransferDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EntropyTransferDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.EntropyTransferDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle EntropyTransferDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.FlowSensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FlowSensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.FlowSensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle FlowSensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.FlowTransferDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FlowTransferDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.FlowTransferDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle FlowTransferDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.HeatFlowSensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatFlowSensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.HeatFlowSensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle HeatFlowSensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.HeatFlowTransferDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatFlowTransferDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.HeatFlowTransferDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle HeatFlowTransferDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.HistoricPoints">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HistoricPoints</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.HistoricPoints" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle HistoricPoints.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.InletValuePlots">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InletValuePlots</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.InletValuePlots" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle InletValuePlots.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.InletValueRawData">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InletValueRawData</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.InletValueRawData" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle InletValueRawData.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.IterationNumber">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IterationNumber</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.IterationNumber" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle IterationNumber.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.IterationNumberRawData">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IterationNumberRawData</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.IterationNumberRawData" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle IterationNumberRawData.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.IterationNumberSortedByVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IterationNumberSortedByVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.IterationNumberSortedByVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle IterationNumberSortedByVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.Iterations">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Iterations</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.Iterations" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle Iterations.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.MaximumIterations">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MaximumIterations</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.MaximumIterations" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle MaximumIterations.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.NewValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NewValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.NewValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle NewValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.NumberOfHistoryPoints">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfHistoryPoints</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.NumberOfHistoryPoints" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle NumberOfHistoryPoints.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.OldValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OldValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.OldValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle OldValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.OutletValuePlots">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutletValuePlots</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.OutletValuePlots" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle OutletValuePlots.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.OutletValueRawData">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutletValueRawData</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.OutletValueRawData" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle OutletValueRawData.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.PSDPropertiesTolerance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PSDPropertiesTolerance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PSDPropertiesTolerance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle PSDPropertiesTolerance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.PlotIterations">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PlotIterations</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PlotIterations" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle PlotIterations.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.PresSensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PresSensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PresSensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle PresSensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.PressureTransferDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureTransferDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PressureTransferDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle PressureTransferDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.PropertyCurrentValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PropertyCurrentValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PropertyCurrentValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle PropertyCurrentValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.PropertyTolerance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PropertyTolerance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.PropertyTolerance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle PropertyTolerance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.RecycleAccelType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RecycleAccelType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.RecycleAccelType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle RecycleAccelType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.RecycleConvergence">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RecycleConvergence</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.RecycleConvergence" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle RecycleConvergence.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.RecycleFlashType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RecycleFlashType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.RecycleFlashType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle RecycleFlashType.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.RestartTheRecycle">
+<span class="sig-name descname"><span class="pre">RestartTheRecycle</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdrecycle.html#UsdRecycle.RestartTheRecycle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.RestartTheRecycle" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Recycle RestartTheRecycle message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.SimRecycleType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SimRecycleType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.SimRecycleType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle SimRecycleType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.SlatePropertyDiffIndex">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SlatePropertyDiffIndex</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.SlatePropertyDiffIndex" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle SlatePropertyDiffIndex.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.SlatePropsSensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SlatePropsSensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.SlatePropsSensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle SlatePropsSensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.SlatePropsTransferDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SlatePropsTransferDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.SlatePropsTransferDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle SlatePropsTransferDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.StoreVariableData">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StoreVariableData</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.StoreVariableData" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle StoreVariableData.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.TakePartialSteps">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TakePartialSteps</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.TakePartialSteps" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle TakePartialSteps.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.TempSensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TempSensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.TempSensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle TempSensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.TemperatureTransferDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TemperatureTransferDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.TemperatureTransferDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle TemperatureTransferDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.UseComponentSensitivities">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseComponentSensitivities</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.UseComponentSensitivities" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle UseComponentSensitivities.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.VapFracSensitivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapFracSensitivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.VapFracSensitivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle VapFracSensitivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.VapourFractionTransferDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourFractionTransferDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.VapourFractionTransferDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle VapourFractionTransferDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.VariableError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VariableError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.VariableError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle VariableError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.ViewVariableData">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ViewVariableData</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.ViewVariableData" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle ViewVariableData.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.WegsteinCount">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">WegsteinCount</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.WegsteinCount" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle WegsteinCount.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.WegsteinMaxBound">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">WegsteinMaxBound</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.WegsteinMaxBound" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle WegsteinMaxBound.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.WegsteinMinBound">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">WegsteinMinBound</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.WegsteinMinBound" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Recycle WegsteinMinBound.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.attach_FeedStream">
+<span class="sig-name descname"><span class="pre">attach_FeedStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdrecycle.html#UsdRecycle.attach_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.attach_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set FeedStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.attach_ProductStream">
+<span class="sig-name descname"><span class="pre">attach_ProductStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdrecycle.html#UsdRecycle.attach_ProductStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.attach_ProductStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set ProductStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.get_FeedStream">
+<span class="sig-name descname"><span class="pre">get_FeedStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdrecycle.html#UsdRecycle.get_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.get_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdrecycle.UsdRecycle.get_ProductStream">
+<span class="sig-name descname"><span class="pre">get_ProductStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdrecycle.html#UsdRecycle.get_ProductStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdrecycle.UsdRecycle.get_ProductStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdpumpop.html" class="btn btn-neutral float-left" title="UsdPumpOp class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdreliefvalve.html" class="btn btn-neutral float-right" title="UsdReliefValve class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

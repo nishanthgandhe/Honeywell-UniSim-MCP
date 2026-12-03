@@ -1,0 +1,5 @@
+``SimulationCase`` class
+========================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesignapi.SimulationCase
+   :members:

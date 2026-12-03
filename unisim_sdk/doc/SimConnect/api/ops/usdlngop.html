@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdLngOp class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdMembraneSeparation class" href="usdmembraneseparation.html" />
+    <link rel="prev" title="UsdKineticReactor class" href="usdkineticreactor.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AllNoPNode"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.AllNoPNode</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AllowedMaxDeltaT"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.AllowedMaxDeltaT</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AreChannelsFlowingAcrossExchangerInsteadOfIntoIt"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.AreChannelsFlowingAcrossExchangerInsteadOfIntoIt</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AutoPreventTemperatureCross"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.AutoPreventTemperatureCross</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AutomaticallyUpdateKsDuringCompositionStep"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.AutomaticallyUpdateKsDuringCompositionStep</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BlockMetalThermalConductivity"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BlockMetalThermalConductivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomBypassEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomBypassEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomFinDuty"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomFinDuty</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomFinEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomFinEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateAreaFactorPoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateAreaFactorPoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateAreaFactorPoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateAreaFactorPoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateExternalTemperaturePoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateExternalTemperaturePoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateExternalTemperaturePoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateExternalTemperaturePoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateInnerTemperaturePoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateInnerTemperaturePoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateInnerTemperaturePoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateInnerTemperaturePoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateMetalBulkTemperaturePoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateMetalBulkTemperaturePoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateMetalBulkTemperaturePoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateMetalBulkTemperaturePoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToFinHeatFlowPoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateToFinHeatFlowPoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToFinHeatFlowPoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateToFinHeatFlowPoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToInternalFluidHeatFlowPoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateToInternalFluidHeatFlowPoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToInternalFluidHeatFlowPoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateToInternalFluidHeatFlowPoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateUAPoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateUAPoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateUAPoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomPlateUAPoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomUA"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.BottomUA</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CMEBSetting"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.CMEBSetting</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CMEBStatus"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.CMEBStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CalculateFinAreaUsingStandards"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.CalculateFinAreaUsingStandards</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CalculatedSideType"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.CalculatedSideType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CheckForCounterFlowIEReverseFeedAndProduct"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.CheckForCounterFlowIEReverseFeedAndProduct</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ColdInletEqmTemp"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ColdInletEqmTemp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ColdPinchTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ColdPinchTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ColdTempMaxDeltaT"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ColdTempMaxDeltaT</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CombineLayers"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.CombineLayers</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CompositionPeriod"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.CompositionPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveDutyInTheLowerHalfOfTheLayerSurface"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ConvectiveDutyInTheLowerHalfOfTheLayerSurface</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveDutyInTheUpperHalfOfTheLayerSurface"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ConvectiveDutyInTheUpperHalfOfTheLayerSurface</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvergenceTolerance"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ConvergenceTolerance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CreateAnExchangerSide"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.CreateAnExchangerSide()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DPCalculator"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.DPCalculator</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DegreesOfFreedom"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.DegreesOfFreedom</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DeleteAnExchangerSide"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.DeleteAnExchangerSide()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DeltaPEstimate"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.DeltaPEstimate</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DisplayLayerOnPlot"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.DisplayLayerOnPlot</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DutyToBelowLayer"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.DutyToBelowLayer</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DynDetModelViewSelection"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.DynDetModelViewSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.Elevation"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.Elevation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.EnergyPeriod"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.EnergyPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.EstimatedSideType"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.EstimatedSideType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.EstimatedUACurvatureError"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.EstimatedUACurvatureError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ExchangerColdDuty"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ExchangerColdDuty</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ExchangerDutyError"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ExchangerDutyError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ExcludeFromColdInitialize"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ExcludeFromColdInitialize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FeedPressure"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FeedPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FeedStreamName"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FeedStreamName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FeedTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FeedTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FinMetalTemperaturePoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FinMetalTemperaturePoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FinMetalTemperaturePoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FinMetalTemperaturePoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FinTopTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FinTopTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FlowIn"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FlowIn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FlowOut"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FlowOut</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FlowSheet"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FlowSheet</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FluidDuty"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FluidDuty</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FluidLayerTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FluidLayerTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FluidTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FluidTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FluidVolume"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.FluidVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HIn"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.HIn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HOut"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.HOut</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HeatLeak"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.HeatLeak</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HeatLoss"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.HeatLoss</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HeatLossLeakModelSelection"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.HeatLossLeakModelSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.Holdup"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.Holdup</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.Holdups"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.Holdups</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HotInletEqmTemp"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.HotInletEqmTemp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HotPinchTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.HotPinchTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HotTempMaxDeltaT"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.HotTempMaxDeltaT</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LMTD"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.LMTD</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerInletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.LayerInletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerName"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.LayerName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerName1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.LayerName1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerNumber"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.LayerNumber</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerNumberFromWhichFeedIsEnteringIntoTheLayer"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.LayerNumberFromWhichFeedIsEnteringIntoTheLayer</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerNumberToWhichProductIsGoingFromTheLayer"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.LayerNumberToWhichProductIsGoingFromTheLayer</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerOutletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.LayerOutletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MaxDeltaT"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.MaxDeltaT</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MaximumOuterLoopIterations"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.MaximumOuterLoopIterations</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MetalMass"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.MetalMass</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MetalMassFactor"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.MetalMassFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MinimumApproach"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.MinimumApproach</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NoOfIndependentVariables"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.NoOfIndependentVariables</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NoOfIterativeConstraints"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.NoOfIterativeConstraints</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfLayers"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.NumberOfLayers</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfSets"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.NumberOfSets</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfSides"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.NumberOfSides</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfStepsToReachEvenSplit"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.NumberOfStepsToReachEvenSplit</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfStepsToReachSmallSplit"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.NumberOfStepsToReachSmallSplit</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfZones"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.NumberOfZones</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.OuterLoopIterationCount"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.OuterLoopIterationCount</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PInEstimate"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.PInEstimate</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.POutEstimate"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.POutEstimate</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PVWorkTermContribution"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.PVWorkTermContribution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PVWorkTermEnableContribution"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.PVWorkTermEnableContribution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PlateBottomTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.PlateBottomTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PlateTopTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.PlateTopTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PlotSidesOrLayers"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.PlotSidesOrLayers</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.Point"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.Point</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ProductPressure"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ProductPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ProductStreamName"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ProductStreamName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ProductTemperature"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ProductTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.RatingMethodSelection"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.RatingMethodSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.RelativeError"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.RelativeError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.RelaxationFactorWithNewLMTDImplementation"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.RelaxationFactorWithNewLMTDImplementation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ShellPasses"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ShellPasses</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.SidePressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.SidePressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.SpecValue"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.SpecValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.SpecValueForUAIfExists"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.SpecValueForUAIfExists</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.StaticHeadSetting"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.StaticHeadSetting</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.SurfaceArea"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.SurfaceArea</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TIn"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TIn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TOut"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TOut</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ThermalInertia"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ThermalInertia</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopAreaFactorPoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopAreaFactorPoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopAreaFactorPoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopAreaFactorPoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopBypassEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopBypassEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopExternalFluidToTopPlateHeatFlowPoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopExternalFluidToTopPlateHeatFlowPoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopExternalFluidToTopPlateHeatFlowPoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopExternalFluidToTopPlateHeatFlowPoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopFinDuty"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopFinDuty</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopFinEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopFinEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateExternalTemperaturePoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateExternalTemperaturePoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateExternalTemperaturePoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateExternalTemperaturePoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateInnerTemperaturePoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateInnerTemperaturePoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateInnerTemperaturePoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateInnerTemperaturePoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateMetalBulkTemperaturePoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateMetalBulkTemperaturePoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateMetalBulkTemperaturePoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateMetalBulkTemperaturePoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToFinConductionDutyPoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateToFinConductionDutyPoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToFinConductionDutyPoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateToFinConductionDutyPoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToInnerBulkFluidHeatFlowPoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateToInnerBulkFluidHeatFlowPoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToInternalBulkFluidHeatFlowPoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateToInternalBulkFluidHeatFlowPoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateUAPoint1"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateUAPoint1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateUAPoint2"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopPlateUAPoint2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopUA"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.TopUA</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UACalculated"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.UACalculated</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UCalculator"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.UCalculator</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UseExtendedNewLMTD"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.UseExtendedNewLMTD</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UseIntegratorPeriods"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.UseIntegratorPeriods</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UseNewLMTDImplementation"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.UseNewLMTDImplementation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UseSimultaneousSoln"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.UseSimultaneousSoln</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.XValueOfPlotEnumeration"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.XValueOfPlotEnumeration</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.YValueOfPlotEnumeration"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.YValueOfPlotEnumeration</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ZoneName"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ZoneName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ZoneNumberInWhichFeedIsEnteringIntoTheLayer"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ZoneNumberInWhichFeedIsEnteringIntoTheLayer</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ZoneNumberToWhichProductIsGoingFromTheLayer"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.ZoneNumberToWhichProductIsGoingFromTheLayer</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_ColdSideFeeds"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.attach_ColdSideFeeds()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_ColdSideProductStreams"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.attach_ColdSideProductStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_FeedStreams"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.attach_FeedStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_HotSideFeeds"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.attach_HotSideFeeds()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_HotSideProductStreams"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.attach_HotSideProductStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_ProductStreams"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.attach_ProductStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_ColdSideFeeds"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.get_ColdSideFeeds()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_ColdSideProductStreams"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.get_ColdSideProductStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_FeedStreams"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.get_FeedStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_HotSideFeeds"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.get_HotSideFeeds()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_HotSideProductStreams"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.get_HotSideProductStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_ProductStreams"><code class="docutils literal notranslate"><span class="pre">UsdLngOp.get_ProductStreams()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdlngop.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdlngop-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class<a class="headerlink" href="#usdlngop-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdlngop.</span></span><span class="sig-name descname"><span class="pre">UsdLngOp</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD LngOp Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD LngOp Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp" title="unisimconnect.usdops.usdlngop.UsdLngOp"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdLngOp</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdlngop.UsdLngOp" title="unisimconnect.usdops.usdlngop.UsdLngOp"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdLngOp</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.AllNoPNode">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AllNoPNode</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AllNoPNode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp AllNoPNode.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.AllowedMaxDeltaT">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AllowedMaxDeltaT</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AllowedMaxDeltaT" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp AllowedMaxDeltaT.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.AreChannelsFlowingAcrossExchangerInsteadOfIntoIt">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AreChannelsFlowingAcrossExchangerInsteadOfIntoIt</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AreChannelsFlowingAcrossExchangerInsteadOfIntoIt" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp AreChannelsFlowingAcrossExchangerInsteadOfIntoIt.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.AutoPreventTemperatureCross">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AutoPreventTemperatureCross</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AutoPreventTemperatureCross" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp AutoPreventTemperatureCross.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.AutomaticallyUpdateKsDuringCompositionStep">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AutomaticallyUpdateKsDuringCompositionStep</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.AutomaticallyUpdateKsDuringCompositionStep" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp AutomaticallyUpdateKsDuringCompositionStep.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BlockMetalThermalConductivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BlockMetalThermalConductivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BlockMetalThermalConductivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BlockMetalThermalConductivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomBypassEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomBypassEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomBypassEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomBypassEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomFinDuty">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomFinDuty</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomFinDuty" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomFinDuty.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomFinEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomFinEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomFinEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomFinEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateAreaFactorPoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateAreaFactorPoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateAreaFactorPoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateAreaFactorPoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateAreaFactorPoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateAreaFactorPoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateAreaFactorPoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateAreaFactorPoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateExternalTemperaturePoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateExternalTemperaturePoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateExternalTemperaturePoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateExternalTemperaturePoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateExternalTemperaturePoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateExternalTemperaturePoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateExternalTemperaturePoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateExternalTemperaturePoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateInnerTemperaturePoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateInnerTemperaturePoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateInnerTemperaturePoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateInnerTemperaturePoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateInnerTemperaturePoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateInnerTemperaturePoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateInnerTemperaturePoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateInnerTemperaturePoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateMetalBulkTemperaturePoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateMetalBulkTemperaturePoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateMetalBulkTemperaturePoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateMetalBulkTemperaturePoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateMetalBulkTemperaturePoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateMetalBulkTemperaturePoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateMetalBulkTemperaturePoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateMetalBulkTemperaturePoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToFinHeatFlowPoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateToFinHeatFlowPoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToFinHeatFlowPoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateToFinHeatFlowPoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToFinHeatFlowPoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateToFinHeatFlowPoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToFinHeatFlowPoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateToFinHeatFlowPoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToInternalFluidHeatFlowPoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateToInternalFluidHeatFlowPoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToInternalFluidHeatFlowPoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateToInternalFluidHeatFlowPoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToInternalFluidHeatFlowPoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateToInternalFluidHeatFlowPoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateToInternalFluidHeatFlowPoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateToInternalFluidHeatFlowPoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateUAPoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateUAPoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateUAPoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateUAPoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateUAPoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomPlateUAPoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomPlateUAPoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomPlateUAPoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.BottomUA">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomUA</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.BottomUA" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp BottomUA.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.CMEBSetting">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CMEBSetting</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CMEBSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp CMEBSetting.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.CMEBStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CMEBStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CMEBStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp CMEBStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.CalculateFinAreaUsingStandards">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CalculateFinAreaUsingStandards</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CalculateFinAreaUsingStandards" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp CalculateFinAreaUsingStandards.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.CalculatedSideType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CalculatedSideType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CalculatedSideType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp CalculatedSideType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.CheckForCounterFlowIEReverseFeedAndProduct">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CheckForCounterFlowIEReverseFeedAndProduct</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CheckForCounterFlowIEReverseFeedAndProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp CheckForCounterFlowIEReverseFeedAndProduct.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ColdInletEqmTemp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ColdInletEqmTemp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ColdInletEqmTemp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ColdInletEqmTemp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ColdPinchTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ColdPinchTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ColdPinchTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ColdPinchTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ColdTempMaxDeltaT">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ColdTempMaxDeltaT</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ColdTempMaxDeltaT" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ColdTempMaxDeltaT.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.CombineLayers">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CombineLayers</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CombineLayers" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp CombineLayers.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.CompositionPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CompositionPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CompositionPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp CompositionPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveDutyInTheLowerHalfOfTheLayerSurface">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConvectiveDutyInTheLowerHalfOfTheLayerSurface</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveDutyInTheLowerHalfOfTheLayerSurface" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ConvectiveDutyInTheLowerHalfOfTheLayerSurface.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveDutyInTheUpperHalfOfTheLayerSurface">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConvectiveDutyInTheUpperHalfOfTheLayerSurface</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveDutyInTheUpperHalfOfTheLayerSurface" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ConvectiveDutyInTheUpperHalfOfTheLayerSurface.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ConvectiveHeatFlowFromExternalFluidToBottomPlatePoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ConvergenceTolerance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ConvergenceTolerance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ConvergenceTolerance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ConvergenceTolerance.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.CreateAnExchangerSide">
+<span class="sig-name descname"><span class="pre">CreateAnExchangerSide</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.CreateAnExchangerSide"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.CreateAnExchangerSide" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the LngOp CreateAnExchangerSide message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.DPCalculator">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DPCalculator</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DPCalculator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp DPCalculator.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.DegreesOfFreedom">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DegreesOfFreedom</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DegreesOfFreedom" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp DegreesOfFreedom.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.DeleteAnExchangerSide">
+<span class="sig-name descname"><span class="pre">DeleteAnExchangerSide</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.DeleteAnExchangerSide"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DeleteAnExchangerSide" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the LngOp DeleteAnExchangerSide message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.DeltaPEstimate">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeltaPEstimate</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DeltaPEstimate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp DeltaPEstimate.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.DisplayLayerOnPlot">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DisplayLayerOnPlot</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DisplayLayerOnPlot" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp DisplayLayerOnPlot.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.DutyToBelowLayer">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyToBelowLayer</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DutyToBelowLayer" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp DutyToBelowLayer.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.DynDetModelViewSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DynDetModelViewSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.DynDetModelViewSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp DynDetModelViewSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.Elevation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Elevation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.Elevation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp Elevation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.EnergyPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnergyPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.EnergyPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp EnergyPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.EstimatedSideType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EstimatedSideType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.EstimatedSideType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp EstimatedSideType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.EstimatedUACurvatureError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EstimatedUACurvatureError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.EstimatedUACurvatureError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp EstimatedUACurvatureError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ExchangerColdDuty">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExchangerColdDuty</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ExchangerColdDuty" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ExchangerColdDuty.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ExchangerDutyError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExchangerDutyError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ExchangerDutyError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ExchangerDutyError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ExcludeFromColdInitialize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExcludeFromColdInitialize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ExcludeFromColdInitialize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ExcludeFromColdInitialize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FeedPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FeedPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FeedPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FeedStreamName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedStreamName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FeedStreamName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FeedStreamName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FeedTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FeedTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FeedTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FinMetalTemperaturePoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FinMetalTemperaturePoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FinMetalTemperaturePoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FinMetalTemperaturePoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FinMetalTemperaturePoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FinMetalTemperaturePoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FinMetalTemperaturePoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FinMetalTemperaturePoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FinTopTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FinTopTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FinTopTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FinTopTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FlowIn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FlowIn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FlowIn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FlowIn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FlowOut">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FlowOut</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FlowOut" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FlowOut.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FlowSheet">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FlowSheet</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FlowSheet" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FlowSheet.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FluidDuty">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FluidDuty</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FluidDuty" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FluidDuty.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FluidLayerTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FluidLayerTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FluidLayerTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FluidLayerTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FluidTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FluidTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FluidTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FluidTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.FluidVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FluidVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.FluidVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp FluidVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.HIn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HIn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HIn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp HIn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.HOut">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HOut</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HOut" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp HOut.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.HeatLeak">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatLeak</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HeatLeak" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp HeatLeak.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.HeatLoss">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatLoss</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HeatLoss" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp HeatLoss.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.HeatLossLeakModelSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatLossLeakModelSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HeatLossLeakModelSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp HeatLossLeakModelSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.Holdup">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Holdup</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.Holdup" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp Holdup.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.Holdups">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Holdups</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.Holdups" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp Holdups.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.HotInletEqmTemp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HotInletEqmTemp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HotInletEqmTemp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp HotInletEqmTemp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.HotPinchTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HotPinchTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HotPinchTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp HotPinchTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.HotTempMaxDeltaT">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HotTempMaxDeltaT</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.HotTempMaxDeltaT" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp HotTempMaxDeltaT.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.LMTD">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LMTD</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LMTD" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp LMTD.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.LayerInletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LayerInletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerInletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp LayerInletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.LayerName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LayerName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp LayerName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.LayerName1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LayerName1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerName1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp LayerName1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.LayerNumber">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LayerNumber</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerNumber" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp LayerNumber.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.LayerNumberFromWhichFeedIsEnteringIntoTheLayer">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LayerNumberFromWhichFeedIsEnteringIntoTheLayer</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerNumberFromWhichFeedIsEnteringIntoTheLayer" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp LayerNumberFromWhichFeedIsEnteringIntoTheLayer.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.LayerNumberToWhichProductIsGoingFromTheLayer">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LayerNumberToWhichProductIsGoingFromTheLayer</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerNumberToWhichProductIsGoingFromTheLayer" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp LayerNumberToWhichProductIsGoingFromTheLayer.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.LayerOutletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LayerOutletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.LayerOutletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp LayerOutletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.MaxDeltaT">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MaxDeltaT</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MaxDeltaT" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp MaxDeltaT.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.MaximumOuterLoopIterations">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MaximumOuterLoopIterations</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MaximumOuterLoopIterations" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp MaximumOuterLoopIterations.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.MetalMass">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MetalMass</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MetalMass" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp MetalMass.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.MetalMassFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MetalMassFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MetalMassFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp MetalMassFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.MinimumApproach">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MinimumApproach</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.MinimumApproach" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp MinimumApproach.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.NoOfIndependentVariables">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NoOfIndependentVariables</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NoOfIndependentVariables" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp NoOfIndependentVariables.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.NoOfIterativeConstraints">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NoOfIterativeConstraints</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NoOfIterativeConstraints" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp NoOfIterativeConstraints.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfLayers">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfLayers</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfLayers" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp NumberOfLayers.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfSets">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfSets</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfSets" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp NumberOfSets.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfSides">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfSides</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfSides" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp NumberOfSides.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfStepsToReachEvenSplit">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfStepsToReachEvenSplit</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfStepsToReachEvenSplit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp NumberOfStepsToReachEvenSplit.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfStepsToReachSmallSplit">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfStepsToReachSmallSplit</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfStepsToReachSmallSplit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp NumberOfStepsToReachSmallSplit.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfZones">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfZones</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.NumberOfZones" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp NumberOfZones.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.OuterLoopIterationCount">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OuterLoopIterationCount</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.OuterLoopIterationCount" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp OuterLoopIterationCount.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.PInEstimate">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PInEstimate</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PInEstimate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp PInEstimate.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.POutEstimate">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">POutEstimate</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.POutEstimate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp POutEstimate.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.PVWorkTermContribution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PVWorkTermContribution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PVWorkTermContribution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp PVWorkTermContribution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.PVWorkTermEnableContribution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PVWorkTermEnableContribution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PVWorkTermEnableContribution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp PVWorkTermEnableContribution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.PlateBottomTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PlateBottomTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PlateBottomTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp PlateBottomTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.PlateTopTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PlateTopTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PlateTopTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp PlateTopTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.PlotSidesOrLayers">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PlotSidesOrLayers</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.PlotSidesOrLayers" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp PlotSidesOrLayers.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.Point">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Point</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.Point" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp Point.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ProductPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ProductPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ProductPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ProductStreamName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductStreamName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ProductStreamName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ProductStreamName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ProductTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ProductTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ProductTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.RatingMethodSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RatingMethodSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.RatingMethodSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp RatingMethodSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.RelativeError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RelativeError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.RelativeError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp RelativeError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.RelaxationFactorWithNewLMTDImplementation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RelaxationFactorWithNewLMTDImplementation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.RelaxationFactorWithNewLMTDImplementation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp RelaxationFactorWithNewLMTDImplementation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ShellPasses">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ShellPasses</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ShellPasses" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ShellPasses.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.SidePressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SidePressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.SidePressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp SidePressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.SpecValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SpecValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.SpecValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp SpecValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.SpecValueForUAIfExists">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SpecValueForUAIfExists</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.SpecValueForUAIfExists" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp SpecValueForUAIfExists.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.StaticHeadSetting">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StaticHeadSetting</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.StaticHeadSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp StaticHeadSetting.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.SurfaceArea">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SurfaceArea</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.SurfaceArea" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp SurfaceArea.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TIn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TIn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TIn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TIn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TOut">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TOut</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TOut" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TOut.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ThermalInertia">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ThermalInertia</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ThermalInertia" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ThermalInertia.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopAreaFactorPoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopAreaFactorPoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopAreaFactorPoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopAreaFactorPoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopAreaFactorPoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopAreaFactorPoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopAreaFactorPoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopAreaFactorPoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopBypassEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopBypassEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopBypassEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopBypassEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopExternalFluidToTopPlateHeatFlowPoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopExternalFluidToTopPlateHeatFlowPoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopExternalFluidToTopPlateHeatFlowPoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopExternalFluidToTopPlateHeatFlowPoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopExternalFluidToTopPlateHeatFlowPoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopExternalFluidToTopPlateHeatFlowPoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopExternalFluidToTopPlateHeatFlowPoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopExternalFluidToTopPlateHeatFlowPoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopFinDuty">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopFinDuty</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopFinDuty" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopFinDuty.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopFinEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopFinEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopFinEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopFinEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateExternalTemperaturePoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateExternalTemperaturePoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateExternalTemperaturePoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateExternalTemperaturePoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateExternalTemperaturePoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateExternalTemperaturePoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateExternalTemperaturePoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateExternalTemperaturePoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateInnerTemperaturePoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateInnerTemperaturePoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateInnerTemperaturePoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateInnerTemperaturePoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateInnerTemperaturePoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateInnerTemperaturePoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateInnerTemperaturePoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateInnerTemperaturePoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateMetalBulkTemperaturePoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateMetalBulkTemperaturePoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateMetalBulkTemperaturePoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateMetalBulkTemperaturePoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateMetalBulkTemperaturePoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateMetalBulkTemperaturePoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateMetalBulkTemperaturePoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateMetalBulkTemperaturePoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToFinConductionDutyPoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateToFinConductionDutyPoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToFinConductionDutyPoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateToFinConductionDutyPoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToFinConductionDutyPoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateToFinConductionDutyPoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToFinConductionDutyPoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateToFinConductionDutyPoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToInnerBulkFluidHeatFlowPoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateToInnerBulkFluidHeatFlowPoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToInnerBulkFluidHeatFlowPoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateToInnerBulkFluidHeatFlowPoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToInternalBulkFluidHeatFlowPoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateToInternalBulkFluidHeatFlowPoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateToInternalBulkFluidHeatFlowPoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateToInternalBulkFluidHeatFlowPoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateUAPoint1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateUAPoint1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateUAPoint1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateUAPoint1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateUAPoint2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopPlateUAPoint2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopPlateUAPoint2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopPlateUAPoint2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.TopUA">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopUA</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.TopUA" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp TopUA.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.UACalculated">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UACalculated</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UACalculated" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp UACalculated.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.UCalculator">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UCalculator</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UCalculator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp UCalculator.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.UseExtendedNewLMTD">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseExtendedNewLMTD</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UseExtendedNewLMTD" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp UseExtendedNewLMTD.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.UseIntegratorPeriods">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseIntegratorPeriods</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UseIntegratorPeriods" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp UseIntegratorPeriods.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.UseNewLMTDImplementation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseNewLMTDImplementation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UseNewLMTDImplementation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp UseNewLMTDImplementation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.UseSimultaneousSoln">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseSimultaneousSoln</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.UseSimultaneousSoln" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp UseSimultaneousSoln.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.XValueOfPlotEnumeration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">XValueOfPlotEnumeration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.XValueOfPlotEnumeration" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp XValueOfPlotEnumeration.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.YValueOfPlotEnumeration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">YValueOfPlotEnumeration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.YValueOfPlotEnumeration" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp YValueOfPlotEnumeration.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ZoneName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ZoneName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ZoneName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ZoneNumberInWhichFeedIsEnteringIntoTheLayer">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneNumberInWhichFeedIsEnteringIntoTheLayer</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ZoneNumberInWhichFeedIsEnteringIntoTheLayer" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ZoneNumberInWhichFeedIsEnteringIntoTheLayer.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.ZoneNumberToWhichProductIsGoingFromTheLayer">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneNumberToWhichProductIsGoingFromTheLayer</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.ZoneNumberToWhichProductIsGoingFromTheLayer" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the LngOp ZoneNumberToWhichProductIsGoingFromTheLayer.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.attach_ColdSideFeeds">
+<span class="sig-name descname"><span class="pre">attach_ColdSideFeeds</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.attach_ColdSideFeeds"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_ColdSideFeeds" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set ColdSideFeeds</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.attach_ColdSideProductStreams">
+<span class="sig-name descname"><span class="pre">attach_ColdSideProductStreams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.attach_ColdSideProductStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_ColdSideProductStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set ColdSideProductStreams</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.attach_FeedStreams">
+<span class="sig-name descname"><span class="pre">attach_FeedStreams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.attach_FeedStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_FeedStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set FeedStreams</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.attach_HotSideFeeds">
+<span class="sig-name descname"><span class="pre">attach_HotSideFeeds</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.attach_HotSideFeeds"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_HotSideFeeds" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set HotSideFeeds</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.attach_HotSideProductStreams">
+<span class="sig-name descname"><span class="pre">attach_HotSideProductStreams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.attach_HotSideProductStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_HotSideProductStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set HotSideProductStreams</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.attach_ProductStreams">
+<span class="sig-name descname"><span class="pre">attach_ProductStreams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.attach_ProductStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.attach_ProductStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set ProductStreams</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.get_ColdSideFeeds">
+<span class="sig-name descname"><span class="pre">get_ColdSideFeeds</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.get_ColdSideFeeds"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_ColdSideFeeds" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.get_ColdSideProductStreams">
+<span class="sig-name descname"><span class="pre">get_ColdSideProductStreams</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.get_ColdSideProductStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_ColdSideProductStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.get_FeedStreams">
+<span class="sig-name descname"><span class="pre">get_FeedStreams</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.get_FeedStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_FeedStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.get_HotSideFeeds">
+<span class="sig-name descname"><span class="pre">get_HotSideFeeds</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.get_HotSideFeeds"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_HotSideFeeds" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.get_HotSideProductStreams">
+<span class="sig-name descname"><span class="pre">get_HotSideProductStreams</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.get_HotSideProductStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_HotSideProductStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdlngop.UsdLngOp.get_ProductStreams">
+<span class="sig-name descname"><span class="pre">get_ProductStreams</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdlngop.html#UsdLngOp.get_ProductStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdlngop.UsdLngOp.get_ProductStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdkineticreactor.html" class="btn btn-neutral float-left" title="UsdKineticReactor class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdmembraneseparation.html" class="btn btn-neutral float-right" title="UsdMembraneSeparation class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

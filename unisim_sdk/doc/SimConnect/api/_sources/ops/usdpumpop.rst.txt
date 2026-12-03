@@ -1,0 +1,5 @@
+``UsdPumpOp`` class
+=====================
+
+.. autoclass:: unisimconnect.usdops.usdpumpop.UsdPumpOp
+	:members:

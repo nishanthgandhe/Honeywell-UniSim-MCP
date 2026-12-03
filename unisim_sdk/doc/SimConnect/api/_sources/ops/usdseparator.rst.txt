@@ -1,0 +1,5 @@
+``UsdSeparator`` class
+========================
+
+.. autoclass:: unisimconnect.usdops.usdseparator.UsdSeparator
+	:members:

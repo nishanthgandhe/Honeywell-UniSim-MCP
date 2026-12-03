@@ -1,0 +1,5 @@
+``UsdBooleanLatch`` class
+===========================
+
+.. autoclass:: unisimconnect.usdops.usdbooleanlatch.UsdBooleanLatch
+	:members:

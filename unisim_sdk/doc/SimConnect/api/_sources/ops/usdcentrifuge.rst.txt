@@ -1,0 +1,5 @@
+``UsdCentrifuge`` class
+=========================
+
+.. autoclass:: unisimconnect.usdops.usdcentrifuge.UsdCentrifuge
+	:members:

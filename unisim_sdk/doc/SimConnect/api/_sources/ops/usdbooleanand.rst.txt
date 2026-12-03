@@ -1,0 +1,5 @@
+``UsdBooleanAnd`` class
+=========================
+
+.. autoclass:: unisimconnect.usdops.usdbooleanand.UsdBooleanAnd
+	:members:

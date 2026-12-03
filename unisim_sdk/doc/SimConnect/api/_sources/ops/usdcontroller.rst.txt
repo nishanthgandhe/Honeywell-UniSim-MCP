@@ -1,0 +1,5 @@
+``UsdController`` class
+=========================
+
+.. autoclass:: unisimconnect.usdops.usdcontroller.UsdController
+	:members:

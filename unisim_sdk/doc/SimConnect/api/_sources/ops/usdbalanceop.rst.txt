@@ -1,0 +1,5 @@
+``UsdBalanceOp`` class
+========================
+
+.. autoclass:: unisimconnect.usdops.usdbalanceop.UsdBalanceOp
+	:members:

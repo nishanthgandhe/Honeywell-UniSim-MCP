@@ -1,0 +1,5 @@
+``UsdCauseAndEffect`` class
+=============================
+
+.. autoclass:: unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect
+	:members:

@@ -1,0 +1,5 @@
+``UsdAirCooler`` class
+========================
+
+.. autoclass:: unisimconnect.usdops.usdaircooler.UsdAirCooler
+	:members:

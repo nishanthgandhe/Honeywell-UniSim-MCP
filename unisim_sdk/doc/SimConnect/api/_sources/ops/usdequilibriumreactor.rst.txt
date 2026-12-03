@@ -1,0 +1,5 @@
+``UsdEquilibriumReactor`` class
+=================================
+
+.. autoclass:: unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor
+	:members:

@@ -1,0 +1,5 @@
+``UsdGasCyclone`` class
+=========================
+
+.. autoclass:: unisimconnect.usdops.usdgascyclone.UsdGasCyclone
+	:members:

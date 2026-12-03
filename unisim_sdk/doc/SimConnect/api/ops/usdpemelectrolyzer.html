@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdPEMElectrolyzer class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdPFReactor class" href="usdpfreactor.html" />
+    <link rel="prev" title="UsdMixerOp class" href="usdmixerop.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AmbientTemperature"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AmbientTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeChargeTransferCoeff"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeChargeTransferCoeff</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeExchangeCurrentDensity"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeExchangeCurrentDensity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeHoldup"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeHoldup</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeInletPressure"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeInletPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeInletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeInletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeKValTuningFactor"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeKValTuningFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeOutletPressure"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeOutletPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeOutletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeOutletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeSegmentVolume"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeSegmentVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeWaterActivity"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.AnodeWaterActivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.BinaryDiffusionCoefficientOfWater"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.BinaryDiffusionCoefficientOfWater</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeChargeTransferCoeff"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.CathodeChargeTransferCoeff</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeExchangeCurrentDensity"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.CathodeExchangeCurrentDensity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeHoldup"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.CathodeHoldup</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeKValTuningFactor"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.CathodeKValTuningFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeOutletPressure"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.CathodeOutletPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeOutletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.CathodeOutletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeSegmentVolume"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.CathodeSegmentVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeWaterActivity"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.CathodeWaterActivity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.DegradationPerYear"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.DegradationPerYear</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.DegradationResistance"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.DegradationResistance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.DoDegradationCalcs"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.DoDegradationCalcs</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.Energy"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.Energy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.ErrorTolerance"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.ErrorTolerance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.KDarcy"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.KDarcy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneDensity"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MembraneDensity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneDryMass"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MembraneDryMass</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneEquivalentArea"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MembraneEquivalentArea</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembranePressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MembranePressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneThickness"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MembraneThickness</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneWaterContent"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MembraneWaterContent</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyAnodeActivationOverpotential"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyAnodeActivationOverpotential</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyAnodePressure"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyAnodePressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCathodeActivationOverpotential"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyCathodeActivationOverpotential</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCathodePressure"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyCathodePressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellActivationOverpotential"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyCellActivationOverpotential</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellHeatLoss"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyCellHeatLoss</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellPotential"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyCellPotential</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellPotentialOpenCircuit"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyCellPotentialOpenCircuit</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellTemperature"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyCellTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyConcentrationOverpotential"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyConcentrationOverpotential</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCurrent"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyCurrent</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCurrentDensity"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyCurrentDensity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyFaradayEfficiency"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyFaradayEfficiency</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyLimitingCurrentDensity"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyLimitingCurrentDensity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyNumberOfCells"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyNumberOfCells</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyOhmicOverPotential"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyOhmicOverPotential</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyStackPower"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyStackPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyStackVoltage"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyStackVoltage</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyUA"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.MyUA</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.NumberOfStacks"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.NumberOfStacks</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.OperatingHours"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.OperatingHours</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.PEMSpec"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.PEMSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.RatedCurrent"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.RatedCurrent</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.RatedPower"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.RatedPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.RatedResistance"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.RatedResistance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.ResistanceOfElectrodes"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.ResistanceOfElectrodes</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.ResistanceOfMembrane"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.ResistanceOfMembrane</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.TotalHeatLoss"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.TotalHeatLoss</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.TotalHydrogenProduced"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.TotalHydrogenProduced</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.TotalPower"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.TotalPower</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_AnodeFeed"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.attach_AnodeFeed()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_AnodeProduct"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.attach_AnodeProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_CathodeProduct"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.attach_CathodeProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.attach_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_AnodeFeed"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.get_AnodeFeed()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_AnodeProduct"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.get_AnodeProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_CathodeProduct"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.get_CathodeProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer.get_EnergyStream()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdpemelectrolyzer.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdpemelectrolyzer-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class<a class="headerlink" href="#usdpemelectrolyzer-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdpemelectrolyzer.</span></span><span class="sig-name descname"><span class="pre">UsdPEMElectrolyzer</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpemelectrolyzer.html#UsdPEMElectrolyzer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD PEMElectrolyzer Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD PEMElectrolyzer Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer" title="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer" title="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AmbientTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AmbientTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AmbientTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AmbientTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeChargeTransferCoeff">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeChargeTransferCoeff</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeChargeTransferCoeff" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeChargeTransferCoeff.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeExchangeCurrentDensity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeExchangeCurrentDensity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeExchangeCurrentDensity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeExchangeCurrentDensity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeHoldup">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeHoldup</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeHoldup" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeHoldup.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeInletPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeInletPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeInletPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeInletPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeInletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeInletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeInletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeInletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeKValTuningFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeKValTuningFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeKValTuningFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeKValTuningFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeOutletPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeOutletPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeOutletPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeOutletPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeOutletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeOutletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeOutletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeOutletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeSegmentVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeSegmentVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeSegmentVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeSegmentVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeWaterActivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AnodeWaterActivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.AnodeWaterActivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer AnodeWaterActivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.BinaryDiffusionCoefficientOfWater">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BinaryDiffusionCoefficientOfWater</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.BinaryDiffusionCoefficientOfWater" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer BinaryDiffusionCoefficientOfWater.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeChargeTransferCoeff">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CathodeChargeTransferCoeff</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeChargeTransferCoeff" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer CathodeChargeTransferCoeff.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeExchangeCurrentDensity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CathodeExchangeCurrentDensity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeExchangeCurrentDensity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer CathodeExchangeCurrentDensity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeHoldup">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CathodeHoldup</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeHoldup" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer CathodeHoldup.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeKValTuningFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CathodeKValTuningFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeKValTuningFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer CathodeKValTuningFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeOutletPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CathodeOutletPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeOutletPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer CathodeOutletPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeOutletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CathodeOutletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeOutletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer CathodeOutletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeSegmentVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CathodeSegmentVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeSegmentVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer CathodeSegmentVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeWaterActivity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CathodeWaterActivity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.CathodeWaterActivity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer CathodeWaterActivity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.DegradationPerYear">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DegradationPerYear</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.DegradationPerYear" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer DegradationPerYear.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.DegradationResistance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DegradationResistance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.DegradationResistance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer DegradationResistance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.DoDegradationCalcs">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DoDegradationCalcs</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.DoDegradationCalcs" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer DoDegradationCalcs.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.Energy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Energy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.Energy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer Energy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.ErrorTolerance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ErrorTolerance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.ErrorTolerance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer ErrorTolerance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.KDarcy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">KDarcy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.KDarcy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer KDarcy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneDensity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MembraneDensity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneDensity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MembraneDensity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneDryMass">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MembraneDryMass</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneDryMass" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MembraneDryMass.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneEquivalentArea">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MembraneEquivalentArea</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneEquivalentArea" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MembraneEquivalentArea.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembranePressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MembranePressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembranePressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MembranePressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneThickness">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MembraneThickness</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneThickness" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MembraneThickness.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneWaterContent">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MembraneWaterContent</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MembraneWaterContent" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MembraneWaterContent.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyAnodeActivationOverpotential">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyAnodeActivationOverpotential</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyAnodeActivationOverpotential" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyAnodeActivationOverpotential.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyAnodePressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyAnodePressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyAnodePressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyAnodePressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCathodeActivationOverpotential">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyCathodeActivationOverpotential</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCathodeActivationOverpotential" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyCathodeActivationOverpotential.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCathodePressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyCathodePressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCathodePressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyCathodePressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellActivationOverpotential">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyCellActivationOverpotential</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellActivationOverpotential" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyCellActivationOverpotential.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellHeatLoss">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyCellHeatLoss</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellHeatLoss" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyCellHeatLoss.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellPotential">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyCellPotential</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellPotential" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyCellPotential.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellPotentialOpenCircuit">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyCellPotentialOpenCircuit</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellPotentialOpenCircuit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyCellPotentialOpenCircuit.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyCellTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCellTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyCellTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyConcentrationOverpotential">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyConcentrationOverpotential</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyConcentrationOverpotential" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyConcentrationOverpotential.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCurrent">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyCurrent</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCurrent" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyCurrent.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCurrentDensity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyCurrentDensity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyCurrentDensity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyCurrentDensity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyFaradayEfficiency">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyFaradayEfficiency</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyFaradayEfficiency" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyFaradayEfficiency.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyLimitingCurrentDensity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyLimitingCurrentDensity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyLimitingCurrentDensity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyLimitingCurrentDensity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyNumberOfCells">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyNumberOfCells</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyNumberOfCells" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyNumberOfCells.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyOhmicOverPotential">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyOhmicOverPotential</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyOhmicOverPotential" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyOhmicOverPotential.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyStackPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyStackPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyStackPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyStackPower.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyStackVoltage">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyStackVoltage</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyStackVoltage" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyStackVoltage.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyUA">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MyUA</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.MyUA" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer MyUA.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.NumberOfStacks">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfStacks</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.NumberOfStacks" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer NumberOfStacks.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.OperatingHours">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OperatingHours</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.OperatingHours" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer OperatingHours.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.PEMSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PEMSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.PEMSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer PEMSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.RatedCurrent">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RatedCurrent</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.RatedCurrent" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer RatedCurrent.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.RatedPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RatedPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.RatedPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer RatedPower.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.RatedResistance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RatedResistance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.RatedResistance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer RatedResistance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.ResistanceOfElectrodes">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ResistanceOfElectrodes</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.ResistanceOfElectrodes" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer ResistanceOfElectrodes.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.ResistanceOfMembrane">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ResistanceOfMembrane</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.ResistanceOfMembrane" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer ResistanceOfMembrane.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.TotalHeatLoss">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TotalHeatLoss</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.TotalHeatLoss" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer TotalHeatLoss.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.TotalHydrogenProduced">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TotalHydrogenProduced</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.TotalHydrogenProduced" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer TotalHydrogenProduced.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.TotalPower">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TotalPower</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.TotalPower" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the PEMElectrolyzer TotalPower.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_AnodeFeed">
+<span class="sig-name descname"><span class="pre">attach_AnodeFeed</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpemelectrolyzer.html#UsdPEMElectrolyzer.attach_AnodeFeed"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_AnodeFeed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set AnodeFeed</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_AnodeProduct">
+<span class="sig-name descname"><span class="pre">attach_AnodeProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpemelectrolyzer.html#UsdPEMElectrolyzer.attach_AnodeProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_AnodeProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set AnodeProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_CathodeProduct">
+<span class="sig-name descname"><span class="pre">attach_CathodeProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpemelectrolyzer.html#UsdPEMElectrolyzer.attach_CathodeProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_CathodeProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set CathodeProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_EnergyStream">
+<span class="sig-name descname"><span class="pre">attach_EnergyStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpemelectrolyzer.html#UsdPEMElectrolyzer.attach_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.attach_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EnergyStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_AnodeFeed">
+<span class="sig-name descname"><span class="pre">get_AnodeFeed</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpemelectrolyzer.html#UsdPEMElectrolyzer.get_AnodeFeed"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_AnodeFeed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_AnodeProduct">
+<span class="sig-name descname"><span class="pre">get_AnodeProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpemelectrolyzer.html#UsdPEMElectrolyzer.get_AnodeProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_AnodeProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_CathodeProduct">
+<span class="sig-name descname"><span class="pre">get_CathodeProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpemelectrolyzer.html#UsdPEMElectrolyzer.get_CathodeProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_CathodeProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_EnergyStream">
+<span class="sig-name descname"><span class="pre">get_EnergyStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdpemelectrolyzer.html#UsdPEMElectrolyzer.get_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdpemelectrolyzer.UsdPEMElectrolyzer.get_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdmixerop.html" class="btn btn-neutral float-left" title="UsdMixerOp class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdpfreactor.html" class="btn btn-neutral float-right" title="UsdPFReactor class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

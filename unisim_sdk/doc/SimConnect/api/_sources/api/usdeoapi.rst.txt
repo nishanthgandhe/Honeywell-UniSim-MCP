@@ -1,0 +1,5 @@
+``UniSimDesignEo`` class
+========================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo
+   :members:

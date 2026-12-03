@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>unisimconnect.usdops.usdsignalblock &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
+        <script src="../../../_static/jquery.js"></script>
+        <script src="../../../_static/underscore.js"></script>
+        <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../../_static/doctools.js"></script>
+        <script src="../../../_static/sphinx_highlight.js"></script>
+    <script src="../../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link href="../../../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../../../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../../../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../../index.html" class="icon icon-home"></a></li>
+          <li class="breadcrumb-item"><a href="../../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">unisimconnect.usdops.usdsignalblock</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for unisimconnect.usdops.usdsignalblock</h1><div class="highlight"><pre>
+<span></span><span class="sd">&quot;&quot;&quot; Wrapper module to access the UniSim Design SignalBlock Unit Operation</span>
+<span class="sd">    Autogenerated code, DO NOT edit!</span>
+<span class="sd">    Copyright (c) 2023-2025 Honeywell International</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="kn">import</span> <span class="nn">clr</span>
+<span class="kn">from</span> <span class="nn">.usdunitop</span> <span class="kn">import</span> <span class="n">UsdOperation</span>
+<span class="kn">from</span> <span class="nn">.usdstreamsummary</span> <span class="kn">import</span> <span class="n">UsdStreamSummary</span>
+
+<div class="viewcode-block" id="UsdSignalBlock"><a class="viewcode-back" href="../../../ops/usdsignalblock.html#unisimconnect.usdops.usdsignalblock.UsdSignalBlock">[docs]</a><span class="k">class</span> <span class="nc">UsdSignalBlock</span><span class="p">(</span><span class="n">UsdOperation</span><span class="p">):</span>
+	<span class="sd">&quot;&quot;&quot;USD SignalBlock Unit Operation</span>
+
+<span class="sd">	:param simcase: A reference to simulation case hosting USD SignalBlock Unit Operation</span>
+<span class="sd">	:type simcase: :class:`SimulationCase`</span>
+<span class="sd">	:param opname: USD Unit Operation name</span>
+<span class="sd">	:type opname: str</span>
+<span class="sd">	:param fsname: USD Flowsheet name</span>
+<span class="sd">	:type fsname: str, optional</span>
+
+<span class="sd">	:raises NameError: Exception if the Unit Operation cannot be found in the case</span>
+
+<span class="sd">	:returns: A reference to :class:`UsdSignalBlock` instance</span>
+<span class="sd">	:rtype: :class:`UsdSignalBlock`</span>
+<span class="sd">	&quot;&quot;&quot;</span>
+	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">simcase</span><span class="p">,</span> <span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="o">=</span><span class="s1">&#39;Main&#39;</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Constructor</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">clr</span><span class="o">.</span><span class="n">AddReference</span><span class="p">(</span><span class="s1">&#39;UnitOpLite&#39;</span><span class="p">)</span>
+		<span class="kn">from</span> <span class="nn">UnitOpLite</span> <span class="kn">import</span> <span class="n">SignalBlock</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span> <span class="o">=</span> <span class="n">SignalBlock</span><span class="o">.</span><span class="n">CreateAsync</span><span class="p">(</span><span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="p">,</span> <span class="n">simcase</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+		<span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="p">)</span>
+		<span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsOpResolved</span> <span class="o">==</span> <span class="kc">False</span><span class="p">:</span>
+			<span class="k">raise</span> <span class="ne">NameError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Unit Operation (Element) &quot;</span><span class="si">{</span><span class="n">opname</span><span class="si">}</span><span class="s1">&quot; not found in model </span><span class="si">{</span><span class="n">simcase</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+
+	<span class="c1"># Internal USD Type used to create this unit op</span>
+	<span class="n">usd_type</span> <span class="o">=</span> <span class="s1">&#39;SignalOpObject&#39;</span>
+	<span class="c1"># CallUpVariableNavigatorForPV() Wrapper</span>
+<div class="viewcode-block" id="UsdSignalBlock.CallUpVariableNavigatorForPV"><a class="viewcode-back" href="../../../ops/usdsignalblock.html#unisimconnect.usdops.usdsignalblock.UsdSignalBlock.CallUpVariableNavigatorForPV">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorForPV</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SignalBlock CallUpVariableNavigatorForPV message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorForPV</span><span class="p">()</span></div>
+
+	<span class="c1"># CallUpVariableNavigatorForPV1() Wrapper</span>
+<div class="viewcode-block" id="UsdSignalBlock.CallUpVariableNavigatorForPV1"><a class="viewcode-back" href="../../../ops/usdsignalblock.html#unisimconnect.usdops.usdsignalblock.UsdSignalBlock.CallUpVariableNavigatorForPV1">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorForPV1</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SignalBlock CallUpVariableNavigatorForPV1 message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorForPV1</span><span class="p">()</span></div>
+
+	<span class="c1"># OpenTheFacePlate() Wrapper</span>
+<div class="viewcode-block" id="UsdSignalBlock.OpenTheFacePlate"><a class="viewcode-back" href="../../../ops/usdsignalblock.html#unisimconnect.usdops.usdsignalblock.UsdSignalBlock.OpenTheFacePlate">[docs]</a>	<span class="k">def</span> <span class="nf">OpenTheFacePlate</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SignalBlock OpenTheFacePlate message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OpenTheFacePlate</span><span class="p">()</span></div>
+
+	<span class="c1"># StartStopRamp() Wrapper</span>
+<div class="viewcode-block" id="UsdSignalBlock.StartStopRamp"><a class="viewcode-back" href="../../../ops/usdsignalblock.html#unisimconnect.usdops.usdsignalblock.UsdSignalBlock.StartStopRamp">[docs]</a>	<span class="k">def</span> <span class="nf">StartStopRamp</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SignalBlock StartStopRamp message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StartStopRamp</span><span class="p">()</span></div>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock OutputVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UnitSets</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock UnitSets. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UnitSets</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UnitSets</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UnitSets</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UnitSets</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ProcessVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock ProcessVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProcessVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ProcessVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ProcessVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProcessVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SensorInputVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock SensorInputVariable. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SensorInputVariable</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SensorInputVariable</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SensorInputVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SensorInputVariable</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SensorOutputVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock SensorOutputVariable. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SensorOutputVariable</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SensorOutputVariable</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SensorOutputVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SensorOutputVariable</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputVariableUnits</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock OutputVariableUnits. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputVariableUnits</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputVariableUnits</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputVariableUnits</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputVariableUnits</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">NoiseUnits</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock NoiseUnits. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NoiseUnits</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@NoiseUnits</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">NoiseUnits</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NoiseUnits</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OP</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock OP. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OP</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OP</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OP</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OP</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputPVNoise</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock InputPVNoise. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputPVNoise</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputPVNoise</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputPVNoise</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputPVNoise</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputOPNoise</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock InputOPNoise. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputOPNoise</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputOPNoise</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputOPNoise</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputOPNoise</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock InputMinimum. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputMinimum</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputMinimum</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputMinimum</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock InputMaximum. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputMaximum</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputMaximum</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputMaximum</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock OutputMinimum. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputMinimum</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputMinimum</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputMinimum</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock OutputMaximum. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputMaximum</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputMaximum</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputMaximum</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PVOffsetAsPercentOfRange</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock PVOffsetAsPercentOfRange. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVOffsetAsPercentOfRange</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PVOffsetAsPercentOfRange</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PVOffsetAsPercentOfRange</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVOffsetAsPercentOfRange</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OPOffsetAsPercentOfRange</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock OPOffsetAsPercentOfRange. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OPOffsetAsPercentOfRange</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OPOffsetAsPercentOfRange</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OPOffsetAsPercentOfRange</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OPOffsetAsPercentOfRange</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ColdInitOutputValue</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock ColdInitOutputValue. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ColdInitOutputValue</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ColdInitOutputValue</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ColdInitOutputValue</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ColdInitOutputValue</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RampMagnitude</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RampMagnitude. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampMagnitude</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RampMagnitude</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RampMagnitude</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampMagnitude</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RampOffset</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RampOffset. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampOffset</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RampOffset</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RampOffset</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampOffset</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RateLimiterMaxRate</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RateLimiterMaxRate. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RateLimiterMaxRate</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RateLimiterMaxRate</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RateLimiterMaxRate</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RateLimiterMaxRate</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PV</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock PV. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PV</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PV</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PV</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PV</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PVForAnalogConnection</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock PVForAnalogConnection. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVForAnalogConnection</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PVForAnalogConnection</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PVForAnalogConnection</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVForAnalogConnection</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PVForDigitalConnection</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock PVForDigitalConnection. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVForDigitalConnection</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PVForDigitalConnection</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PVForDigitalConnection</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVForDigitalConnection</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">MaxRateOfDecreasemin</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock MaxRateOfDecreasemin. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">MaxRateOfDecreasemin</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@MaxRateOfDecreasemin</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">MaxRateOfDecreasemin</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">MaxRateOfDecreasemin</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackingValueInAccumulator</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock TrackingValueInAccumulator. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackingValueInAccumulator</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackingValueInAccumulator</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackingValueInAccumulator</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackingValueInAccumulator</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ScalingFactorInAccumulator</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock ScalingFactorInAccumulator. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ScalingFactorInAccumulator</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ScalingFactorInAccumulator</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ScalingFactorInAccumulator</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ScalingFactorInAccumulator</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">EnableTransferBlock</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock EnableTransferBlock. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">EnableTransferBlock</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@EnableTransferBlock</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">EnableTransferBlock</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">EnableTransferBlock</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControllerMode</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock ControllerMode. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControllerMode</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControllerMode</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControllerMode</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControllerMode</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RampOn</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RampOn. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampOn</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RampOn</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RampOn</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampOn</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AccumulatorActive</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock AccumulatorActive. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AccumulatorActive</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AccumulatorActive</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AccumulatorActive</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AccumulatorActive</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AutoResetInAccumulator</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock AutoResetInAccumulator. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AutoResetInAccumulator</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AutoResetInAccumulator</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AutoResetInAccumulator</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AutoResetInAccumulator</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HoldInAccumulator</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock HoldInAccumulator. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HoldInAccumulator</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HoldInAccumulator</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HoldInAccumulator</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HoldInAccumulator</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SecondOrderDampingConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock SecondOrderDampingConstant. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderDampingConstant</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SecondOrderDampingConstant</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SecondOrderDampingConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderDampingConstant</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsRampOn</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsRampOn. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsRampOn</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsRampOn</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsRampOn</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsRampOn</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsLag1On</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsLag1On. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLag1On</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsLag1On</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsLag1On</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLag1On</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsLag2On</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsLag2On. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLag2On</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsLag2On</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsLag2On</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLag2On</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsLead1On</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsLead1On. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLead1On</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsLead1On</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsLead1On</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLead1On</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsLead2On</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsLead2On. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLead2On</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsLead2On</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsLead2On</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLead2On</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsSecondOrderOn</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsSecondOrderOn. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsSecondOrderOn</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsSecondOrderOn</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsSecondOrderOn</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsSecondOrderOn</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsIntegratorOn</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsIntegratorOn. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsIntegratorOn</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsIntegratorOn</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsIntegratorOn</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsIntegratorOn</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsDelayOn</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsDelayOn. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsDelayOn</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsDelayOn</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsDelayOn</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsDelayOn</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SecondOrderFunctionalityType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock SecondOrderFunctionalityType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderFunctionalityType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SecondOrderFunctionalityType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SecondOrderFunctionalityType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderFunctionalityType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsRateLimiterOn</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsRateLimiterOn. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsRateLimiterOn</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsRateLimiterOn</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsRateLimiterOn</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsRateLimiterOn</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">BidirectionalRateLimit</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock BidirectionalRateLimit. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BidirectionalRateLimit</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@BidirectionalRateLimit</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">BidirectionalRateLimit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BidirectionalRateLimit</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Lag1Gain</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Lag1Gain. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lag1Gain</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Lag1Gain</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Lag1Gain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lag1Gain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Lag2Gain</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Lag2Gain. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lag2Gain</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Lag2Gain</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Lag2Gain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lag2Gain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Lead1Gain</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Lead1Gain. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lead1Gain</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Lead1Gain</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Lead1Gain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lead1Gain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Lead2Gain</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Lead2Gain. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lead2Gain</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Lead2Gain</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Lead2Gain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lead2Gain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SecondOrderGain</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock SecondOrderGain. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderGain</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SecondOrderGain</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SecondOrderGain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderGain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IntegratorGain</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IntegratorGain. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IntegratorGain</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IntegratorGain</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IntegratorGain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IntegratorGain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">DelayGain</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock DelayGain. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DelayGain</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@DelayGain</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">DelayGain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DelayGain</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RampMagnitude1</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RampMagnitude1. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampMagnitude1</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RampMagnitude1</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RampMagnitude1</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampMagnitude1</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RateLimiterMaxRatePercent</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RateLimiterMaxRatePercent. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RateLimiterMaxRatePercent</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RateLimiterMaxRatePercent</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RateLimiterMaxRatePercent</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RateLimiterMaxRatePercent</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RateLimiterMaxDecreasemin</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RateLimiterMaxDecreasemin. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RateLimiterMaxDecreasemin</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RateLimiterMaxDecreasemin</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RateLimiterMaxDecreasemin</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RateLimiterMaxDecreasemin</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Lag1TimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Lag1TimeConstant. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lag1TimeConstant</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Lag1TimeConstant</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Lag1TimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lag1TimeConstant</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Lag2TimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Lag2TimeConstant. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lag2TimeConstant</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Lag2TimeConstant</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Lag2TimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lag2TimeConstant</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Lead1TimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Lead1TimeConstant. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lead1TimeConstant</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Lead1TimeConstant</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Lead1TimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lead1TimeConstant</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Lead2TimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Lead2TimeConstant. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lead2TimeConstant</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Lead2TimeConstant</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Lead2TimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Lead2TimeConstant</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SecondOrderTimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock SecondOrderTimeConstant. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderTimeConstant</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SecondOrderTimeConstant</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SecondOrderTimeConstant</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderTimeConstant</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SecondOrderOmega</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock SecondOrderOmega. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderOmega</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SecondOrderOmega</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SecondOrderOmega</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SecondOrderOmega</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IntegratorPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IntegratorPeriod. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IntegratorPeriod</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IntegratorPeriod</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IntegratorPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IntegratorPeriod</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">DelayPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock DelayPeriod. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DelayPeriod</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@DelayPeriod</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">DelayPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DelayPeriod</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RampDuration</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RampDuration. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampDuration</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RampDuration</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RampDuration</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampDuration</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RampStartStop10</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RampStartStop10. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampStartStop10</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RampStartStop10</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RampStartStop10</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampStartStop10</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RampReset10</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock RampReset10. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampReset10</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RampReset10</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RampReset10</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RampReset10</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">IsLinkedToExternalDCS</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock IsLinkedToExternalDCS. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLinkedToExternalDCS</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@IsLinkedToExternalDCS</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">IsLinkedToExternalDCS</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsLinkedToExternalDCS</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SampleEveryTimestep</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock SampleEveryTimestep. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SampleEveryTimestep</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SampleEveryTimestep</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SampleEveryTimestep</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SampleEveryTimestep</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Interpolate</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Interpolate. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Interpolate</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Interpolate</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Interpolate</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Interpolate</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HistorySize</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock HistorySize. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HistorySize</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HistorySize</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HistorySize</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HistorySize</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">FunctionCurve</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock FunctionCurve. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FunctionCurve</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@FunctionCurve</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">FunctionCurve</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FunctionCurve</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TabularFunctionEnable</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock TabularFunctionEnable. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TabularFunctionEnable</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TabularFunctionEnable</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TabularFunctionEnable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TabularFunctionEnable</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TabularFunctionInvertSignal</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock TabularFunctionInvertSignal. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TabularFunctionInvertSignal</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TabularFunctionInvertSignal</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TabularFunctionInvertSignal</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TabularFunctionInvertSignal</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CurrentRoCmin</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock CurrentRoCmin. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentRoCmin</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CurrentRoCmin</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CurrentRoCmin</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentRoCmin</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CurrentRoCmin1</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock CurrentRoCmin1. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentRoCmin1</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CurrentRoCmin1</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CurrentRoCmin1</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentRoCmin1</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock ControlPeriod. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlPeriod</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlPeriod</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlPeriod</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseDefaultPeriods</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock UseDefaultPeriods. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultPeriods</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseDefaultPeriods</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseDefaultPeriods</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultPeriods</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExcludeFromColdInitialize</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock ExcludeFromColdInitialize. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExcludeFromColdInitialize</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExcludeFromColdInitialize</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExcludeFromColdInitialize</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExcludeFromColdInitialize</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlStepSize</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock ControlStepSize. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlStepSize</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlStepSize</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlStepSize</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlStepSize</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LockedOut</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock LockedOut. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LockedOut</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LockedOut</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LockedOut</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LockedOut</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Tagged</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SignalBlock Tagged. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Tagged</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Tagged</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Tagged</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Tagged</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span></div>
+
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

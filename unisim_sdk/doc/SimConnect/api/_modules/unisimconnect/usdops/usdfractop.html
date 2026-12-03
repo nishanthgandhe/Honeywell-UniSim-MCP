@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>unisimconnect.usdops.usdfractop &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
+        <script src="../../../_static/jquery.js"></script>
+        <script src="../../../_static/underscore.js"></script>
+        <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../../_static/doctools.js"></script>
+        <script src="../../../_static/sphinx_highlight.js"></script>
+    <script src="../../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link href="../../../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../../../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../../../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../../index.html" class="icon icon-home"></a></li>
+          <li class="breadcrumb-item"><a href="../../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">unisimconnect.usdops.usdfractop</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for unisimconnect.usdops.usdfractop</h1><div class="highlight"><pre>
+<span></span><span class="sd">&quot;&quot;&quot; Wrapper module to access the UniSim Design FractOp Unit Operation</span>
+<span class="sd">    Autogenerated code, DO NOT edit!</span>
+<span class="sd">    Copyright (c) 2023-2025 Honeywell International</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="kn">import</span> <span class="nn">clr</span>
+<span class="kn">from</span> <span class="nn">.usdunitop</span> <span class="kn">import</span> <span class="n">UsdOperation</span>
+<span class="kn">from</span> <span class="nn">.usdstreamsummary</span> <span class="kn">import</span> <span class="n">UsdStreamSummary</span>
+
+<div class="viewcode-block" id="UsdFractOp"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp">[docs]</a><span class="k">class</span> <span class="nc">UsdFractOp</span><span class="p">(</span><span class="n">UsdOperation</span><span class="p">):</span>
+	<span class="sd">&quot;&quot;&quot;USD FractOp Unit Operation</span>
+
+<span class="sd">	:param simcase: A reference to simulation case hosting USD FractOp Unit Operation</span>
+<span class="sd">	:type simcase: :class:`SimulationCase`</span>
+<span class="sd">	:param opname: USD Unit Operation name</span>
+<span class="sd">	:type opname: str</span>
+<span class="sd">	:param fsname: USD Flowsheet name</span>
+<span class="sd">	:type fsname: str, optional</span>
+
+<span class="sd">	:raises NameError: Exception if the Unit Operation cannot be found in the case</span>
+
+<span class="sd">	:returns: A reference to :class:`UsdFractOp` instance</span>
+<span class="sd">	:rtype: :class:`UsdFractOp`</span>
+<span class="sd">	&quot;&quot;&quot;</span>
+	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">simcase</span><span class="p">,</span> <span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="o">=</span><span class="s1">&#39;Main&#39;</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Constructor</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">clr</span><span class="o">.</span><span class="n">AddReference</span><span class="p">(</span><span class="s1">&#39;UnitOpLite&#39;</span><span class="p">)</span>
+		<span class="kn">from</span> <span class="nn">UnitOpLite</span> <span class="kn">import</span> <span class="n">FractOp</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span> <span class="o">=</span> <span class="n">FractOp</span><span class="o">.</span><span class="n">CreateAsync</span><span class="p">(</span><span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="p">,</span> <span class="n">simcase</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+		<span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="p">)</span>
+		<span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsOpResolved</span> <span class="o">==</span> <span class="kc">False</span><span class="p">:</span>
+			<span class="k">raise</span> <span class="ne">NameError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Unit Operation (Element) &quot;</span><span class="si">{</span><span class="n">opname</span><span class="si">}</span><span class="s1">&quot; not found in model </span><span class="si">{</span><span class="n">simcase</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+
+	<span class="c1"># Internal USD Type used to create this unit op</span>
+	<span class="n">usd_type</span> <span class="o">=</span> <span class="s1">&#39;FractOpObject&#39;</span>
+<div class="viewcode-block" id="UsdFractOp.attach_OverheadProducts"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.attach_OverheadProducts">[docs]</a>	<span class="k">def</span> <span class="nf">attach_OverheadProducts</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">prod</span><span class="p">,</span> <span class="n">index</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set OverheadProducts</span>
+
+<span class="sd">		:param prod: Stream to set</span>
+<span class="sd">		:type prod: UsdStreamSummary</span>
+<span class="sd">		:param index: Index to insert at</span>
+<span class="sd">		:type index: int</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachOverheadProducts</span><span class="p">(</span><span class="n">prod</span><span class="o">.</span><span class="n">_actual</span><span class="p">,</span> <span class="n">index</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdFractOp.get_OverheadProducts"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.get_OverheadProducts">[docs]</a>	<span class="k">def</span> <span class="nf">get_OverheadProducts</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get prod</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">strms</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetOverheadProducts</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="n">strmSummaries</span> <span class="o">=</span> <span class="p">[]</span>
+		<span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">strms</span><span class="p">:</span>
+			<span class="n">strmSummaries</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
+		<span class="k">return</span> <span class="n">strmSummaries</span></div>
+
+<div class="viewcode-block" id="UsdFractOp.attach_BottomOutlets"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.attach_BottomOutlets">[docs]</a>	<span class="k">def</span> <span class="nf">attach_BottomOutlets</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">prod</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set BottomOutlets</span>
+
+<span class="sd">		:param prod: Stream to set</span>
+<span class="sd">		:type prod: UsdStreamSummary</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachBottomOutlets</span><span class="p">(</span><span class="n">prod</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdFractOp.get_BottomOutlets"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.get_BottomOutlets">[docs]</a>	<span class="k">def</span> <span class="nf">get_BottomOutlets</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get prod</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">s</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetBottomOutlets</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="k">return</span> <span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UsdFractOp.attach_Feeds"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.attach_Feeds">[docs]</a>	<span class="k">def</span> <span class="nf">attach_Feeds</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">feed</span><span class="p">,</span> <span class="n">index</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set Feeds</span>
+
+<span class="sd">		:param feed: Stream to set</span>
+<span class="sd">		:type feed: UsdStreamSummary</span>
+<span class="sd">		:param index: Index to insert at</span>
+<span class="sd">		:type index: int</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachFeeds</span><span class="p">(</span><span class="n">feed</span><span class="o">.</span><span class="n">_actual</span><span class="p">,</span> <span class="n">index</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdFractOp.get_Feeds"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.get_Feeds">[docs]</a>	<span class="k">def</span> <span class="nf">get_Feeds</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get feed</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">strms</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetFeeds</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="n">strmSummaries</span> <span class="o">=</span> <span class="p">[]</span>
+		<span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">strms</span><span class="p">:</span>
+			<span class="n">strmSummaries</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
+		<span class="k">return</span> <span class="n">strmSummaries</span></div>
+
+<div class="viewcode-block" id="UsdFractOp.attach_EnergyStreams"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.attach_EnergyStreams">[docs]</a>	<span class="k">def</span> <span class="nf">attach_EnergyStreams</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">feed</span><span class="p">,</span> <span class="n">index</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set EnergyStreams</span>
+
+<span class="sd">		:param feed: Stream to set</span>
+<span class="sd">		:type feed: UsdStreamSummary</span>
+<span class="sd">		:param index: Index to insert at</span>
+<span class="sd">		:type index: int</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachEnergyStreams</span><span class="p">(</span><span class="n">feed</span><span class="o">.</span><span class="n">_actual</span><span class="p">,</span> <span class="n">index</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdFractOp.get_EnergyStreams"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.get_EnergyStreams">[docs]</a>	<span class="k">def</span> <span class="nf">get_EnergyStreams</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get feed</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">strms</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetEnergyStreams</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="n">strmSummaries</span> <span class="o">=</span> <span class="p">[]</span>
+		<span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">strms</span><span class="p">:</span>
+			<span class="n">strmSummaries</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
+		<span class="k">return</span> <span class="n">strmSummaries</span></div>
+
+	<span class="c1"># SetAllOverheadFractions0() Wrapper</span>
+<div class="viewcode-block" id="UsdFractOp.SetAllOverheadFractions0"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.SetAllOverheadFractions0">[docs]</a>	<span class="k">def</span> <span class="nf">SetAllOverheadFractions0</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the FractOp SetAllOverheadFractions0 message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAllOverheadFractions0</span><span class="p">()</span></div>
+
+	<span class="c1"># SetAllOverheadFractions1() Wrapper</span>
+<div class="viewcode-block" id="UsdFractOp.SetAllOverheadFractions1"><a class="viewcode-back" href="../../../ops/usdfractop.html#unisimconnect.usdops.usdfractop.UsdFractOp.SetAllOverheadFractions1">[docs]</a>	<span class="k">def</span> <span class="nf">SetAllOverheadFractions1</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the FractOp SetAllOverheadFractions1 message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAllOverheadFractions1</span><span class="p">()</span></div>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TBPBotSplitsCol</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp TBPBotSplitsCol. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TBPBotSplitsCol</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TBPBotSplitsCol</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TBPBotSplitsCol</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TBPBotSplitsCol</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetTBPBotSplitsCol</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetTBPBotSplitsCol</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">StreamSpecifications</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp StreamSpecifications. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StreamSpecifications</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@StreamSpecifications</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">StreamSpecifications</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StreamSpecifications</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TBPSplitsCol</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp TBPSplitsCol. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TBPSplitsCol</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TBPSplitsCol</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TBPSplitsCol</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TBPSplitsCol</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetTBPSplitsCol</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetTBPSplitsCol</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TBPCutPoint</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp TBPCutPoint. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TBPCutPoint</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TBPCutPoint</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TBPCutPoint</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TBPCutPoint</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetTBPCutPoint</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetTBPCutPoint</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OverheadStreamPressure</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp OverheadStreamPressure. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OverheadStreamPressure</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OverheadStreamPressure</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OverheadStreamPressure</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OverheadStreamPressure</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OverheadStreamVapourFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp OverheadStreamVapourFraction. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OverheadStreamVapourFraction</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OverheadStreamVapourFraction</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OverheadStreamVapourFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OverheadStreamVapourFraction</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">BottomsStreamPressure</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp BottomsStreamPressure. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BottomsStreamPressure</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@BottomsStreamPressure</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">BottomsStreamPressure</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BottomsStreamPressure</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">BottomsStreamVapourFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp BottomsStreamVapourFraction. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BottomsStreamVapourFraction</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@BottomsStreamVapourFraction</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">BottomsStreamVapourFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BottomsStreamVapourFraction</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">BaseElevationToGround</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp BaseElevationToGround. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BaseElevationToGround</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@BaseElevationToGround</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">BaseElevationToGround</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BaseElevationToGround</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">NozzleDiameter</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp NozzleDiameter. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NozzleDiameter</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@NozzleDiameter</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">NozzleDiameter</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NozzleDiameter</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetNozzleDiameter</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetNozzleDiameter</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">NozzleElevationBase</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp NozzleElevationBase. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NozzleElevationBase</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@NozzleElevationBase</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">NozzleElevationBase</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NozzleElevationBase</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetNozzleElevationBase</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetNozzleElevationBase</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">NozzleElevationGround</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp NozzleElevationGround. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NozzleElevationGround</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@NozzleElevationGround</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">NozzleElevationGround</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NozzleElevationGround</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetNozzleElevationGround</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetNozzleElevationGround</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">EqualizeStreamPressures</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp EqualizeStreamPressures. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">EqualizeStreamPressures</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@EqualizeStreamPressures</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">EqualizeStreamPressures</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">EqualizeStreamPressures</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PressureOptions</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp PressureOptions. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PressureOptions</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PressureOptions</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PressureOptions</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PressureOptions</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">NBP</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp NBP. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NBP</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@NBP</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">NBP</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NBP</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetNBP</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetNBP</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ProductStreamDynamicFlashSpecification</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ProductStreamDynamicFlashSpecification. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamDynamicFlashSpecification</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ProductStreamDynamicFlashSpecification</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ProductStreamDynamicFlashSpecification</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamDynamicFlashSpecification</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetProductStreamDynamicFlashSpecification</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetProductStreamDynamicFlashSpecification</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ProductStreamDynamicFlashSpecValues</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ProductStreamDynamicFlashSpecValues. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamDynamicFlashSpecValues</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ProductStreamDynamicFlashSpecValues</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ProductStreamDynamicFlashSpecValues</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamDynamicFlashSpecValues</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetProductStreamDynamicFlashSpecValues</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetProductStreamDynamicFlashSpecValues</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ReverseFlowProductStream</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ReverseFlowProductStream. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ReverseFlowProductStream</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ReverseFlowProductStream</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ReverseFlowProductStream</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ReverseFlowProductStream</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetReverseFlowProductStream</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetReverseFlowProductStream</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InitializeSpecsFromSourceCase</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp InitializeSpecsFromSourceCase. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InitializeSpecsFromSourceCase</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InitializeSpecsFromSourceCase</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InitializeSpecsFromSourceCase</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InitializeSpecsFromSourceCase</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseDutyStreamSpec</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp UseDutyStreamSpec. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDutyStreamSpec</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseDutyStreamSpec</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseDutyStreamSpec</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDutyStreamSpec</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ComponentSplitBasis</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ComponentSplitBasis. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ComponentSplitBasis</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ComponentSplitBasis</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ComponentSplitBasis</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ComponentSplitBasis</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetComponentSplitBasis</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetComponentSplitBasis</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ComponentSplitType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ComponentSplitType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ComponentSplitType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ComponentSplitType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ComponentSplitType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ComponentSplitType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetComponentSplitType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetComponentSplitType</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OverheadSplits</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp OverheadSplits. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OverheadSplits</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OverheadSplits</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OverheadSplits</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OverheadSplits</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOverheadSplits</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOverheadSplits</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">BottomFractions</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp BottomFractions. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BottomFractions</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@BottomFractions</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">BottomFractions</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BottomFractions</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetBottomFractions</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetBottomFractions</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ProductStreamEnthalpy</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ProductStreamEnthalpy. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamEnthalpy</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ProductStreamEnthalpy</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ProductStreamEnthalpy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamEnthalpy</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetProductStreamEnthalpy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetProductStreamEnthalpy</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ProductStreamPressure</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ProductStreamPressure. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamPressure</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ProductStreamPressure</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ProductStreamPressure</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamPressure</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetProductStreamPressure</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetProductStreamPressure</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ProductStreamTemperature</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ProductStreamTemperature. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamTemperature</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ProductStreamTemperature</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ProductStreamTemperature</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamTemperature</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetProductStreamTemperature</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetProductStreamTemperature</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ProductStreamVapourFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ProductStreamVapourFraction. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamVapourFraction</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ProductStreamVapourFraction</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ProductStreamVapourFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ProductStreamVapourFraction</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetProductStreamVapourFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetProductStreamVapourFraction</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ModelSelectionForDynamics</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ModelSelectionForDynamics. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ModelSelectionForDynamics</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ModelSelectionForDynamics</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ModelSelectionForDynamics</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ModelSelectionForDynamics</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SeparateVapourAndLiquidDynamicsOnly</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp SeparateVapourAndLiquidDynamicsOnly. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SeparateVapourAndLiquidDynamicsOnly</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SeparateVapourAndLiquidDynamicsOnly</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SeparateVapourAndLiquidDynamicsOnly</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SeparateVapourAndLiquidDynamicsOnly</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CalcSplitsByCutPoints</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp CalcSplitsByCutPoints. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CalcSplitsByCutPoints</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CalcSplitsByCutPoints</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CalcSplitsByCutPoints</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CalcSplitsByCutPoints</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CompositionPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp CompositionPeriod. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CompositionPeriod</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CompositionPeriod</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CompositionPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CompositionPeriod</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">EnergyPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp EnergyPeriod. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">EnergyPeriod</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@EnergyPeriod</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">EnergyPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">EnergyPeriod</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseIntegratorPeriods</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp UseIntegratorPeriods. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseIntegratorPeriods</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseIntegratorPeriods</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseIntegratorPeriods</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseIntegratorPeriods</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExcludeFromColdInitialize</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp ExcludeFromColdInitialize. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExcludeFromColdInitialize</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExcludeFromColdInitialize</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExcludeFromColdInitialize</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExcludeFromColdInitialize</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">StaticHeadSetting</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp StaticHeadSetting. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StaticHeadSetting</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@StaticHeadSetting</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">StaticHeadSetting</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StaticHeadSetting</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CMEBSetting</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp CMEBSetting. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CMEBSetting</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CMEBSetting</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CMEBSetting</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CMEBSetting</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CMEBStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp CMEBStatus. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CMEBStatus</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CMEBStatus</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CMEBStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CMEBStatus</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PVWorkTermEnableContribution</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp PVWorkTermEnableContribution. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVWorkTermEnableContribution</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PVWorkTermEnableContribution</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PVWorkTermEnableContribution</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVWorkTermEnableContribution</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PVWorkTermContribution</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the FractOp PVWorkTermContribution. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVWorkTermContribution</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PVWorkTermContribution</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PVWorkTermContribution</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVWorkTermContribution</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span></div>
+
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

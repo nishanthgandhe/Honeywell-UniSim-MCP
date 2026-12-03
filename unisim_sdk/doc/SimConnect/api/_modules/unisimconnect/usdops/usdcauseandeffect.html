@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>unisimconnect.usdops.usdcauseandeffect &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
+        <script src="../../../_static/jquery.js"></script>
+        <script src="../../../_static/underscore.js"></script>
+        <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../../_static/doctools.js"></script>
+        <script src="../../../_static/sphinx_highlight.js"></script>
+    <script src="../../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link href="../../../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../../../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../../../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../../index.html" class="icon icon-home"></a></li>
+          <li class="breadcrumb-item"><a href="../../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">unisimconnect.usdops.usdcauseandeffect</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for unisimconnect.usdops.usdcauseandeffect</h1><div class="highlight"><pre>
+<span></span><span class="sd">&quot;&quot;&quot; Wrapper module to access the UniSim Design CauseAndEffect Unit Operation</span>
+<span class="sd">    Autogenerated code, DO NOT edit!</span>
+<span class="sd">    Copyright (c) 2023-2025 Honeywell International</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="kn">import</span> <span class="nn">clr</span>
+<span class="kn">from</span> <span class="nn">.usdunitop</span> <span class="kn">import</span> <span class="n">UsdOperation</span>
+<span class="kn">from</span> <span class="nn">.usdstreamsummary</span> <span class="kn">import</span> <span class="n">UsdStreamSummary</span>
+
+<div class="viewcode-block" id="UsdCauseAndEffect"><a class="viewcode-back" href="../../../ops/usdcauseandeffect.html#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect">[docs]</a><span class="k">class</span> <span class="nc">UsdCauseAndEffect</span><span class="p">(</span><span class="n">UsdOperation</span><span class="p">):</span>
+	<span class="sd">&quot;&quot;&quot;USD CauseAndEffect Unit Operation</span>
+
+<span class="sd">	:param simcase: A reference to simulation case hosting USD CauseAndEffect Unit Operation</span>
+<span class="sd">	:type simcase: :class:`SimulationCase`</span>
+<span class="sd">	:param opname: USD Unit Operation name</span>
+<span class="sd">	:type opname: str</span>
+<span class="sd">	:param fsname: USD Flowsheet name</span>
+<span class="sd">	:type fsname: str, optional</span>
+
+<span class="sd">	:raises NameError: Exception if the Unit Operation cannot be found in the case</span>
+
+<span class="sd">	:returns: A reference to :class:`UsdCauseAndEffect` instance</span>
+<span class="sd">	:rtype: :class:`UsdCauseAndEffect`</span>
+<span class="sd">	&quot;&quot;&quot;</span>
+	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">simcase</span><span class="p">,</span> <span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="o">=</span><span class="s1">&#39;Main&#39;</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Constructor</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">clr</span><span class="o">.</span><span class="n">AddReference</span><span class="p">(</span><span class="s1">&#39;UnitOpLite&#39;</span><span class="p">)</span>
+		<span class="kn">from</span> <span class="nn">UnitOpLite</span> <span class="kn">import</span> <span class="n">CauseAndEffect</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span> <span class="o">=</span> <span class="n">CauseAndEffect</span><span class="o">.</span><span class="n">CreateAsync</span><span class="p">(</span><span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="p">,</span> <span class="n">simcase</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+		<span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="p">)</span>
+		<span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsOpResolved</span> <span class="o">==</span> <span class="kc">False</span><span class="p">:</span>
+			<span class="k">raise</span> <span class="ne">NameError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Unit Operation (Element) &quot;</span><span class="si">{</span><span class="n">opname</span><span class="si">}</span><span class="s1">&quot; not found in model </span><span class="si">{</span><span class="n">simcase</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+
+	<span class="c1"># Internal USD Type used to create this unit op</span>
+	<span class="n">usd_type</span> <span class="o">=</span> <span class="s1">&#39;CauseAndEffectObject&#39;</span>
+	<span class="c1"># CallUpVariableNavigatorToInputAVariable() Wrapper</span>
+<div class="viewcode-block" id="UsdCauseAndEffect.CallUpVariableNavigatorToInputAVariable"><a class="viewcode-back" href="../../../ops/usdcauseandeffect.html#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorToInputAVariable">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorToInputAVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the CauseAndEffect CallUpVariableNavigatorToInputAVariable message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorToInputAVariable</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="c1"># CallUpVariableNavigatorForImportedVariable() Wrapper</span>
+<div class="viewcode-block" id="UsdCauseAndEffect.CallUpVariableNavigatorForImportedVariable"><a class="viewcode-back" href="../../../ops/usdcauseandeffect.html#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorForImportedVariable">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorForImportedVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the CauseAndEffect CallUpVariableNavigatorForImportedVariable message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorForImportedVariable</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="c1"># DeleteAnImportedVariableAttachment() Wrapper</span>
+<div class="viewcode-block" id="UsdCauseAndEffect.DeleteAnImportedVariableAttachment"><a class="viewcode-back" href="../../../ops/usdcauseandeffect.html#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DeleteAnImportedVariableAttachment">[docs]</a>	<span class="k">def</span> <span class="nf">DeleteAnImportedVariableAttachment</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the CauseAndEffect DeleteAnImportedVariableAttachment message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DeleteAnImportedVariableAttachment</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="c1"># AddASwitchOnlyInput() Wrapper</span>
+<div class="viewcode-block" id="UsdCauseAndEffect.AddASwitchOnlyInput"><a class="viewcode-back" href="../../../ops/usdcauseandeffect.html#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AddASwitchOnlyInput">[docs]</a>	<span class="k">def</span> <span class="nf">AddASwitchOnlyInput</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the CauseAndEffect AddASwitchOnlyInput message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AddASwitchOnlyInput</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="c1"># CallUpVariableNavigatorToOutputVariable() Wrapper</span>
+<div class="viewcode-block" id="UsdCauseAndEffect.CallUpVariableNavigatorToOutputVariable"><a class="viewcode-back" href="../../../ops/usdcauseandeffect.html#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorToOutputVariable">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorToOutputVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the CauseAndEffect CallUpVariableNavigatorToOutputVariable message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorToOutputVariable</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="c1"># CallUpVariableNavigatorForExportedVariable() Wrapper</span>
+<div class="viewcode-block" id="UsdCauseAndEffect.CallUpVariableNavigatorForExportedVariable"><a class="viewcode-back" href="../../../ops/usdcauseandeffect.html#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.CallUpVariableNavigatorForExportedVariable">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorForExportedVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the CauseAndEffect CallUpVariableNavigatorForExportedVariable message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorForExportedVariable</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="c1"># DeleteAnExportedVariableAttachment() Wrapper</span>
+<div class="viewcode-block" id="UsdCauseAndEffect.DeleteAnExportedVariableAttachment"><a class="viewcode-back" href="../../../ops/usdcauseandeffect.html#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.DeleteAnExportedVariableAttachment">[docs]</a>	<span class="k">def</span> <span class="nf">DeleteAnExportedVariableAttachment</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the CauseAndEffect DeleteAnExportedVariableAttachment message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DeleteAnExportedVariableAttachment</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="c1"># AddAnEffectWithNoOutputConnection() Wrapper</span>
+<div class="viewcode-block" id="UsdCauseAndEffect.AddAnEffectWithNoOutputConnection"><a class="viewcode-back" href="../../../ops/usdcauseandeffect.html#unisimconnect.usdops.usdcauseandeffect.UsdCauseAndEffect.AddAnEffectWithNoOutputConnection">[docs]</a>	<span class="k">def</span> <span class="nf">AddAnEffectWithNoOutputConnection</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the CauseAndEffect AddAnEffectWithNoOutputConnection message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AddAnEffectWithNoOutputConnection</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Elements</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect Elements. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Elements</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Elements</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Elements</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Elements</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetElements</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetElements</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputObjectsVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputObjectsVariable. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputObjectsVariable</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputObjectsVariable</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputObjectsVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputObjectsVariable</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputObjectsVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputObjectsVariable</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputObjectsVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputObjectsVariable. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputObjectsVariable</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputObjectsVariable</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputObjectsVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputObjectsVariable</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputObjectsVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputObjectsVariable</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputDescription. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputDescription</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputDescription</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputDescription</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputDescription</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputDescription. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputDescription</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputDescription</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputDescription</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputDescription</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputSwTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputSwTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputSwTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputSwTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputSwTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputSwTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputSwTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputSwTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputSwTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputSwTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputSwTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputSwTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputSwTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputSwTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputSwTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputSwTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputORTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputORTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputORTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputORTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputORTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputORTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputORTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputORTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputByTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputByTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputByTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputByTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputByTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputByTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputByTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputByTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputResTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputResTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputResTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputResTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputResTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputResTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputResTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputResTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">FirstOutTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect FirstOutTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FirstOutTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@FirstOutTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">FirstOutTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FirstOutTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetFirstOutTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetFirstOutTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedFirstOutTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedFirstOutTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedFirstOutTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedFirstOutTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedFirstOutTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedFirstOutTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputComments</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputComments. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputComments</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputComments</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputComments</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputComments</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputComments</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputComments</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputComments</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputComments. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputComments</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputComments</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputComments</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputComments</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputComments</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputComments</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputSw</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputSw. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputSw</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputSw</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputSw</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputSw</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputSw</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputSw</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputOR</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputOR. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputOR</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputOR</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputOR</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputOR</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputOR</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputOR</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputInv</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputInv. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputInv</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputInv</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputInv</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputInv</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputInv</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputInv</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputHigh</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputHigh. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputHigh</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputHigh</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputHigh</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputHigh</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputHigh</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputHigh</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputHandswitchState</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputHandswitchState. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputHandswitchState</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputHandswitchState</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputHandswitchState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputHandswitchState</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputHandswitchState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputHandswitchState</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedInputInvert</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedInputInvert. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputInvert</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedInputInvert</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedInputInvert</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputInvert</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedInputTripWhenHigh</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedInputTripWhenHigh. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputTripWhenHigh</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedInputTripWhenHigh</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedInputTripWhenHigh</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputTripWhenHigh</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedInputHandswitchState</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedInputHandswitchState. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputHandswitchState</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedInputHandswitchState</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedInputHandswitchState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputHandswitchState</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputInvert</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputInvert. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputInvert</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputInvert</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputInvert</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputInvert</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">DefaultForOutputInvert</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect DefaultForOutputInvert. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DefaultForOutputInvert</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@DefaultForOutputInvert</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">DefaultForOutputInvert</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DefaultForOutputInvert</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseOutputResets</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect UseOutputResets. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseOutputResets</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseOutputResets</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseOutputResets</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseOutputResets</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseLocalSwitchesForOutputs</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect UseLocalSwitchesForOutputs. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseLocalSwitchesForOutputs</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseLocalSwitchesForOutputs</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseLocalSwitchesForOutputs</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseLocalSwitchesForOutputs</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlwaysUpdateOutputObject</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlwaysUpdateOutputObject. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlwaysUpdateOutputObject</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlwaysUpdateOutputObject</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlwaysUpdateOutputObject</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlwaysUpdateOutputObject</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ResetAllOutputs</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect ResetAllOutputs. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ResetAllOutputs</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ResetAllOutputs</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ResetAllOutputs</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ResetAllOutputs</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">BypassAllOutputs</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect BypassAllOutputs. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BypassAllOutputs</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@BypassAllOutputs</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">BypassAllOutputs</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BypassAllOutputs</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UsePreferenceUnit</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect UsePreferenceUnit. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UsePreferenceUnit</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UsePreferenceUnit</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UsePreferenceUnit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UsePreferenceUnit</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputInv</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputInv. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputInv</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputInv</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputInv</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputInv</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputInv</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputInv</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputResQ</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputResQ. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputResQ</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputResQ</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputResQ</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputResQ</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputResQ</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputResQ</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputBy</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputBy. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputBy</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputBy</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputBy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputBy</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputBy</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputBy</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputRes</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputRes. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputRes</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputRes</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputRes</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputRes</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputRes</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputRes</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputSw</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputSw. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputSw</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputSw</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputSw</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputSw</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputSw</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputSw</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedOutputInvert</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedOutputInvert. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedOutputInvert</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedOutputInvert</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedOutputInvert</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedOutputInvert</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedOutputUseReset</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedOutputUseReset. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedOutputUseReset</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedOutputUseReset</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedOutputUseReset</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedOutputUseReset</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">FirstOut</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect FirstOut. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FirstOut</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@FirstOut</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">FirstOut</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FirstOut</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetFirstOut</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetFirstOut</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputFirstOutCausecorrespondingRowNumber</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputFirstOutCausecorrespondingRowNumber. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputFirstOutCausecorrespondingRowNumber</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputFirstOutCausecorrespondingRowNumber</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputFirstOutCausecorrespondingRowNumber</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputFirstOutCausecorrespondingRowNumber</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputFirstOutCausecorrespondingRowNumber</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputFirstOutCausecorrespondingRowNumber</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputStatus. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputStatus</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputStatus</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputStatus</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputStatus</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputStatus. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputStatus</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputStatus</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputStatus</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputStatus</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PulsedBehavior</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect PulsedBehavior. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PulsedBehavior</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PulsedBehavior</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PulsedBehavior</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PulsedBehavior</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetPulsedBehavior</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetPulsedBehavior</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LocalSwitch</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect LocalSwitch. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LocalSwitch</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LocalSwitch</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LocalSwitch</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LocalSwitch</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetLocalSwitch</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetLocalSwitch</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedInputPulseOption</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedInputPulseOption. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputPulseOption</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedInputPulseOption</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedInputPulseOption</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputPulseOption</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedOutputLocalSwitchState</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedOutputLocalSwitchState. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedOutputLocalSwitchState</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedOutputLocalSwitchState</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedOutputLocalSwitchState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedOutputLocalSwitchState</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputValue</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputValue. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputValue</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputValue</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputValue</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputValue</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputValue</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputValue</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputAlarm</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputAlarm. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputAlarm</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputAlarm</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputAlarm</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputAlarm</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputAlarm</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputAlarm</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputTrip</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputTrip. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputTrip</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputTrip</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputTrip</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputTrip</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputTrip</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputTrip</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OutputResult10</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect OutputResult10. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputResult10</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OutputResult10</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OutputResult10</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OutputResult10</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetOutputResult10</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetOutputResult10</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedInputObjectsValue</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedInputObjectsValue. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputObjectsValue</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedInputObjectsValue</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedInputObjectsValue</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputObjectsValue</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedInputAlarmThreshold</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedInputAlarmThreshold. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputAlarmThreshold</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedInputAlarmThreshold</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedInputAlarmThreshold</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputAlarmThreshold</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedInputTripThreshold</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedInputTripThreshold. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputTripThreshold</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedInputTripThreshold</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedInputTripThreshold</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputTripThreshold</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedOutputObjectsValue</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedOutputObjectsValue. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedOutputObjectsValue</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedOutputObjectsValue</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedOutputObjectsValue</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedOutputObjectsValue</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InputOffDelay</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect InputOffDelay. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputOffDelay</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InputOffDelay</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InputOffDelay</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InputOffDelay</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInputOffDelay</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInputOffDelay</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedInputTimeDelay</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect TrackedInputTimeDelay. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputTimeDelay</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedInputTimeDelay</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedInputTimeDelay</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedInputTimeDelay</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HandSwitchPulseDuration</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect HandSwitchPulseDuration. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HandSwitchPulseDuration</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HandSwitchPulseDuration</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HandSwitchPulseDuration</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HandSwitchPulseDuration</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmGroup</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmGroup. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmGroup</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmGroup</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmGroup</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmGroup</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputEnable1Disable0</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputEnable1Disable0. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputEnable1Disable0</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputEnable1Disable0</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputEnable1Disable0</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputEnable1Disable0</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputEnable1Disable0</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputEnable1Disable0</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputPreAlarmPriority</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputPreAlarmPriority. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputPreAlarmPriority</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputPreAlarmPriority</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputPreAlarmPriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputPreAlarmPriority</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputPreAlarmPriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputPreAlarmPriority</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputTripPriority</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputTripPriority. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputTripPriority</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputTripPriority</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputTripPriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputTripPriority</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputTripPriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputTripPriority</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputValueMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputValueMinimum. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputValueMinimum</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputValueMinimum</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputValueMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputValueMinimum</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputValueMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputValueMinimum</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputValueMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputValueMaximum. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputValueMaximum</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputValueMaximum</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputValueMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputValueMaximum</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputValueMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputValueMaximum</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputValueDeadBand</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputValueDeadBand. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputValueDeadBand</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputValueDeadBand</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputValueDeadBand</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputValueDeadBand</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputValueDeadBand</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputValueDeadBand</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputNegRateLimit</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputNegRateLimit. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputNegRateLimit</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputNegRateLimit</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputNegRateLimit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputNegRateLimit</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputNegRateLimit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputNegRateLimit</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputNegRatePriority</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputNegRatePriority. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputNegRatePriority</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputNegRatePriority</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputNegRatePriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputNegRatePriority</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputNegRatePriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputNegRatePriority</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputPosRateLimit</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputPosRateLimit. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputPosRateLimit</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputPosRateLimit</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputPosRateLimit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputPosRateLimit</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputPosRateLimit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputPosRateLimit</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputPosRatePriority</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputPosRatePriority. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputPosRatePriority</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputPosRatePriority</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputPosRatePriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputPosRatePriority</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputPosRatePriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputPosRatePriority</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputRateMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputRateMinimum. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputRateMinimum</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputRateMinimum</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputRateMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputRateMinimum</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputRateMinimum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputRateMinimum</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputRateMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputRateMaximum. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputRateMaximum</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputRateMaximum</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputRateMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputRateMaximum</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputRateMaximum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputRateMaximum</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputRateDeadBand</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputRateDeadBand. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputRateDeadBand</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputRateDeadBand</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputRateDeadBand</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputRateDeadBand</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputRateDeadBand</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputRateDeadBand</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputValueStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputValueStatus. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputValueStatus</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputValueStatus</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputValueStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputValueStatus</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputValueStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputValueStatus</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmInputRateStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmInputRateStatus. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputRateStatus</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmInputRateStatus</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmInputRateStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmInputRateStatus</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmInputRateStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmInputRateStatus</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputState</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmOutputState. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputState</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmOutputState</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputState</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmOutputState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmOutputState</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmOutputStatus. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputStatus</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmOutputStatus</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputStatus</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmOutputStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmOutputStatus</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputEnable1Disable0</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmOutputEnable1Disable0. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputEnable1Disable0</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmOutputEnable1Disable0</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputEnable1Disable0</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputEnable1Disable0</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmOutputEnable1Disable0</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmOutputEnable1Disable0</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmOutputType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmOutputType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmOutputType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmOutputType</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputPriority</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmOutputPriority. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputPriority</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmOutputPriority</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputPriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputPriority</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmOutputPriority</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmOutputPriority</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputNormalState</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmOutputNormalState. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputNormalState</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmOutputNormalState</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputNormalState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputNormalState</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmOutputNormalState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmOutputNormalState</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputOffCustomState</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmOutputOffCustomState. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputOffCustomState</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmOutputOffCustomState</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputOffCustomState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputOffCustomState</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmOutputOffCustomState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmOutputOffCustomState</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputOnCustomState</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmOutputOnCustomState. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputOnCustomState</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmOutputOnCustomState</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmOutputOnCustomState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmOutputOnCustomState</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetAlarmOutputOnCustomState</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetAlarmOutputOnCustomState</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlarmEnable1Disable0AllAlarms</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect AlarmEnable1Disable0AllAlarms. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmEnable1Disable0AllAlarms</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlarmEnable1Disable0AllAlarms</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlarmEnable1Disable0AllAlarms</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlarmEnable1Disable0AllAlarms</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect ControlPeriod. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlPeriod</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlPeriod</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlPeriod</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseDefaultPeriods</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect UseDefaultPeriods. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultPeriods</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseDefaultPeriods</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseDefaultPeriods</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultPeriods</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExcludeFromColdInitialize</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect ExcludeFromColdInitialize. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExcludeFromColdInitialize</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExcludeFromColdInitialize</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExcludeFromColdInitialize</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExcludeFromColdInitialize</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlStepSize</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect ControlStepSize. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlStepSize</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlStepSize</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlStepSize</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlStepSize</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LockedOut</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect LockedOut. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LockedOut</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LockedOut</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LockedOut</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LockedOut</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Tagged</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the CauseAndEffect Tagged. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Tagged</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Tagged</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Tagged</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Tagged</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span></div>
+
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

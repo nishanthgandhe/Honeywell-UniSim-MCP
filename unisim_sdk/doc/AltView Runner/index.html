@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>UniSim AltView Runner</title>
+        <link rel="stylesheet" href="Resources/Stylesheets/HDLSmain.css" type="text/css" />
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    </head>
+    <body class="theme-default aui-theme-default">
+        <div id="page">
+            <div id="main" class="aui-page-panel">
+                <div id="main-header">
+                    <h1 id="title-heading" class="pagetitle">
+                        <span id="title-text" style="font-size:36px;">UniSim AltView Runner</span>
+                    </h1>
+                </div>
+                <div id="content" class="view">
+                    <div id="main-content" class="wiki-content group">
+                    <h1 id="UniSimAltViewRunner-UniSimAltViewBackground">UniSim AltView Background</h1>
+                    <p>UniSim AltView is a desktop application allowing simplified displays to be built and used as an alternative to the traditional UniSim Design native user interface. Once a UniSim AltView configuration has been prepared it can be distributed to co-workers who can use it to access UniSim models hosted in a networked or cloud location.</p>
+                    <p>A typical workflow employing UniSim AltView may consist of the following steps:</p>
+                    <ol>
+                        <li><p>An engineer conversant with UniSim Design and the target model connects UniSim AltView <strong>Designer</strong> to a UniSim model (both operating locally on the user's desktop computer) to produce appropriate displays and data intended to permit less experienced users to access the model resource.</p></li>
+                        <li><p>Once complete, using appropriate UniSim WebULM credentials, the engineer publishes the model from the <strong>Designer</strong> to an appropriately configured computer (the model server) where it can be subsequently accessed by other users. Publishing consists of uploading the UniSim Design case and the UniSim Altview configuration file to together with any appropriate collateral (e.g., images, etc.)</p></li>
+                        <li><p>Other users, using the UniSim AltView <strong>Runner</strong> application, using their WebULM credentials, connect to the model server and select the required model. The selection results in the downloading of the UniSim AltView configuration file, any necessary collateral and the automatic loading of the session - with the local UniSim AltView Runner connecting to the remote UniSim Design model using the UniSim Connect API.</p></li>
+                    </ol>
+                    <p>This Help page provides a brief explanation of the features available in the UniSim AltView Runner mode.</p>
+                    <h1 id="UniSimAltViewRunner-UniSimAltViewRunnerHelpTopics">UniSim AltView Runner Help Topics</h1>
+                    <p><a href="#UniSimAltViewRunner-screens">Screen Layout</a></p>
+                    <p><a href="#UniSimAltViewRunner-file_menu">File Menu</a></p>
+                    <p><a href="#UniSimAltViewRunner-help_menu">Help Menu</a></p>
+                    <p><a href="#UniSimAltViewRunner-dynamics_toolbar">Dynamic Tools</a></p>
+                    <p><a href="#UniSimAltViewRunner-nav_toolbar">Navigation</a></p>
+                    <p><a href="#UniSimAltViewRunner-display_area">Display Area</a></p>
+                    <p><a href="#UniSimAltViewRunner-status_area">Status Area</a></p>
+                    <p><a href="#UniSimAltViewRunner-getting_started">Getting Started</a></p>
+                    <p><a href="#UniSimAltViewRunner-file_locations">File Locations</a></p>
+                    <h1 id="UniSimAltViewRunner-screensScreens"><span class="confluence-anchor-link" id="UniSimAltViewRunner-screens"></span>Screens</h1>
+                    <p>At launch, the AltView Runner appears as follows:</p>
+                    <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379760.png" /></span></p>
+                    <p>The screen is effectively divided into four main sections:</p>
+                    <ul>
+                        <li><p>Menu Bar</p></li>
+                        <li><p>Tool Bar</p></li>
+                        <li><p>Display Area</p></li>
+                        <li><p>Status Bar</p></li>
+                    </ul>
+                    <p>Initially, a prompt is presented to enter the details of the connecting remote model server:</p>
+                    <p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-thumbnail" draggable="false" src="images/avhost,png_251x250.png" style="width: 251;height: 250;" /></span></p>
+                    <p>Enter the appropriate credentials to establish a connection with the remote server, then select a model to launch.</p>
+                    <p><strong>Host</strong> - The fully qualified domain name of the machine to connect</p>
+                    <p><strong>User</strong> - WebULM user name</p>
+                    <p><strong>Password</strong> - WebULM password</p>
+                    <p><strong>Key</strong> - WebULM key, which may be required depending on your company's licensing model</p>
+                    <p><strong>Folder</strong> - Log/Diagnostics and any files downloaded by AltView to execute a session are copied here</p>
+                    <h1 id="UniSimAltViewRunner-MenuBar">Menu Bar</h1>
+                    <p>Currently contains Two menus:</p>
+                    <h2 id="UniSimAltViewRunner-file_menuFile"><span class="confluence-anchor-link" id="UniSimAltViewRunner-file_menu"></span>File</h2>
+                    <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379762.png" /></span></p>
+                    <p><strong>Open ...</strong> - First prompts for the address of the model server and UniSim WebULM credentials. Then presents a list of the models available to connect to. On selection, the appropriate files are downloaded and a UniSim Design AltView session is initiated, connecting to the selected remote model. Once loaded, the initial home screen for the configuration is displayed. You can navigate to other configured screens using the navigation buttons - or where provided, links and hotspots present in the currently displayed page.</p>
+                    <p><strong>Report ...</strong> - Saves data associated with the current project. The resulting csv files contain the values for every date item present in any of the displays. A new column of data is added whenever a report update is requested. For example, to capture all updated values after a key process indicator value is modified.</p>
+                    <p><strong>Close</strong> - Closes the current project</p>
+                    <p><strong>Open Recent</strong> - Maintains a list of the recently used projects (*.uav configurations) that have been downloaded.</p>
+                    <p><strong>Exit</strong> closes the application</p>
+                    <h2 id="UniSimAltViewRunner-help_menuHelp"><span class="confluence-anchor-link" id="UniSimAltViewRunner-help_menu"></span>Help</h2>
+                    <p>Contains entries for About, version information, and access to the in-application Help material</p>
+                    <h1 id="UniSimAltViewRunner-ToolBar">ToolBar</h1>
+                    <p>The toolbar contains two separate sub-toolbars</p>
+                    <ul>
+                        <li><p>Dynamics Toolbar</p></li>
+                        <li><p>Navigation Toolbar</p></li>
+                    </ul>
+                    <h2 id="UniSimAltViewRunner-dynamics_toolbarDynamicsToolbar"><span class="confluence-anchor-link" id="UniSimAltViewRunner-dynamics_toolbar"></span>Dynamics Toolbar</h2>
+                    <p>The dynamics toolbar appears if the connected UniSim Design model itself is dynamic. Nothing is displayed in the case of a steady-state model.</p>
+                    <p>The dynamics toolbar allows the user to manipulate and monitor the target model as per:</p>
+                    <ul>
+                        <li><p>Run/Freeze the simulation</p></li>
+                        <li><p>Run in Real Time</p></li>
+                        <li><p>Run with Real Time acceleration (2x, 5x, etc.)</p></li>
+                        <li><p>Execute a Single Step</p></li>
+                        <li><p>Execute Multiple Steps</p></li>
+                        <li><p>Set the number of steps to execute when multiple step is invoked</p></li>
+                        <li><p>Monitor the Simulation Time</p></li>
+                        <li><p>Monitor the model execution speed</p></li>
+                        <li><p>Set the data refresh/update interval</p></li>
+                    </ul>
+                    <h3 id="UniSimAltViewRunner-Run">Run <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379741.png" /></span></h3>
+                    <p>Click to start the simulations' integrator. The simulation time field and data displays (value fields, unit operations, data tables, etc. update at the specified frequency (see Set Data Frequency below).</p>
+                    <p>The icon changes to inactive state when clicked.</p>
+                    <h3 id="UniSimAltViewRunner-Freeze">Freeze <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379742.png" /></span></h3>
+                    <p>Click to pause the simulations' integrator.</p>
+                    <p>The icon changes to inactive state when clicked.</p>
+                    <h3 id="UniSimAltViewRunner-RealTime">Real Time <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379743.png" /></span></h3>
+                    <p>Click to prevent the integrator free-running as fast as it can. Instead, have it run at approximately wall-clock time.</p>
+                    <p>Combine with the Real Time Factor control (see below) to run at multiples of wall-clock time.</p>
+                    <h3 id="UniSimAltViewRunner-Step">Step <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379744.png" /></span></h3>
+                    <p>Click to have the simulations' integrator perform a single step and update time and data fields on completion.</p>
+                    <h3 id="UniSimAltViewRunner-MultipleSteps">Multiple Steps <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379745.png" /></span></h3>
+                    <p>Click to have the simulations' integrator perform multiple steps and update time and data fields on completion (Default: 10 steps).</p>
+                    <h3 id="UniSimAltViewRunner-SetNumberofStepstoExecute">Set Number of Steps to Execute <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379746.png" /></span></h3>
+                    <p>Click to display dialog box to enter the required number of steps in the entry field:</p>
+                    <p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-thumbnail" draggable="false" height="130" src="images/971379694.png" /></span></p>
+                    <p>Click <strong>OK</strong> to dismiss the dialog and confirm the setting.</p>
+                    <h3 id="UniSimAltViewRunner-SetDataRefreshInterval">Set Data Refresh Interval <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379697.png" /></span></h3>
+                    <p>Modify how often display data (including the simulation time field) is updated from the model (Default: 2 seconds)</p>
+                    <p>Click to display a dialog box to enter the required refresh interval (in seconds) in the entry field:</p>
+                    <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379693.png" /></span></p>
+                    <p>Click <strong>OK</strong> to dismiss the dialog and confirm the setting.</p>
+                    <h3 id="UniSimAltViewRunner-RealTimeFactor">Real Time Factor <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379696.png" /></span></h3>
+                    <p>Use the drop-down to determine the Real Time acceleration factor. This control is disabled if Real Tim is not selected.</p>
+                    <p>Note, the actual attained speed is dependent on the size of the model and available host computing power.</p>
+                    <h2 id="UniSimAltViewRunner-nav_toolbarNavigationToolbar"><span class="confluence-anchor-link" id="UniSimAltViewRunner-nav_toolbar"></span>Navigation Toolbar</h2>
+                    <p>The Navigation Toolbar allows the user to display related views. In Runner mode, this is the only means to display views, while in Designer mode, the Open View facility lists available views.</p>
+                    <h3 id="UniSimAltViewRunner-Home">Home <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379747.png" /></span></h3>
+                    <p>Displays the View assigned by the Designer as the 'Home Page'. Whenever the <em> <strong>Save Session As</strong></em> feature is invoked, the currently displayed view is allocated as the Home View.</p>
+                    <h3 id="UniSimAltViewRunner-Prev">Prev <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379748.png" /></span></h3>
+                    <p>Displays the view assigned as <em>Previous</em> when the current view was saved by the designer.</p>
+                    <h3 id="UniSimAltViewRunner-Next">Next <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379749.png" /></span></h3>
+                    <p>Displays the view assigned as <em>Next</em> when the current view was saved by the designer.</p>
+                    <h1 id="UniSimAltViewRunner-display_areaDisplayArea"><span class="confluence-anchor-link" id="UniSimAltViewRunner-display_area"></span>Display Area</h1>
+                    <p>Views occupy the display area</p>
+                    <h2 id="UniSimAltViewRunner-SampleViews.">Sample Views</h2>
+                    <p>Here is a sample View illustrating the use of the various components.</p>
+                    <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379692.png" /></span></p>
+                    <p><em>View currently being edited (Note the configured hotspots obscuring some backdrop sections - they are configured as transparent so will not show in non-edit mode)</em></p>
+                    <h1 id="UniSimAltViewRunner-status_areaStatusArea."><span class="confluence-anchor-link" id="UniSimAltViewRunner-status_area"></span>Status Area</h1>
+                    <p>Currently contains details regarding the name of the configuration/session and the underlying UniSim Design model</p>
+                    <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/971379690.png" /></span></p>
+                    <h1 id="UniSimAltViewRunner-getting_startedGettingStarted"><span class="confluence-anchor-link" id="UniSimAltViewRunner-getting_started"></span>Getting Started</h1>
+                    <p>Getting started presupposes the existence of a model server and having the appropriate credentials to access that remote server.</p>
+                    <h2 id="UniSimAltViewRunner-SelectingaModel">Selecting a Model</h2>
+                    <ol>
+                        <li><p>Launch the AltView Runner. You will immediately be presented with a dialog requesting server and user credentials. Provide the necessary details and click OK.</p></li>
+                        <li><p>From the <strong>File</strong> menu, select <strong>Open</strong>. If you dismissed the initial dialog requesting credentials it will be presented again at this point. A pop-up appears informing the server is being contacted. On success the pop-up disappears and you are presented with a list of available models.</p></li>
+                        <li><p>From the Model Selection dialog select the required model.</p></li>
+                        <li><p>A Progress Dialog pops-up. On successful load the dialog disappears, appropriate model and view information is displayed in the status bar and the Home View is realized.</p></li>
+                    </ol>
+                    <h2 id="UniSimAltViewRunner-NavigatingtheModel">Navigating the Model</h2>
+                    <p>Use the Home, Next and Previous buttons to cycle through the View (displays) which have been configured for the model.</p>
+                    <h2 id="UniSimAltViewRunner-RelaunchingaModel">Relaunching a Model</h2>
+                    <p>If at a later stage, to relaunch the model use the <strong>Recently Used</strong> entry from the <strong>File</strong> menu. You are still required to furnish appropriate credentials.</p>
+                    <h1 id="UniSimAltViewRunner-file_locationsFileLocations"><span class="confluence-anchor-link" id="UniSimAltViewRunner-file_locations"></span>File Locations</h1>
+                    <h2 id="UniSimAltViewRunner-MostRecentlyUsed">Most Recently Used</h2>
+                    <p>The Recently Used list in the File menu is determined by the file <em><strong>avmru.json</strong></em>. This file is placed in <strong><em>%LOCALAPPDATA%\Honeywell</em></strong>. Typically this defaults to <strong>c:\users\<em>yourUserId</em>\AppData\Local\Honeywell</strong></p>
+                    <h2 id="UniSimAltViewRunner-DiagnosticsandDebugInformation">Diagnostics and Debug Information</h2>
+                    <p>Error messages and diagnostics are written to the file <strong>altview.log</strong>. This file is placed in <strong><em>%LOCALAPPDATA%\Honeywell</em></strong>. Typically this defaults to <strong>c:\users\<em>yourUserId</em>\AppData\Local\Honeywell</strong></p>
+                    <h2 id="UniSimAltViewRunner-DownloadedMaterial">Downloaded Material</h2>
+                    <p>By default, information downloaded from the model server to drive an AltView Runner configuration is copied to <strong><em>%LOCALAPPDATA%\Honeywell</em></strong>. The download takes the form of a zipped archive <em>modelName</em>.zip which is subsequently uncompressed into the folder <em>modelName</em>. So selecting the model <strong>nufcToon</strong> from the server results in a file <strong>nufcToon.zip</strong> and the folder <strong>nufcToon</strong> being created typically as follows: <strong>c:\users\<em>yourUserId</em>\AppData\Local\Honeywell\nufcToon.zip</strong> and <strong>c:\users\<em>yourUserId</em>\AppData\Local\Honeywell\nufcToon</strong>.</p>
+                    <p>Typically the <em>modelFolder</em> consists of a configuration file <em>modelName</em>.<em>uav</em> which describes the target remote UniSim Design case and the views and data the UniSim AltView Runner session will access at run-time. Any images or graphics backdrop displays required for the views are present in the <em>backdrops sub-</em>folder.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

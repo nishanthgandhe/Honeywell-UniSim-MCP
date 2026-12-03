@@ -1,0 +1,5 @@
+``UsdAmineFitter`` class
+==========================
+
+.. autoclass:: unisimconnect.usdops.usdaminefitter.UsdAmineFitter
+	:members:

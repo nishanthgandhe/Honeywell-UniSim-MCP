@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdCoolerOp class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdCrudeFeeder class" href="usdcrudefeeder.html" />
+    <link rel="prev" title="UsdConveyor class" href="usdconveyor.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.BaseElevationToGround"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.BaseElevationToGround</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.CalcTcAndPc"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.CalcTcAndPc</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DeltaPSpecified"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DeltaPSpecified</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DeltaT"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DeltaT</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.Duty"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.Duty</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidCounterflow"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidCounterflow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidCp"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidCp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidExitTemperature"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidExitTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidFeedT"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidFeedT</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidHoldupMass"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidHoldupMass</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidOutletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidOutletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidUA"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidUA</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidZoneCp"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidZoneCp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidZoneHoldupMass"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidZoneHoldupMass</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidZoneUA"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DutyFluidZoneUA</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DynamicModel"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DynamicModel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DynamicPressureDropCalc"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DynamicPressureDropCalc</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DynamicPressureFlowRelation"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.DynamicPressureFlowRelation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.EstimateKValues"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.EstimateKValues()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FeedNozzleDiameter"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.FeedNozzleDiameter</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FeedPressure"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.FeedPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FeedTemperature"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.FeedTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FrictionPressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.FrictionPressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.HeatCurveXVariable"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.HeatCurveXVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.HeatCurveYVariable"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.HeatCurveYVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.Holdup"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.Holdup</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.InitializeSpec"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.InitializeSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.KSpecified"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.KSpecified</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.MassFlow"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.MassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.MolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.MolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.NewLMTDImplementation"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.NewLMTDImplementation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.NumberOfIntervals"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.NumberOfIntervals</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.NumberOfZones"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.NumberOfZones</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.OutletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.OutletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.OverallDeltaP"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.OverallDeltaP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.OverallKValue"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.OverallKValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.PFReferenceFlow"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.PFReferenceFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.PressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.PressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.PreventTemperatureCross"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.PreventTemperatureCross</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ProductNozzleDiameter"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ProductNozzleDiameter</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ProductPressure"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ProductPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ProductTemperature"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ProductTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ReconstructDynamicModel"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ReconstructDynamicModel()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.StdIdealLiqVolFlow"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.StdIdealLiqVolFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.StreamExitTemperature"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.StreamExitTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseFeedForViewingTabularResults"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.UseFeedForViewingTabularResults</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseHeavyLiquidPhaseForViewingTabularResults"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.UseHeavyLiquidPhaseForViewingTabularResults</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseLightLiquidPhaseForViewingTabularResults"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.UseLightLiquidPhaseForViewingTabularResults</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseVapourPhaseForViewingTabularResults"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.UseVapourPhaseForViewingTabularResults</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.Volume"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.Volume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneDuty"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZoneDuty</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneEnthalpy"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZoneEnthalpy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneName"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZoneName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneNumber"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZoneNumber</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneNumberIncludingInlet"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZoneNumberIncludingInlet</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZonePressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZonePressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZonePressureFlowK"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZonePressureFlowK</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZonePressures"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZonePressures</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneTemperatures"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZoneTemperatures</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneVapourFrac"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.ZoneVapourFrac</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.attach_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.attach_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.attach_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.attach_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.attach_ProductStream"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.attach_ProductStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.get_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.get_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.get_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.get_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.get_ProductStream"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp.get_ProductStream()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdcoolerop.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdcoolerop-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class<a class="headerlink" href="#usdcoolerop-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdcoolerop.</span></span><span class="sig-name descname"><span class="pre">UsdCoolerOp</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcoolerop.html#UsdCoolerOp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD CoolerOp Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD CoolerOp Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp" title="unisimconnect.usdops.usdcoolerop.UsdCoolerOp"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp" title="unisimconnect.usdops.usdcoolerop.UsdCoolerOp"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.BaseElevationToGround">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BaseElevationToGround</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.BaseElevationToGround" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp BaseElevationToGround.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.CalcTcAndPc">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CalcTcAndPc</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.CalcTcAndPc" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp CalcTcAndPc.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DeltaPSpecified">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeltaPSpecified</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DeltaPSpecified" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DeltaPSpecified.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DeltaT">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeltaT</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DeltaT" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DeltaT.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.Duty">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Duty</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.Duty" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp Duty.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidCounterflow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidCounterflow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidCounterflow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidCounterflow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidCp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidCp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidCp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidCp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidExitTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidExitTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidExitTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidExitTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidFeedT">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidFeedT</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidFeedT" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidFeedT.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidHoldupMass">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidHoldupMass</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidHoldupMass" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidHoldupMass.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidOutletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidOutletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidOutletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidOutletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidUA">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidUA</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidUA" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidUA.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidZoneCp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidZoneCp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidZoneCp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidZoneCp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidZoneHoldupMass">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidZoneHoldupMass</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidZoneHoldupMass" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidZoneHoldupMass.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidZoneUA">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DutyFluidZoneUA</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DutyFluidZoneUA" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DutyFluidZoneUA.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DynamicModel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DynamicModel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DynamicModel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DynamicModel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DynamicPressureDropCalc">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DynamicPressureDropCalc</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DynamicPressureDropCalc" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DynamicPressureDropCalc.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DynamicPressureFlowRelation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DynamicPressureFlowRelation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.DynamicPressureFlowRelation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp DynamicPressureFlowRelation.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.EstimateKValues">
+<span class="sig-name descname"><span class="pre">EstimateKValues</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcoolerop.html#UsdCoolerOp.EstimateKValues"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.EstimateKValues" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CoolerOp EstimateKValues message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FeedNozzleDiameter">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedNozzleDiameter</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FeedNozzleDiameter" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp FeedNozzleDiameter.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FeedPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FeedPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp FeedPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FeedTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FeedTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp FeedTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FrictionPressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FrictionPressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.FrictionPressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp FrictionPressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.HeatCurveXVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatCurveXVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.HeatCurveXVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp HeatCurveXVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.HeatCurveYVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatCurveYVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.HeatCurveYVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp HeatCurveYVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.Holdup">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Holdup</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.Holdup" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp Holdup.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.InitializeSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InitializeSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.InitializeSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp InitializeSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.KSpecified">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">KSpecified</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.KSpecified" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp KSpecified.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.MassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.MassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp MassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.MolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.MolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp MolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.NewLMTDImplementation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NewLMTDImplementation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.NewLMTDImplementation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp NewLMTDImplementation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.NumberOfIntervals">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfIntervals</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.NumberOfIntervals" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp NumberOfIntervals.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.NumberOfZones">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfZones</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.NumberOfZones" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp NumberOfZones.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.OutletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.OutletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp OutletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.OverallDeltaP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OverallDeltaP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.OverallDeltaP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp OverallDeltaP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.OverallKValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OverallKValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.OverallKValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp OverallKValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.PFReferenceFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PFReferenceFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.PFReferenceFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp PFReferenceFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.PressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.PressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp PressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.PreventTemperatureCross">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PreventTemperatureCross</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.PreventTemperatureCross" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp PreventTemperatureCross.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ProductNozzleDiameter">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductNozzleDiameter</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ProductNozzleDiameter" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ProductNozzleDiameter.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ProductPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ProductPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ProductPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ProductTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ProductTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ProductTemperature.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ReconstructDynamicModel">
+<span class="sig-name descname"><span class="pre">ReconstructDynamicModel</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcoolerop.html#UsdCoolerOp.ReconstructDynamicModel"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ReconstructDynamicModel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the CoolerOp ReconstructDynamicModel message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.StdIdealLiqVolFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StdIdealLiqVolFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.StdIdealLiqVolFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp StdIdealLiqVolFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.StreamExitTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StreamExitTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.StreamExitTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp StreamExitTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseFeedForViewingTabularResults">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseFeedForViewingTabularResults</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseFeedForViewingTabularResults" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp UseFeedForViewingTabularResults.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseHeavyLiquidPhaseForViewingTabularResults">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseHeavyLiquidPhaseForViewingTabularResults</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseHeavyLiquidPhaseForViewingTabularResults" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp UseHeavyLiquidPhaseForViewingTabularResults.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseLightLiquidPhaseForViewingTabularResults">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseLightLiquidPhaseForViewingTabularResults</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseLightLiquidPhaseForViewingTabularResults" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp UseLightLiquidPhaseForViewingTabularResults.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseVapourPhaseForViewingTabularResults">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseVapourPhaseForViewingTabularResults</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.UseVapourPhaseForViewingTabularResults" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp UseVapourPhaseForViewingTabularResults.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.Volume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Volume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.Volume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp Volume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneDuty">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneDuty</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneDuty" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZoneDuty.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneEnthalpy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneEnthalpy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneEnthalpy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZoneEnthalpy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZoneName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneNumber">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneNumber</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneNumber" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZoneNumber.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneNumberIncludingInlet">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneNumberIncludingInlet</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneNumberIncludingInlet" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZoneNumberIncludingInlet.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZonePressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZonePressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZonePressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZonePressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZonePressureFlowK">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZonePressureFlowK</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZonePressureFlowK" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZonePressureFlowK.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZonePressures">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZonePressures</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZonePressures" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZonePressures.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneTemperatures">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneTemperatures</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneTemperatures" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZoneTemperatures.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneVapourFrac">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ZoneVapourFrac</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.ZoneVapourFrac" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the CoolerOp ZoneVapourFrac.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.attach_EnergyStream">
+<span class="sig-name descname"><span class="pre">attach_EnergyStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcoolerop.html#UsdCoolerOp.attach_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.attach_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EnergyStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.attach_FeedStream">
+<span class="sig-name descname"><span class="pre">attach_FeedStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcoolerop.html#UsdCoolerOp.attach_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.attach_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set FeedStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.attach_ProductStream">
+<span class="sig-name descname"><span class="pre">attach_ProductStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcoolerop.html#UsdCoolerOp.attach_ProductStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.attach_ProductStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set ProductStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.get_EnergyStream">
+<span class="sig-name descname"><span class="pre">get_EnergyStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcoolerop.html#UsdCoolerOp.get_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.get_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.get_FeedStream">
+<span class="sig-name descname"><span class="pre">get_FeedStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcoolerop.html#UsdCoolerOp.get_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.get_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcoolerop.UsdCoolerOp.get_ProductStream">
+<span class="sig-name descname"><span class="pre">get_ProductStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcoolerop.html#UsdCoolerOp.get_ProductStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcoolerop.UsdCoolerOp.get_ProductStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdconveyor.html" class="btn btn-neutral float-left" title="UsdConveyor class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdcrudefeeder.html" class="btn btn-neutral float-right" title="UsdCrudeFeeder class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

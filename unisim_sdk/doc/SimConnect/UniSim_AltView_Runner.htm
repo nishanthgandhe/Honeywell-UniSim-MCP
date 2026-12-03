@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_HTML5___Side_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="index.xml" data-mc-path-to-help-system="../" data-mc-has-content-body="True" data-mc-toc-path="" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>UniSim AltView Runner</title>
+        <link href="../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/Stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/Stylesheets/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/Stylesheets/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Skins/Fluid/Stylesheets/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../Resources/Stylesheets/HDLSmain.css" rel="stylesheet" type="text/css" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.print-button
+{
+	-pie-background: url('../Skins/Default/Stylesheets/Images/printer.png') no-repeat center center, linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.remove-highlight-button
+{
+	-pie-background: url('../Skins/Default/Stylesheets/Images/highlight.png') no-repeat center center, linear-gradient(#ffffff, #ececec);
+}
+
+.button.separator-button
+{
+	-pie-background: linear-gradient(#ffffff, #ececec);
+}
+
+.button.previous-topic-button
+{
+	-pie-background: url('../Skins/Default/Stylesheets/Images/navigate-previous.png') no-repeat center center, linear-gradient(#ffffff, #ececec);
+}
+
+.button.next-topic-button
+{
+	-pie-background: url('../Skins/Default/Stylesheets/Images/navigate-next.png') no-repeat center center, linear-gradient(#ffffff, #ececec);
+}
+
+.needs-pie
+{
+	behavior: url('../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <script src="../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script>/* <![CDATA[ */
+			document.title = "UniSim Design | " + document.title;
+		/* ]]> */</script>
+    </head>
+    <div id="skin-heading">
+        <p class="Title-bar"> | <span class="mc-variable Prod_Rel.Product variable">UniSim Design Suite</span> R<span class="mc-variable Prod_Rel.RelShort variable">520</span></p>
+    </div>
+    <script type="text/javascript">/*<![CDATA[*/
+		$(document).ready(function(){
+		$("#skin-heading").appendTo("div.logo-wrapper"); 
+		
+		});
+	/*]]>*/</script>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-right" role="navigation" id="offCanvas" data-off-canvas="" data-position="right" data-mc-ignore="true">
+                    <ul class="off-canvas-drilldown vertical menu off-canvas-list" data-drilldown="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-drilldown-submenu-parent" data-mc-css-tree-node-collapsed="is-drilldown-submenu-parent" data-mc-css-sub-menu="vertical menu slide-in-right is-drilldown-submenu" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="True" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.drilldown" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div data-sticky-container="" class="title-bar-container">
+                        <nav class="title-bar tab-bar sticky" role="banner" data-sticky="" data-options="marginTop:0" style="width:100%" data-sticky-on="only screen and (max-width: 1279px)" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="../../../Common/index.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" role="navigation" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="3" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search all files" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+                                    <div class="buttons popup-container clearfix topicToolbarProxy _Skins_Side_Nav_Toolbar mc-component nocontent" style="mc-topic-toolbar-items: PreviousTopic NextTopic Separator Print;">
+                                        <div class="button-group-container-left">
+                                            <button class="button needs-pie print-button" title="Print this topic">
+                                                <img alt="Print" src="../Skins/Default/Stylesheets/Images/transparent.gif" class="invisible-label" />
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie remove-highlight-button" title="Remove Highlights">
+                                                <img src="../Skins/Default/Stylesheets/Images/transparent.gif" class="invisible-label" />
+                                            </button>
+                                            <div class="button-separator">
+                                            </div>
+                                            <button class="button needs-pie previous-topic-button" title="Previous topic">
+                                                <img alt="Navigate previous" src="../Skins/Default/Stylesheets/Images/transparent.gif" class="invisible-label" />
+                                            </button>
+                                            <button class="button needs-pie next-topic-button" title="Next topic">
+                                                <img alt="Navigate next" src="../Skins/Default/Stylesheets/Images/transparent.gif" class="invisible-label" />
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="nocontent">
+                                        <div class="MCBreadcrumbsBox_0 breadcrumbs" role="navigation" aria-label="Breadcrumbs" data-mc-breadcrumbs-divider="   &gt;   " data-mc-breadcrumbs-count="5" data-mc-toc="True">
+                                        </div>
+                                    </div>
+                                    <div class="body">
+                                        <script src="../Resources/MasterPages/makeScrollButton.js">
+                                        </script>
+                                        <div class="body-container" role="main" id="mc-main-content">
+                                            <h1>UniSim AltView Runner</h1>
+                                            <h1 id="UniSimAltViewRunner-UniSimAltViewBackground">UniSim AltView Background</h1>
+                                            <p>UniSim AltView is a desktop application allowing simplified displays to be built and used as an alternative to the traditional UniSim Design native user interface. Once a UniSim AltView configuration has been prepared it can be distributed to co-workers who can use it to access UniSim models hosted in a networked or cloud location.</p>
+                                            <p>A typical workflow employing UniSim AltView may consist of the following steps:</p>
+                                            <ol>
+                                                <li><p>An engineer conversant with UniSim Design and the target model connects UniSim AltView <strong>Designer</strong> to a UniSim model (both operating locally on the user's desktop computer) to produce appropriate displays and data intended to permit less experienced users to access the model resource.</p></li>
+                                                <li><p>Once complete, using appropriate UniSim WebULM credentials, the engineer publishes the model from the <strong>Designer</strong> to an appropriately configured computer (the model server) where it can be subsequently accessed by other users. Publishing consists of uploading the UniSim Design case and the UniSim Altview configuration file to together with any appropriate collateral (e.g., images, etc.)</p></li>
+                                                <li><p>Other users, using the UniSim AltView <strong>Runner</strong> application, using their WebULM credentials, connect to the model server and select the required model. The selection results in the downloading of the UniSim AltView configuration file, any necessary collateral and the automatic loading of the session - with the local UniSim AltView Runner connecting to the remote UniSim Design model using the UniSim Connect API.</p></li>
+                                            </ol>
+                                            <p>This Help page provides a brief explanation of the features available in the UniSim AltView Runner mode.</p>
+                                            <h1 id="UniSimAltViewRunner-UniSimAltViewRunnerHelpTopics">UniSim AltView Runner Help Topics</h1>
+                                            <p><a href="#Screenlayout">Screen Layout</a></p>
+                                            <p><a href="#filemenu">File Menu</a></p>
+                                            <p><a href="#helpmenu">Help Menu</a></p>
+                                            <p><a href="#dynamicstool">Dynamic Tools</a></p>
+                                            <p><a href="#navtool">Navigation</a></p>
+                                            <p><a href="#displayarea">Display Area</a></p>
+                                            <p><a href="#statusarea">Status Area</a></p>
+                                            <p><a href="#gettingstarted">Getting Started</a></p>
+                                            <p><a href="#filelocations">File Locations</a></p>
+                                            <h1 id="UniSimAltViewRunner-screensScreens"><a name="Screenlayout"></a>Screens</h1>
+                                            <p>At launch, the AltView Runner appears as follows:</p>
+                                            <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-8-15_15-1-39.png" /></span></p>
+                                            <p>The screen is effectively divided into four main sections:</p>
+                                            <ul>
+                                                <li><p>Menu Bar</p></li>
+                                                <li><p>Tool Bar</p></li>
+                                                <li><p>Display Area</p></li>
+                                                <li><p>Status Bar</p></li>
+                                            </ul>
+                                            <p>Initially, a prompt is presented to enter the details of the connecting remote model server:</p>
+                                            <p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-thumbnail" draggable="false" src="images/avhost,png_251x250.png" style="width: 251;height: 250;" /></span></p>
+                                            <p>Enter the appropriate credentials to establish a connection with the remote server, then select a model to launch.</p>
+                                            <p><strong>Host</strong> - The fully qualified domain name of the machine to connect</p>
+                                            <p><strong>User</strong> - WebULM user name</p>
+                                            <p><strong>Password</strong> - WebULM password</p>
+                                            <p><strong>Key</strong> - WebULM key, which may be required depending on your company's licensing model</p>
+                                            <p><strong>Folder</strong> - Log/Diagnostics and any files downloaded by AltView to execute a session are copied here</p>
+                                            <h1 id="UniSimAltViewRunner-MenuBar">Menu Bar</h1>
+                                            <p>Currently contains Two menus:</p>
+                                            <h2 id="UniSimAltViewRunner-file_menuFile"><a name="filemenu"></a>File</h2>
+                                            <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-8-15_15-4-28.png" /></span></p>
+                                            <p><strong>Open ...</strong> - First prompts for the address of the model server and UniSim WebULM credentials. Then presents a list of the models available to connect to. On selection, the appropriate files are downloaded and a UniSim Design AltView session is initiated, connecting to the selected remote model. Once loaded, the initial home screen for the configuration is displayed. You can navigate to other configured screens using the navigation buttons - or where provided, links and hotspots present in the currently displayed page.</p>
+                                            <p><strong>Report ...</strong> - Saves data associated with the current project. The resulting csv files contain the values for every date item present in any of the displays. A new column of data is added whenever a report update is requested. For example, to capture all updated values after a key process indicator value is modified.</p>
+                                            <p><strong>Close</strong> - Closes the current project</p>
+                                            <p><strong>Open Recent</strong> - Maintains a list of the recently used projects (*.uav configurations) that have been downloaded.</p>
+                                            <p><strong>Exit</strong> closes the application</p>
+                                            <h2 id="UniSimAltViewRunner-help_menuHelp"><a name="helpmenu"></a>Help</h2>
+                                            <p>Contains entries for About, version information, and access to the in-application Help material</p>
+                                            <h1 id="UniSimAltViewRunner-ToolBar">ToolBar</h1>
+                                            <p>The toolbar contains two separate sub-toolbars</p>
+                                            <ul>
+                                                <li><p>Dynamics Toolbar</p></li>
+                                                <li><p>Navigation Toolbar</p></li>
+                                            </ul>
+                                            <h2 id="UniSimAltViewRunner-dynamics_toolbarDynamicsToolbar"><a name="dynamicstool"></a>Dynamics Toolbar</h2>
+                                            <p>The dynamics toolbar appears if the connected UniSim Design model itself is dynamic. Nothing is displayed in the case of a steady-state model.</p>
+                                            <p>The dynamics toolbar allows the user to manipulate and monitor the target model as per:</p>
+                                            <ul>
+                                                <li><p>Run/Freeze the simulation</p></li>
+                                                <li><p>Run in Real Time</p></li>
+                                                <li><p>Run with Real Time acceleration (2x, 5x, etc.)</p></li>
+                                                <li><p>Execute a Single Step</p></li>
+                                                <li><p>Execute Multiple Steps</p></li>
+                                                <li><p>Set the number of steps to execute when multiple step is invoked</p></li>
+                                                <li><p>Monitor the Simulation Time</p></li>
+                                                <li><p>Monitor the model execution speed</p></li>
+                                                <li><p>Set the data refresh/update interval</p></li>
+                                            </ul>
+                                            <h3 id="UniSimAltViewRunner-Run">Run <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-6-13_15-34-39.png" /></span></h3>
+                                            p>Click to start the simulations' integrator. The simulation time field and data displays (value fields, unit operations, data tables, etc. update at the specified frequency (see Set Data Frequency below).</p>
+                                            <p>The icon changes to inactive state when clicked.</p>
+                                            <h3 id="UniSimAltViewRunner-Freeze">Freeze <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-6-13_15-34-56.png" /></span></h3>
+                                            <p>Click to pause the simulations' integrator.</p>
+                                            <p>The icon changes to inactive state when clicked.</p>
+                                            <h3 id="UniSimAltViewRunner-RealTime">Real Time <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-6-13_15-35-24.png" /></span></h3>
+                                            <p>Click to prevent the integrator free-running as fast as it can. Instead, have it run at approximately wall-clock time.</p>
+                                            <p>Combine with the Real Time Factor control (see below) to run at multiples of wall-clock time.</p>
+                                            <h3 id="UniSimAltViewRunner-Step">Step <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-6-13_15-35-51.png" /></span></h3>
+                                            <p>Click to have the simulations' integrator perform a single step and update time and data fields on completion.</p>
+                                            <h3 id="UniSimAltViewRunner-MultipleSteps">Multiple Steps <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-6-13_15-36-10.png" /></span></h3>
+                                             <p>Click to have the simulations' integrator perform multiple steps and update time and data fields on completion (Default: 10 steps).</p>
+                                            <h3 id="UniSimAltViewRunner-SetNumberofStepstoExecute">Set Number of Steps to Execute <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-6-13_15-36-33.png" /></span></h3>
+                                            <p>Click to display dialog box to enter the required number of steps in the entry field:</p>
+                                            <p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-thumbnail" draggable="false" height="130" src="images/image2023-3-21_16-39-37.png" /></span>
+                                            </p>
+                                            <p>Click <strong>OK</strong> to dismiss the dialog and confirm the setting.</p>
+                                            <h3 id="UniSimAltViewRunner-SetDataRefreshInterval">Set Data Refresh Interval <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-3-21_16-31-30.png" /></span></h3>
+                                            <p>Modify how often display data (including the simulation time field) is updated from the model (Default: 2 seconds)</p>
+                                            <p>Click to display a dialog box to enter the required refresh interval (in seconds) in the entry field:</p>
+                                            <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-3-21_16-41-28.png" /></span>
+                                            </p>
+                                            <p>Click <strong>OK</strong> to dismiss the dialog and confirm the setting.</p>
+                                            <h3 id="UniSimAltViewRunner-RealTimeFactor">Real Time Factor <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-3-21_16-32-5.png" /></span></h3>
+                                            <p>Use the drop-down to determine the Real Time acceleration factor. This control is disabled if Real Tim is not selected.</p>
+                                            <p>Note, the actual attained speed is dependent on the size of the model and available host computing power.</p>
+                                            <h2 id="UniSimAltViewRunner-nav_toolbarNavigationToolbar"><a name="navtool"></a>Navigation Toolbar</h2>
+                                            <p>The Navigation Toolbar allows the user to display related views. In Runner mode, this is the only means to display views, while in Designer mode, the Open View facility lists available views.</p>
+                                            <h3 id="UniSimAltViewRunner-Home">Home <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-6-13_15-40-15.png" /></span></h3>
+                                            <p>Displays the View assigned by the Designer as the 'Home Page'. Whenever the <em> <strong>Save Session As</strong></em> feature is invoked, the currently displayed view is allocated as the Home View.</p>
+                                            <h3 id="UniSimAltViewRunner-Prev">Prev <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-6-13_15-43-39.png" /></span></h3>
+                                            <p>Displays the view assigned as <em>Previous</em> when the current view was saved by the designer.</p>
+                                            <h3 id="UniSimAltViewRunner-Next">Next <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-6-13_15-45-25.png" /></span></h3>
+                                            <p>Displays the view assigned as <em>Next</em> when the current view was saved by the designer.</p>
+                                            <h1 id="UniSimAltViewRunner-display_areaDisplayArea"><a name="displayarea"></a>Display Area</h1>
+                                            <p>Views occupy the display area</p>
+                                            <h2 id="UniSimAltViewRunner-SampleViews.">Sample Views</h2>
+                                            <p>Here is a sample View illustrating the use of the various components.</p>
+                                            <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-3-21_16-47-40.png" /></span>
+                                            </p>
+                                            <p><em>View currently being edited (Note the configured hotspots obscuring some backdrop sections - they are configured as transparent so will not show in non-edit mode)</em></p>
+                                            <h1 id="UniSimAltViewRunner-status_areaStatusArea."><a name="statusarea"></a>Status Area</h1>
+                                            <p>Currently contains details regarding the name of the configuration/session and the underlying UniSim Design model</p>
+                                            <p><span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image" draggable="false" src="images/image2023-3-21_16-55-30.png" /></span>
+                                            </p>
+                                            <h1 id="UniSimAltViewRunner-getting_startedGettingStarted"><a name="gettingstarted"></a>Getting Started</h1>
+                                            <p>Getting started presupposes the existence of a model server and having the appropriate credentials to access that remote server.</p>
+                                            <h2 id="UniSimAltViewRunner-SelectingaModel">Selecting a Model</h2>
+                                            <ol>
+                                                <li><p>Launch the AltView Runner. You will immediately be presented with a dialog requesting server and user credentials. Provide the necessary details and click OK.</p></li>
+                                                <li><p>From the <strong>File</strong> menu, select <strong>Open</strong>. If you dismissed the initial dialog requesting credentials it will be presented again at this point. A pop-up appears informing the server is being contacted. On success the pop-up disappears and you are presented with a list of available models.</p></li>
+                                                <li><p>From the Model Selection dialog select the required model.</p></li>
+                                                <li><p>A Progress Dialog pops-up. On successful load the dialog disappears, appropriate model and view information is displayed in the status bar and the Home View is realized.</p></li>
+                                            </ol>
+                                            <h2 id="UniSimAltViewRunner-NavigatingtheModel">Navigating the Model</h2>
+                                            <p>Use the Home, Next and Previous buttons to cycle through the View (displays) which have been configured for the model.</p>
+                                            <h2 id="UniSimAltViewRunner-RelaunchingaModel">Relaunching a Model</h2>
+                                            <p>If at a later stage, to relaunch the model use the <strong>Recently Used</strong> entry from the <strong>File</strong> menu. You are still required to furnish appropriate credentials.</p>
+                                            <h1 id="UniSimAltViewRunner-file_locationsFileLocations"><a name="filelocations"></a>File Locations</h1>
+                                            <h2 id="UniSimAltViewRunner-MostRecentlyUsed">Most Recently Used</h2>
+                                            <p>The Recently Used list in the File menu is determined by the file <em><strong>avmru.json</strong></em>. This file is placed in <strong><em>%LOCALAPPDATA%\Honeywell</em></strong>. Typically this defaults to <strong>c:\users\<em>yourUserId</em>\AppData\Local\Honeywell</strong></p>
+                                            <h2 id="UniSimAltViewRunner-DiagnosticsandDebugInformation">Diagnostics and Debug Information</h2>
+                                            <p>Error messages and diagnostics are written to the file <strong>altview.log</strong>. This file is placed in <strong><em>%LOCALAPPDATA%\Honeywell</em></strong>. Typically this defaults to <strong>c:\users\<em>yourUserId</em>\AppData\Local\Honeywell</strong></p>
+                                            <h2 id="UniSimAltViewRunner-DownloadedMaterial">Downloaded Material</h2>
+                                            <p>By default, information downloaded from the model server to drive an AltView Runner configuration is copied to <strong><em>%LOCALAPPDATA%\Honeywell</em></strong>. The download takes the form of a zipped archive <em>modelName</em>.zip which is subsequently uncompressed into the folder <em>modelName</em>. So selecting the model <strong>nufcToon</strong> from the server results in a file <strong>nufcToon.zip</strong> and the folder <strong>nufcToon</strong> being created typically as follows: <strong>c:\users\<em>yourUserId</em>\AppData\Local\Honeywell\nufcToon.zip</strong> and <strong>c:\users\<em>yourUserId</em>\AppData\Local\Honeywell\nufcToon</strong>.</p>
+                                            <p>Typically the <em>modelFolder</em> consists of a configuration file <em>modelName</em>.<em>uav</em> which describes the target remote UniSim Design case and the views and data the UniSim AltView Runner session will access at run-time. Any images or graphics backdrop displays required for the views are present in the <em>backdrops sub-</em>folder.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,5 @@
+``AlarmManager`` class
+======================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesignapi.AlarmManager
+   :members:

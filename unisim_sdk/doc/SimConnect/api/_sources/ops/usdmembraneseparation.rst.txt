@@ -1,0 +1,5 @@
+``UsdMembraneSeparation`` class
+=================================
+
+.. autoclass:: unisimconnect.usdops.usdmembraneseparation.UsdMembraneSeparation
+	:members:

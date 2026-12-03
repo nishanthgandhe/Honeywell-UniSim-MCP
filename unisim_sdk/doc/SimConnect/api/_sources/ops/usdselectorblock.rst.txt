@@ -1,0 +1,5 @@
+``UsdSelectorBlock`` class
+============================
+
+.. autoclass:: unisimconnect.usdops.usdselectorblock.UsdSelectorBlock
+	:members:

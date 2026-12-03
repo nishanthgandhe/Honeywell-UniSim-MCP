@@ -1,0 +1,5 @@
+``TimeBase`` class
+==================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesignapi.TimeBase
+   :members:

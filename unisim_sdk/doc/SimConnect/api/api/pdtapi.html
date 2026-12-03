@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProcessDataTable class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="BasisManager class" href="basisapi.html" />
+    <link rel="prev" title="SimulationCase class" href="simcaseapi.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variable"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.add_variable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variables"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.add_variables()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.end_transfer"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.end_transfer()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_all_read_tags"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.get_all_read_tags()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_all_write_tags"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.get_all_write_tags()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_extended_info"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.get_extended_info()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_values"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.get_values()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.make_tag_info"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.make_tag_info()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.populate_from_csv"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.populate_from_csv()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.remove_variable"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.remove_variable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.set_values"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.set_values()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.start_transfer"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.start_transfer()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.taginfo_from_csv"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable.taginfo_from_csv()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/api/pdtapi.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="processdatatable-class">
+<h1><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class<a class="headerlink" href="#processdatatable-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdapi.unisimdesignapi.</span></span><span class="sig-name descname"><span class="pre">ProcessDataTable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">usdinstance</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD Process Data Table class wrapper</p>
+<p>Process Data Tables (PDTs) are an internal USD mechanism to permit efficient
+bulk data transfer between a running model and external process. PDTs can be
+set by the modeller or programmatically created.
+The <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">ProcessDataTable</span></code></a> provides the means to create and interact
+with such PDTs.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<a class="reference internal" href="simcaseapi.html#unisimconnect.usdapi.unisimdesignapi.SimulationCase" title="unisimconnect.usdapi.unisimdesignapi.SimulationCase"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code></a>) – A handle to <a class="reference internal" href="simcaseapi.html#unisimconnect.usdapi.unisimdesignapi.SimulationCase" title="unisimconnect.usdapi.unisimdesignapi.SimulationCase"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code></a></p></li>
+<li><p><strong>name</strong> (<em>str</em>) – Name of pdt that exists in <a class="reference internal" href="simcaseapi.html#unisimconnect.usdapi.unisimdesignapi.SimulationCase" title="unisimconnect.usdapi.unisimdesignapi.SimulationCase"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code></a></p></li>
+<li><p><strong>usdinstance</strong> (<a class="reference internal" href="usdapi.html#unisimconnect.usdapi.unisimdesignapi.UniSimDesign" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign"><code class="xref py py-class docutils literal notranslate"><span class="pre">UniSimDesign</span></code></a>, optional) – A handle to <a class="reference internal" href="usdapi.html#unisimconnect.usdapi.unisimdesignapi.UniSimDesign" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign"><code class="xref py py-class docutils literal notranslate"><span class="pre">UniSimDesign</span></code></a>, defaults to None</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variable">
+<span class="sig-name descname"><span class="pre">add_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">taginfo</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">is_external</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.add_variable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Add a new entry (variable) to the PDT</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>taginfo</strong> (<em>dict</em>) – Dictionary with keys: tag, moniker, unit, external_tag,
+and description</p></li>
+<li><p><strong>mode</strong> (<em>str</em>) – Access mode defined in pdt</p></li>
+<li><p><strong>is_external</strong> (<em>bool</em>) – </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variables">
+<span class="sig-name descname"><span class="pre">add_variables</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">taginfos</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">is_external</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.add_variables"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variables" title="Permalink to this definition">¶</a></dt>
+<dd><p>Add tags to a PDT</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>taginfos</strong> (<em>list</em>) – List of dictionaries with keys: tag, moniker, unit,
+external_tag, and description</p></li>
+<li><p><strong>mode</strong> (<em>str</em>) – Access mode applicable to all tags in list, can be: ‘read’,
+‘write’, or ‘read_write’</p></li>
+<li><p><strong>is_external</strong> (<em>bool</em>) – Values should never be calculated by USD.
+Always maintain the injected value (relevant for read_write types only ??)</p></li>
+</ul>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Use <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.make_tag_info" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.make_tag_info"><code class="xref py py-func docutils literal notranslate"><span class="pre">make_tag_info()</span></code></a> to create the tag entries in pdtinfo.
+Unless you know all the necessary data, including the full moniker path
+for the required tag.</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.end_transfer">
+<span class="sig-name descname"><span class="pre">end_transfer</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.end_transfer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.end_transfer" title="Permalink to this definition">¶</a></dt>
+<dd><p>Stop data transfer within the USD model to the PDT ready for
+external reading/writing</p>
+<p>Suspends data being pushed into the PDT when data transfer may not be
+deterministic due to timing issues. Mostly used with dynamic UniSim
+models where there is frequent stepping of the integrator and subsequent
+data transfer.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_all_read_tags">
+<span class="sig-name descname"><span class="pre">get_all_read_tags</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.get_all_read_tags"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_all_read_tags" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get a list containing every tag with a read attribute in the PDT</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>List of lists. Each sub-list contains the name, value, unit
+of measure and moniker for the PDT entry</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_all_write_tags">
+<span class="sig-name descname"><span class="pre">get_all_write_tags</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.get_all_write_tags"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_all_write_tags" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get a list containing every tag with a write attribute in the PDT</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>List of lists. Each sub-list contains the name, value, unit
+of measure and moniker for the PDT entry</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_extended_info">
+<span class="sig-name descname"><span class="pre">get_extended_info</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">request_dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.get_extended_info"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_extended_info" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get a list containing info for every tag requested</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>request_dict</strong> (<em>dict</em>) – Dictionary (name-index pair) of requested variables</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>List of lists</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>list</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Each sub-list element contains the object, variable, access
+mode (NoTransfer = 0, Read = 1, Write = 2, ReadWrite = 3) and
+whether the tag is internal for the PDT entry</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_values">
+<span class="sig-name descname"><span class="pre">get_values</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">request_dict</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.get_values"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.get_values" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get a list containing every tag requested from the PDT</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>request_dict</strong> (<em>dict</em>) – Dictionary (name-index pair) of requested variables</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>List of lists. Each sub-list element contains the name,
+value, unit of measure (empty currently) and index for the PDT entry</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.make_tag_info">
+<span class="sig-name descname"><span class="pre">make_tag_info</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tag</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ext_tag</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">desc</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.make_tag_info"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.make_tag_info" title="Permalink to this definition">¶</a></dt>
+<dd><p>Construct a dictionary to encapsulate tag info for a PDT entry</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>tag</strong> (<em>str</em>) – Tag used in pdt</p></li>
+<li><p><strong>unit</strong> (<em>str</em><em>, </em><em>optional</em>) – Unit of dimension for tag</p></li>
+<li><p><strong>ext_tag</strong> (<em>str</em><em>, </em><em>optional</em>) – External tag used in pdt</p></li>
+<li><p><strong>desc</strong> (<em>str</em><em>, </em><em>optional</em>) – Description of tag</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>Dictionary with keys: tag, moniker, unit, external_tag, and
+description</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>dict</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.populate_from_csv">
+<span class="sig-name descname"><span class="pre">populate_from_csv</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">csv_path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">is_external</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.populate_from_csv"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.populate_from_csv" title="Permalink to this definition">¶</a></dt>
+<dd><p>Populate a PDT with the definitions from a given csv file</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>csv_path</strong> (<em>str</em>) – Full path to the csv file defining the entries required
+for the PDT</p></li>
+<li><p><strong>mode</strong> (<em>str</em>) – Access mode applicable to all tags in csv file</p></li>
+<li><p><strong>is_external</strong> (<em>bool</em>) – </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.remove_variable">
+<span class="sig-name descname"><span class="pre">remove_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">moniker</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.remove_variable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.remove_variable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Remove the specified variable from the PDT</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>moniker</strong> (<em>str</em>) – Full moniker of the tag you wish to remove</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>If the variable is unknown (for example you have not retained
+a reference to the tag object used to add it to the PDT or you did
+not add the variable in the first place), then first obtain it by
+creating a <code class="xref py py-class docutils literal notranslate"><span class="pre">UsdOperation</span></code> class with a known unit operation
+name and then call the <code class="xref py py-func docutils literal notranslate"><span class="pre">get_moniker()</span></code> method on that class.</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.set_values">
+<span class="sig-name descname"><span class="pre">set_values</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">request_dict</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.set_values"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.set_values" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set the values of every tag (in the passed list) within the PDT</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>request_dict</strong> (<em>dict</em>) – Dictionary (keyed on the variable name), value is
+a list pairing of the index and required value</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.start_transfer">
+<span class="sig-name descname"><span class="pre">start_transfer</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.start_transfer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.start_transfer" title="Permalink to this definition">¶</a></dt>
+<dd><p>Start data transfer within the USD model to the PDT ready for
+external reading/writing</p>
+<p>Starts data updates (or resumes following an <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.end_transfer" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.end_transfer"><code class="xref py py-func docutils literal notranslate"><span class="pre">end_transfer()</span></code></a> call).
+Mostly used with dynamic UniSim models where there is frequent stepping
+of the integrator and subsequent data transfer.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.taginfo_from_csv">
+<span class="sig-name descname"><span class="pre">taginfo_from_csv</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">csv_path</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#ProcessDataTable.taginfo_from_csv"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.taginfo_from_csv" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get a list of PDT definitions from the given csv file</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>csv_path</strong> (<em>str</em>) – Full path to the csv file defining the entries required
+for the PDT</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>List of dictionaries containing data necessary to define a
+PDT entry</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>List of dictionaries suitable to pass to <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variables" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variables"><code class="xref py py-func docutils literal notranslate"><span class="pre">add_variables()</span></code></a></p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The list of dictionaries returned can be passed to
+<a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variables" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.add_variables"><code class="xref py py-func docutils literal notranslate"><span class="pre">add_variables()</span></code></a> to populate the PDT. Use this if you wish to
+inspect the data before making that call. Otherwise you may find it
+more convenient to use the one-shot <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.populate_from_csv" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable.populate_from_csv"><code class="xref py py-func docutils literal notranslate"><span class="pre">populate_from_csv()</span></code></a> method</p>
+</div>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="simcaseapi.html" class="btn btn-neutral float-left" title="SimulationCase class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="basisapi.html" class="btn btn-neutral float-right" title="BasisManager class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

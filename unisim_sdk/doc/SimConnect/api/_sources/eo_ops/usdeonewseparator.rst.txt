@@ -1,0 +1,5 @@
+``UsdEoNewSeparator`` class
+=============================
+
+.. autoclass:: unisimconnect.usdopseo.usdeonewseparator.UsdEoNewSeparator
+	:members:

@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>unisimconnect.usdops.usdspreadsheetop &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
+        <script src="../../../_static/jquery.js"></script>
+        <script src="../../../_static/underscore.js"></script>
+        <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../../_static/doctools.js"></script>
+        <script src="../../../_static/sphinx_highlight.js"></script>
+    <script src="../../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link href="../../../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../../../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../../../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../../index.html" class="icon icon-home"></a></li>
+          <li class="breadcrumb-item"><a href="../../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">unisimconnect.usdops.usdspreadsheetop</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for unisimconnect.usdops.usdspreadsheetop</h1><div class="highlight"><pre>
+<span></span><span class="sd">&quot;&quot;&quot; Wrapper module to access the UniSim Design SpreadSheetOp Unit Operation</span>
+<span class="sd">    Autogenerated code, DO NOT edit!</span>
+<span class="sd">    Copyright (c) 2023-2025 Honeywell International</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="kn">import</span> <span class="nn">clr</span>
+<span class="kn">from</span> <span class="nn">.usdunitop</span> <span class="kn">import</span> <span class="n">UsdOperation</span>
+<span class="kn">from</span> <span class="nn">.usdstreamsummary</span> <span class="kn">import</span> <span class="n">UsdStreamSummary</span>
+
+<div class="viewcode-block" id="UsdSpreadSheetOp"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp">[docs]</a><span class="k">class</span> <span class="nc">UsdSpreadSheetOp</span><span class="p">(</span><span class="n">UsdOperation</span><span class="p">):</span>
+	<span class="sd">&quot;&quot;&quot;USD SpreadSheetOp Unit Operation</span>
+
+<span class="sd">	:param simcase: A reference to simulation case hosting USD SpreadSheetOp Unit Operation</span>
+<span class="sd">	:type simcase: :class:`SimulationCase`</span>
+<span class="sd">	:param opname: USD Unit Operation name</span>
+<span class="sd">	:type opname: str</span>
+<span class="sd">	:param fsname: USD Flowsheet name</span>
+<span class="sd">	:type fsname: str, optional</span>
+
+<span class="sd">	:raises NameError: Exception if the Unit Operation cannot be found in the case</span>
+
+<span class="sd">	:returns: A reference to :class:`UsdSpreadSheetOp` instance</span>
+<span class="sd">	:rtype: :class:`UsdSpreadSheetOp`</span>
+<span class="sd">	&quot;&quot;&quot;</span>
+	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">simcase</span><span class="p">,</span> <span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="o">=</span><span class="s1">&#39;Main&#39;</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Constructor</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">clr</span><span class="o">.</span><span class="n">AddReference</span><span class="p">(</span><span class="s1">&#39;UnitOpLite&#39;</span><span class="p">)</span>
+		<span class="kn">from</span> <span class="nn">UnitOpLite</span> <span class="kn">import</span> <span class="n">SpreadSheetOp</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span> <span class="o">=</span> <span class="n">SpreadSheetOp</span><span class="o">.</span><span class="n">CreateAsync</span><span class="p">(</span><span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="p">,</span> <span class="n">simcase</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+		<span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="p">)</span>
+		<span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsOpResolved</span> <span class="o">==</span> <span class="kc">False</span><span class="p">:</span>
+			<span class="k">raise</span> <span class="ne">NameError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Unit Operation (Element) &quot;</span><span class="si">{</span><span class="n">opname</span><span class="si">}</span><span class="s1">&quot; not found in model </span><span class="si">{</span><span class="n">simcase</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+
+	<span class="c1"># Internal USD Type used to create this unit op</span>
+	<span class="n">usd_type</span> <span class="o">=</span> <span class="s1">&#39;SpreadSheetOpObject&#39;</span>
+	<span class="c1"># CallUpVariableNavigatorToImportAVariable() Wrapper</span>
+<div class="viewcode-block" id="UsdSpreadSheetOp.CallUpVariableNavigatorToImportAVariable"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToImportAVariable">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorToImportAVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SpreadSheetOp CallUpVariableNavigatorToImportAVariable message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorToImportAVariable</span><span class="p">()</span></div>
+
+	<span class="c1"># CallUpVariableNavigatorForImportedVariable() Wrapper</span>
+<div class="viewcode-block" id="UsdSpreadSheetOp.CallUpVariableNavigatorForImportedVariable"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorForImportedVariable">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorForImportedVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SpreadSheetOp CallUpVariableNavigatorForImportedVariable message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorForImportedVariable</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">DeleteAnImportedVariableAttachment</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp DeleteAnImportedVariableAttachment. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DeleteAnImportedVariableAttachment</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@DeleteAnImportedVariableAttachment</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">DeleteAnImportedVariableAttachment</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DeleteAnImportedVariableAttachment</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="c1"># CallUpVariableNavigatorToImportVariable() Wrapper</span>
+<div class="viewcode-block" id="UsdSpreadSheetOp.CallUpVariableNavigatorToImportVariable"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToImportVariable">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorToImportVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SpreadSheetOp CallUpVariableNavigatorToImportVariable message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorToImportVariable</span><span class="p">()</span></div>
+
+	<span class="c1"># CallUpVariableNavigatorToExportVariable() Wrapper</span>
+<div class="viewcode-block" id="UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariable"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariable">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorToExportVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SpreadSheetOp CallUpVariableNavigatorToExportVariable message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorToExportVariable</span><span class="p">()</span></div>
+
+	<span class="c1"># CallUpVariableNavigatorForExportedVariable() Wrapper</span>
+<div class="viewcode-block" id="UsdSpreadSheetOp.CallUpVariableNavigatorForExportedVariable"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorForExportedVariable">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorForExportedVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SpreadSheetOp CallUpVariableNavigatorForExportedVariable message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorForExportedVariable</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">DeleteAnExportedVariableAttachment</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp DeleteAnExportedVariableAttachment. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DeleteAnExportedVariableAttachment</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@DeleteAnExportedVariableAttachment</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">DeleteAnExportedVariableAttachment</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DeleteAnExportedVariableAttachment</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="c1"># CallUpVariableNavigatorToExportVariableSelectedCell() Wrapper</span>
+<div class="viewcode-block" id="UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariableSelectedCell"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariableSelectedCell">[docs]</a>	<span class="k">def</span> <span class="nf">CallUpVariableNavigatorToExportVariableSelectedCell</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SpreadSheetOp CallUpVariableNavigatorToExportVariableSelectedCell message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CallUpVariableNavigatorToExportVariableSelectedCell</span><span class="p">()</span></div>
+
+	<span class="c1"># DeleteCurrentCellsImportedOrExportedVariableAttachment() Wrapper</span>
+<div class="viewcode-block" id="UsdSpreadSheetOp.DeleteCurrentCellsImportedOrExportedVariableAttachment"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteCurrentCellsImportedOrExportedVariableAttachment">[docs]</a>	<span class="k">def</span> <span class="nf">DeleteCurrentCellsImportedOrExportedVariableAttachment</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SpreadSheetOp DeleteCurrentCellsImportedOrExportedVariableAttachment message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DeleteCurrentCellsImportedOrExportedVariableAttachment</span><span class="p">()</span></div>
+
+	<span class="c1"># MakeANewCellVisibleForOutsideInspection() Wrapper</span>
+<div class="viewcode-block" id="UsdSpreadSheetOp.MakeANewCellVisibleForOutsideInspection"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.MakeANewCellVisibleForOutsideInspection">[docs]</a>	<span class="k">def</span> <span class="nf">MakeANewCellVisibleForOutsideInspection</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SpreadSheetOp MakeANewCellVisibleForOutsideInspection message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">MakeANewCellVisibleForOutsideInspection</span><span class="p">()</span></div>
+
+	<span class="c1"># DeleteAVisibleCell() Wrapper</span>
+<div class="viewcode-block" id="UsdSpreadSheetOp.DeleteAVisibleCell"><a class="viewcode-back" href="../../../ops/usdspreadsheetop.html#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAVisibleCell">[docs]</a>	<span class="k">def</span> <span class="nf">DeleteAVisibleCell</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the SpreadSheetOp DeleteAVisibleCell message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">DeleteAVisibleCell</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">)</span></div>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedCellName. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellName</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedCellName</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellName</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellVariableType</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ImportVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ImportVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ImportVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ImportVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ImportVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ImportVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetImportVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetImportVariableType</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExportVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ExportVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExportVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExportVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExportVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExportVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetExportVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetExportVariableType</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VisibleCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp VisibleCellVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VisibleCellVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VisibleCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetVisibleCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetVisibleCellVariableType</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedCellVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedCellVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellsAttachedVarDesc</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellsAttachedVarDesc. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellsAttachedVarDesc</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellsAttachedVarDesc</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellsAttachedVarDesc</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellsAttachedVarDesc</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellsAttachedVarDesc</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellsAttachedVarDesc</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ImportVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ImportVariableDescription. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ImportVariableDescription</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ImportVariableDescription</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ImportVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ImportVariableDescription</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetImportVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetImportVariableDescription</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExportVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ExportVariableDescription. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExportVariableDescription</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExportVariableDescription</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExportVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExportVariableDescription</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetExportVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetExportVariableDescription</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VisibleCellVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp VisibleCellVariableDescription. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellVariableDescription</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VisibleCellVariableDescription</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VisibleCellVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellVariableDescription</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetVisibleCellVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetVisibleCellVariableDescription</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedCellsVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedCellsVariableDescription. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellsVariableDescription</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedCellsVariableDescription</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedCellsVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellsVariableDescription</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellVariableDescription. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellVariableDescription</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellVariableDescription</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellVariableDescription</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellVariableDescription</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellVariableDescription</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ImportCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ImportCellTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ImportCellTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ImportCellTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ImportCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ImportCellTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetImportCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetImportCellTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExportCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ExportCellTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExportCellTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExportCellTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExportCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExportCellTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetExportCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetExportCellTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VisibleCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp VisibleCellTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VisibleCellTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VisibleCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetVisibleCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetVisibleCellTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedCellTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedCellTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellTag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellTag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellTag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellTag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellTag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellTag</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellFormulaLabel</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellFormulaLabel. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellFormulaLabel</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellFormulaLabel</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellFormulaLabel</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellFormulaLabel</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellFormulaLabel</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellFormulaLabel</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">NumberOfColumns</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp NumberOfColumns. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NumberOfColumns</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@NumberOfColumns</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">NumberOfColumns</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NumberOfColumns</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">NumberOfRows</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp NumberOfRows. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NumberOfRows</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@NumberOfRows</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">NumberOfRows</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">NumberOfRows</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedXPosn</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedXPosn. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedXPosn</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedXPosn</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedXPosn</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedXPosn</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedYPosn</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedYPosn. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedYPosn</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedYPosn</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedYPosn</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedYPosn</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedCellIsBrowsable</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedCellIsBrowsable. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellIsBrowsable</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedCellIsBrowsable</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedCellIsBrowsable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellIsBrowsable</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedCellHasImportedExportedVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedCellHasImportedExportedVariable. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellHasImportedExportedVariable</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedCellHasImportedExportedVariable</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedCellHasImportedExportedVariable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellHasImportedExportedVariable</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedCellCanHaveVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedCellCanHaveVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellCanHaveVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedCellCanHaveVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedCellCanHaveVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellCanHaveVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellHasAnExport</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellHasAnExport. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellHasAnExport</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellHasAnExport</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellHasAnExport</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellHasAnExport</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellHasAnExport</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellHasAnExport</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SpreadSheetIsOwnedByAnOptimizer</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp SpreadSheetIsOwnedByAnOptimizer. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SpreadSheetIsOwnedByAnOptimizer</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SpreadSheetIsOwnedByAnOptimizer</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SpreadSheetIsOwnedByAnOptimizer</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SpreadSheetIsOwnedByAnOptimizer</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TrackedCellCanHaveAnAngleType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp TrackedCellCanHaveAnAngleType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellCanHaveAnAngleType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TrackedCellCanHaveAnAngleType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TrackedCellCanHaveAnAngleType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TrackedCellCanHaveAnAngleType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellHasANumber</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellHasANumber. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellHasANumber</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellHasANumber</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellHasANumber</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellHasANumber</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellHasANumber</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellHasANumber</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellHasAFormula</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellHasAFormula. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellHasAFormula</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellHasAFormula</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellHasAFormula</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellHasAFormula</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellHasAFormula</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellHasAFormula</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellHasALabel</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellHasALabel. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellHasALabel</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellHasALabel</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellHasALabel</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellHasALabel</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellHasALabel</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellHasALabel</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ToleranceCellNotAFormula</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ToleranceCellNotAFormula. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ToleranceCellNotAFormula</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ToleranceCellNotAFormula</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ToleranceCellNotAFormula</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ToleranceCellNotAFormula</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetToleranceCellNotAFormula</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetToleranceCellNotAFormula</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellValue</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellValue. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellValue</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellValue</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellValue</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellValue</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellValue</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellValue</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ImportVariableTargetCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ImportVariableTargetCellName. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ImportVariableTargetCellName</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ImportVariableTargetCellName</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ImportVariableTargetCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ImportVariableTargetCellName</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetImportVariableTargetCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetImportVariableTargetCellName</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExportVariableSourceCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ExportVariableSourceCellName. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExportVariableSourceCellName</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExportVariableSourceCellName</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExportVariableSourceCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExportVariableSourceCellName</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetExportVariableSourceCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetExportVariableSourceCellName</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VisibleCellSourceCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp VisibleCellSourceCellName. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellSourceCellName</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VisibleCellSourceCellName</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VisibleCellSourceCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellSourceCellName</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetVisibleCellSourceCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetVisibleCellSourceCellName</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">FormulaCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp FormulaCellName. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FormulaCellName</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@FormulaCellName</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">FormulaCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FormulaCellName</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetFormulaCellName</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetFormulaCellName</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CurrentCellAngleType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CurrentCellAngleType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentCellAngleType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CurrentCellAngleType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CurrentCellAngleType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentCellAngleType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CurrentCellAttachmentType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CurrentCellAttachmentType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentCellAttachmentType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CurrentCellAttachmentType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CurrentCellAttachmentType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentCellAttachmentType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UnitSet</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp UnitSet. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UnitSet</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UnitSet</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UnitSet</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UnitSet</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VisibleCellUnitConversionType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp VisibleCellUnitConversionType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellUnitConversionType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VisibleCellUnitConversionType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VisibleCellUnitConversionType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellUnitConversionType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetVisibleCellUnitConversionType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetVisibleCellUnitConversionType</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CurrentCellUnitConversionType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CurrentCellUnitConversionType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentCellUnitConversionType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CurrentCellUnitConversionType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CurrentCellUnitConversionType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentCellUnitConversionType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellError</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellError. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellError</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellError</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellError</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellError</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellError</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellError</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CurrentTolCellUnitConversionType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CurrentTolCellUnitConversionType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentTolCellUnitConversionType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CurrentTolCellUnitConversionType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CurrentTolCellUnitConversionType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentTolCellUnitConversionType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ToleranceCellNoError</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ToleranceCellNoError. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ToleranceCellNoError</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ToleranceCellNoError</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ToleranceCellNoError</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ToleranceCellNoError</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetToleranceCellNoError</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetToleranceCellNoError</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VisibleCellVariableType1</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp VisibleCellVariableType1. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellVariableType1</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VisibleCellVariableType1</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VisibleCellVariableType1</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VisibleCellVariableType1</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetVisibleCellVariableType1</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetVisibleCellVariableType1</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CurrentCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CurrentCellVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentCellVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CurrentCellVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CurrentCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentCellVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CurrentTolCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CurrentTolCellVariableType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentTolCellVariableType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CurrentTolCellVariableType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CurrentTolCellVariableType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CurrentTolCellVariableType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AvailableImportCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp AvailableImportCellNames. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableImportCellNames</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AvailableImportCellNames</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AvailableImportCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableImportCellNames</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AvailableExportCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp AvailableExportCellNames. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableExportCellNames</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AvailableExportCellNames</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AvailableExportCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableExportCellNames</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AvailableVisibleCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp AvailableVisibleCellNames. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableVisibleCellNames</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AvailableVisibleCellNames</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AvailableVisibleCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableVisibleCellNames</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AvailableFormulaCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp AvailableFormulaCellNames. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableFormulaCellNames</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AvailableFormulaCellNames</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AvailableFormulaCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableFormulaCellNames</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">OnlyFormulaCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp OnlyFormulaCellNames. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OnlyFormulaCellNames</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@OnlyFormulaCellNames</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">OnlyFormulaCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">OnlyFormulaCellNames</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AvailableObjFuncCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp AvailableObjFuncCellNames. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableObjFuncCellNames</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AvailableObjFuncCellNames</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AvailableObjFuncCellNames</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AvailableObjFuncCellNames</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RowNamesForSpreadsheet</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp RowNamesForSpreadsheet. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RowNamesForSpreadsheet</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RowNamesForSpreadsheet</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RowNamesForSpreadsheet</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RowNamesForSpreadsheet</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ColumnNamesForSpreadsheet</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ColumnNamesForSpreadsheet. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ColumnNamesForSpreadsheet</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ColumnNamesForSpreadsheet</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ColumnNamesForSpreadsheet</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ColumnNamesForSpreadsheet</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">StartCellForImport</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp StartCellForImport. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StartCellForImport</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@StartCellForImport</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">StartCellForImport</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StartCellForImport</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">StartCellForExport</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp StartCellForExport. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StartCellForExport</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@StartCellForExport</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">StartCellForExport</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StartCellForExport</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ToleranceType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ToleranceType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ToleranceType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ToleranceType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ToleranceType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ToleranceType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PageTabsEnum</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp PageTabsEnum. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PageTabsEnum</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PageTabsEnum</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PageTabsEnum</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PageTabsEnum</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExecuteBeforePressureFlowStep</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ExecuteBeforePressureFlowStep. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExecuteBeforePressureFlowStep</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExecuteBeforePressureFlowStep</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExecuteBeforePressureFlowStep</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExecuteBeforePressureFlowStep</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExecuteAfterPressureFlowStep</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ExecuteAfterPressureFlowStep. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExecuteAfterPressureFlowStep</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExecuteAfterPressureFlowStep</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExecuteAfterPressureFlowStep</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExecuteAfterPressureFlowStep</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExecuteAtEachCompositionStep</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ExecuteAtEachCompositionStep. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExecuteAtEachCompositionStep</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExecuteAtEachCompositionStep</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExecuteAtEachCompositionStep</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExecuteAtEachCompositionStep</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">AlwaysUpdateExports</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp AlwaysUpdateExports. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlwaysUpdateExports</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@AlwaysUpdateExports</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">AlwaysUpdateExports</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AlwaysUpdateExports</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">InitializeCellFromSourceCase</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp InitializeCellFromSourceCase. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InitializeCellFromSourceCase</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@InitializeCellFromSourceCase</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">InitializeCellFromSourceCase</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">InitializeCellFromSourceCase</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetInitializeCellFromSourceCase</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetInitializeCellFromSourceCase</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CellCalculationLevel</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CellCalculationLevel. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellCalculationLevel</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CellCalculationLevel</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CellCalculationLevel</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CellCalculationLevel</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetCellCalculationLevel</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetCellCalculationLevel</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">,</span> <span class="n">offset2</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CompositionPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CompositionPeriod. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CompositionPeriod</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CompositionPeriod</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CompositionPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CompositionPeriod</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">EnergyPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp EnergyPeriod. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">EnergyPeriod</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@EnergyPeriod</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">EnergyPeriod</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">EnergyPeriod</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseIntegratorPeriods</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp UseIntegratorPeriods. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseIntegratorPeriods</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseIntegratorPeriods</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseIntegratorPeriods</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseIntegratorPeriods</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ExcludeFromColdInitialize</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp ExcludeFromColdInitialize. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExcludeFromColdInitialize</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ExcludeFromColdInitialize</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ExcludeFromColdInitialize</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ExcludeFromColdInitialize</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">StaticHeadSetting</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp StaticHeadSetting. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StaticHeadSetting</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@StaticHeadSetting</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">StaticHeadSetting</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StaticHeadSetting</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CMEBSetting</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CMEBSetting. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CMEBSetting</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CMEBSetting</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CMEBSetting</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CMEBSetting</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">CMEBStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp CMEBStatus. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CMEBStatus</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@CMEBStatus</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">CMEBStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">CMEBStatus</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PVWorkTermEnableContribution</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp PVWorkTermEnableContribution. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVWorkTermEnableContribution</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PVWorkTermEnableContribution</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PVWorkTermEnableContribution</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVWorkTermEnableContribution</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PVWorkTermContribution</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the SpreadSheetOp PVWorkTermContribution. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVWorkTermContribution</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PVWorkTermContribution</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PVWorkTermContribution</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PVWorkTermContribution</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span></div>
+
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

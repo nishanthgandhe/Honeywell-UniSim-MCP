@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>unisimconnect.usdops.usdconversionreactor &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../../" id="documentation_options" src="../../../_static/documentation_options.js"></script>
+        <script src="../../../_static/jquery.js"></script>
+        <script src="../../../_static/underscore.js"></script>
+        <script src="../../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../../_static/doctools.js"></script>
+        <script src="../../../_static/sphinx_highlight.js"></script>
+    <script src="../../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link href="../../../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../../../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../../../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../../index.html" class="icon icon-home"></a></li>
+          <li class="breadcrumb-item"><a href="../../index.html">Module code</a></li>
+      <li class="breadcrumb-item active">unisimconnect.usdops.usdconversionreactor</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <h1>Source code for unisimconnect.usdops.usdconversionreactor</h1><div class="highlight"><pre>
+<span></span><span class="sd">&quot;&quot;&quot; Wrapper module to access the UniSim Design ConversionReactor Unit Operation</span>
+<span class="sd">    Autogenerated code, DO NOT edit!</span>
+<span class="sd">    Copyright (c) 2023-2025 Honeywell International</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="kn">import</span> <span class="nn">clr</span>
+<span class="kn">from</span> <span class="nn">.usdunitop</span> <span class="kn">import</span> <span class="n">UsdOperation</span>
+<span class="kn">from</span> <span class="nn">.usdstreamsummary</span> <span class="kn">import</span> <span class="n">UsdStreamSummary</span>
+
+<div class="viewcode-block" id="UsdConversionReactor"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor">[docs]</a><span class="k">class</span> <span class="nc">UsdConversionReactor</span><span class="p">(</span><span class="n">UsdOperation</span><span class="p">):</span>
+	<span class="sd">&quot;&quot;&quot;USD ConversionReactor Unit Operation</span>
+
+<span class="sd">	:param simcase: A reference to simulation case hosting USD ConversionReactor Unit Operation</span>
+<span class="sd">	:type simcase: :class:`SimulationCase`</span>
+<span class="sd">	:param opname: USD Unit Operation name</span>
+<span class="sd">	:type opname: str</span>
+<span class="sd">	:param fsname: USD Flowsheet name</span>
+<span class="sd">	:type fsname: str, optional</span>
+
+<span class="sd">	:raises NameError: Exception if the Unit Operation cannot be found in the case</span>
+
+<span class="sd">	:returns: A reference to :class:`UsdConversionReactor` instance</span>
+<span class="sd">	:rtype: :class:`UsdConversionReactor`</span>
+<span class="sd">	&quot;&quot;&quot;</span>
+	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">simcase</span><span class="p">,</span> <span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="o">=</span><span class="s1">&#39;Main&#39;</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Constructor</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">clr</span><span class="o">.</span><span class="n">AddReference</span><span class="p">(</span><span class="s1">&#39;UnitOpLite&#39;</span><span class="p">)</span>
+		<span class="kn">from</span> <span class="nn">UnitOpLite</span> <span class="kn">import</span> <span class="n">ConversionReactor</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span> <span class="o">=</span> <span class="n">ConversionReactor</span><span class="o">.</span><span class="n">CreateAsync</span><span class="p">(</span><span class="n">opname</span><span class="p">,</span> <span class="n">fsname</span><span class="p">,</span> <span class="n">simcase</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+		<span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="p">)</span>
+		<span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">IsOpResolved</span> <span class="o">==</span> <span class="kc">False</span><span class="p">:</span>
+			<span class="k">raise</span> <span class="ne">NameError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Unit Operation (Element) &quot;</span><span class="si">{</span><span class="n">opname</span><span class="si">}</span><span class="s1">&quot; not found in model </span><span class="si">{</span><span class="n">simcase</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+
+	<span class="c1"># Internal USD Type used to create this unit op</span>
+	<span class="n">usd_type</span> <span class="o">=</span> <span class="s1">&#39;ConversionReactorOpObject&#39;</span>
+<div class="viewcode-block" id="UsdConversionReactor.attach_FeedStream"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_FeedStream">[docs]</a>	<span class="k">def</span> <span class="nf">attach_FeedStream</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">feed</span><span class="p">,</span> <span class="n">index</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set FeedStream</span>
+
+<span class="sd">		:param feed: Stream to set</span>
+<span class="sd">		:type feed: UsdStreamSummary</span>
+<span class="sd">		:param index: Index to insert at</span>
+<span class="sd">		:type index: int</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachFeedStream</span><span class="p">(</span><span class="n">feed</span><span class="o">.</span><span class="n">_actual</span><span class="p">,</span> <span class="n">index</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.get_FeedStreams"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_FeedStreams">[docs]</a>	<span class="k">def</span> <span class="nf">get_FeedStreams</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get feed</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">strms</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetFeedStreams</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="n">strmSummaries</span> <span class="o">=</span> <span class="p">[]</span>
+		<span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">strms</span><span class="p">:</span>
+			<span class="n">strmSummaries</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
+		<span class="k">return</span> <span class="n">strmSummaries</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.attach_LiquidProduct"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_LiquidProduct">[docs]</a>	<span class="k">def</span> <span class="nf">attach_LiquidProduct</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">prod</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set LiquidProduct</span>
+
+<span class="sd">		:param prod: Stream to set</span>
+<span class="sd">		:type prod: UsdStreamSummary</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachLiquidProduct</span><span class="p">(</span><span class="n">prod</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.get_LiquidProduct"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_LiquidProduct">[docs]</a>	<span class="k">def</span> <span class="nf">get_LiquidProduct</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get prod</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">s</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetLiquidProduct</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="k">return</span> <span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.attach_VapourProduct"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_VapourProduct">[docs]</a>	<span class="k">def</span> <span class="nf">attach_VapourProduct</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">prod</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set VapourProduct</span>
+
+<span class="sd">		:param prod: Stream to set</span>
+<span class="sd">		:type prod: UsdStreamSummary</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachVapourProduct</span><span class="p">(</span><span class="n">prod</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.get_VapourProduct"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_VapourProduct">[docs]</a>	<span class="k">def</span> <span class="nf">get_VapourProduct</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get prod</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">s</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetVapourProduct</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="k">return</span> <span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.attach_HvyLiqProduct"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_HvyLiqProduct">[docs]</a>	<span class="k">def</span> <span class="nf">attach_HvyLiqProduct</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">prod</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set HvyLiqProduct</span>
+
+<span class="sd">		:param prod: Stream to set</span>
+<span class="sd">		:type prod: UsdStreamSummary</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachHvyLiqProduct</span><span class="p">(</span><span class="n">prod</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.get_HvyLiqProduct"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_HvyLiqProduct">[docs]</a>	<span class="k">def</span> <span class="nf">get_HvyLiqProduct</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get prod</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">s</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetHvyLiqProduct</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="k">return</span> <span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.attach_EnergyStream"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_EnergyStream">[docs]</a>	<span class="k">def</span> <span class="nf">attach_EnergyStream</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">feed</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set EnergyStream</span>
+
+<span class="sd">		:param feed: Stream to set</span>
+<span class="sd">		:type feed: UsdStreamSummary</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachEnergyStream</span><span class="p">(</span><span class="n">feed</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.get_EnergyStream"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_EnergyStream">[docs]</a>	<span class="k">def</span> <span class="nf">get_EnergyStream</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get feed</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">s</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetEnergyStream</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="k">return</span> <span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">)</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.attach_EnergyStreamProduct"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.attach_EnergyStreamProduct">[docs]</a>	<span class="k">def</span> <span class="nf">attach_EnergyStreamProduct</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">prod</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Set EnergyStreamProduct</span>
+
+<span class="sd">		:param prod: Stream to set</span>
+<span class="sd">		:type prod: UsdStreamSummary</span>
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">AttachEnergyStreamProduct</span><span class="p">(</span><span class="n">prod</span><span class="o">.</span><span class="n">_actual</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span></div>
+
+<div class="viewcode-block" id="UsdConversionReactor.get_EnergyStreamProduct"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.get_EnergyStreamProduct">[docs]</a>	<span class="k">def</span> <span class="nf">get_EnergyStreamProduct</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Get prod</span>
+
+<span class="sd">		&quot;&quot;&quot;</span>
+		<span class="n">s</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">GetEnergyStreamProduct</span><span class="p">()</span><span class="o">.</span><span class="n">Result</span>
+		<span class="k">return</span> <span class="n">UsdStreamSummary</span><span class="p">(</span><span class="n">s</span><span class="p">)</span></div>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RxnSpecConvC0</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor RxnSpecConvC0. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSpecConvC0</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RxnSpecConvC0</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RxnSpecConvC0</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSpecConvC0</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetRxnSpecConvC0</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetRxnSpecConvC0</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RxnSpecConvC1</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor RxnSpecConvC1. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSpecConvC1</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RxnSpecConvC1</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RxnSpecConvC1</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSpecConvC1</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetRxnSpecConvC1</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetRxnSpecConvC1</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RxnSpecConvC2</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor RxnSpecConvC2. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSpecConvC2</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RxnSpecConvC2</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RxnSpecConvC2</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSpecConvC2</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetRxnSpecConvC2</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetRxnSpecConvC2</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">PressureDrop</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor PressureDrop. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PressureDrop</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@PressureDrop</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">PressureDrop</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">PressureDrop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Volume</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor Volume. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Volume</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Volume</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Volume</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Volume</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VesselTemperature</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor VesselTemperature. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VesselTemperature</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VesselTemperature</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VesselTemperature</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VesselTemperature</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VesselPressure</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor VesselPressure. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VesselPressure</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VesselPressure</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VesselPressure</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VesselPressure</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VapourMolarFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor VapourMolarFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VapourMolarFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VapourMolarFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VapourMolarFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VapourMolarFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VapourMassFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor VapourMassFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VapourMassFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VapourMassFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VapourMassFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VapourMassFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VapourVolumeFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor VapourVolumeFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VapourVolumeFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VapourVolumeFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VapourVolumeFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VapourVolumeFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HvyLiqMolarFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HvyLiqMolarFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HvyLiqMolarFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HvyLiqMolarFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HvyLiqMolarFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HvyLiqMolarFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HvyLiqMassFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HvyLiqMassFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HvyLiqMassFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HvyLiqMassFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HvyLiqMassFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HvyLiqMassFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HvyLiqVolumeFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HvyLiqVolumeFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HvyLiqVolumeFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HvyLiqVolumeFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HvyLiqVolumeFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HvyLiqVolumeFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LiquidMolarFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor LiquidMolarFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidMolarFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LiquidMolarFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LiquidMolarFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidMolarFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LiquidMassFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor LiquidMassFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidMassFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LiquidMassFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LiquidMassFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidMassFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LiquidVolumeFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor LiquidVolumeFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidVolumeFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LiquidVolumeFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LiquidVolumeFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidVolumeFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HeatFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HeatFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HeatFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HeatFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HeatFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HeatFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VapourMoleFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor VapourMoleFraction. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VapourMoleFraction</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VapourMoleFraction</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VapourMoleFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VapourMoleFraction</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetVapourMoleFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetVapourMoleFraction</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LiquidMoleFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor LiquidMoleFraction. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidMoleFraction</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LiquidMoleFraction</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LiquidMoleFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidMoleFraction</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetLiquidMoleFraction</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetLiquidMoleFraction</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TotalMoles</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor TotalMoles. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TotalMoles</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TotalMoles</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TotalMoles</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TotalMoles</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LiquidMoles</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor LiquidMoles. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidMoles</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LiquidMoles</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LiquidMoles</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidMoles</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LiquidVolume</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor LiquidVolume. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidVolume</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LiquidVolume</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LiquidVolume</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LiquidVolume</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SSLiquidVolume</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor SSLiquidVolume. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SSLiquidVolume</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SSLiquidVolume</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SSLiquidVolume</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SSLiquidVolume</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">BottomOfHeater</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor BottomOfHeater. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BottomOfHeater</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@BottomOfHeater</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">BottomOfHeater</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BottomOfHeater</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">TopOfHeater</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor TopOfHeater. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TopOfHeater</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@TopOfHeater</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">TopOfHeater</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">TopOfHeater</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlValveLiquidFlowSP</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ControlValveLiquidFlowSP. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLiquidFlowSP</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlValveLiquidFlowSP</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlValveLiquidFlowSP</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLiquidFlowSP</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlValveLocalFlowType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ControlValveLocalFlowType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLocalFlowType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlValveLocalFlowType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlValveLocalFlowType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLocalFlowType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlValveLiquidFlowControlMinFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ControlValveLiquidFlowControlMinFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLiquidFlowControlMinFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlValveLiquidFlowControlMinFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlValveLiquidFlowControlMinFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLiquidFlowControlMinFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlValveLiquidFlowControlMaxFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ControlValveLiquidFlowControlMaxFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLiquidFlowControlMaxFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlValveLiquidFlowControlMaxFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlValveLiquidFlowControlMaxFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLiquidFlowControlMaxFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlValveVapourFlowSP</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ControlValveVapourFlowSP. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveVapourFlowSP</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlValveVapourFlowSP</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlValveVapourFlowSP</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveVapourFlowSP</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlValveLocalVapourFlowType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ControlValveLocalVapourFlowType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLocalVapourFlowType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlValveLocalVapourFlowType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlValveLocalVapourFlowType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveLocalVapourFlowType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlValveVapourFlowControlMinFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ControlValveVapourFlowControlMinFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveVapourFlowControlMinFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlValveVapourFlowControlMinFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlValveVapourFlowControlMinFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveVapourFlowControlMinFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ControlValveVapourFlowControlMaxFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ControlValveVapourFlowControlMaxFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveVapourFlowControlMaxFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ControlValveVapourFlowControlMaxFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ControlValveVapourFlowControlMaxFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ControlValveVapourFlowControlMaxFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyDutySourceSelection</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyDutySourceSelection. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyDutySourceSelection</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyDutySourceSelection</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyDutySourceSelection</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyDutySourceSelection</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyDutySP</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyDutySP. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyDutySP</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyDutySP</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyDutySP</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyDutySP</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyMinDutyAvailable</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyMinDutyAvailable. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMinDutyAvailable</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyMinDutyAvailable</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyMinDutyAvailable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMinDutyAvailable</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyMaxDutyAvailable</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyMaxDutyAvailable. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMaxDutyAvailable</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyMaxDutyAvailable</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyMaxDutyAvailable</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMaxDutyAvailable</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyAvailableUA</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyAvailableUA. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyAvailableUA</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyAvailableUA</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyAvailableUA</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyAvailableUA</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyUtilityHoldUp</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyUtilityHoldUp. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyUtilityHoldUp</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyUtilityHoldUp</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyUtilityHoldUp</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyUtilityHoldUp</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyMoleFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyMoleFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMoleFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyMoleFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyMoleFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMoleFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyMinMoleFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyMinMoleFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMinMoleFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyMinMoleFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyMinMoleFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMinMoleFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyMaxMoleFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyMaxMoleFlow. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMaxMoleFlow</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyMaxMoleFlow</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyMaxMoleFlow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyMaxMoleFlow</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyHeatCapacity</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyHeatCapacity. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyHeatCapacity</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyHeatCapacity</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyHeatCapacity</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyHeatCapacity</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyInletTemperature</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyInletTemperature. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyInletTemperature</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyInletTemperature</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyInletTemperature</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyInletTemperature</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyOutletTemperature</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyOutletTemperature. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyOutletTemperature</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyOutletTemperature</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyOutletTemperature</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyOutletTemperature</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HXDutyTemperatureApproach</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HXDutyTemperatureApproach. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyTemperatureApproach</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HXDutyTemperatureApproach</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HXDutyTemperatureApproach</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HXDutyTemperatureApproach</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RxnSetAttached</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor RxnSetAttached. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSetAttached</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RxnSetAttached</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RxnSetAttached</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSetAttached</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RxnSetStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor RxnSetStatus. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSetStatus</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RxnSetStatus</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RxnSetStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnSetStatus</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">RxnStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor RxnStatus. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnStatus</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@RxnStatus</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">RxnStatus</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">RxnStatus</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">BalanceError</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor BalanceError. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BalanceError</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@BalanceError</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">BalanceError</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">BalanceError</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ReactionHeat</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ReactionHeat. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ReactionHeat</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ReactionHeat</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ReactionHeat</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ReactionHeat</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">MolecularWeight</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor MolecularWeight. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">MolecularWeight</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@MolecularWeight</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">MolecularWeight</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">MolecularWeight</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">StoichCoeff</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor StoichCoeff. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StoichCoeff</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@StoichCoeff</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">StoichCoeff</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">StoichCoeff</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetStoichCoeff</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetStoichCoeff</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ReactionPhase</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ReactionPhase. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ReactionPhase</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ReactionPhase</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ReactionPhase</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ReactionPhase</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">HeaterType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor HeaterType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HeaterType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@HeaterType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">HeaterType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">HeaterType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">VesselType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor VesselType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VesselType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@VesselType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">VesselType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">VesselType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SeparatorType</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor SeparatorType. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SeparatorType</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SeparatorType</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SeparatorType</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SeparatorType</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">LevelCalculator</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor LevelCalculator. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LevelCalculator</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@LevelCalculator</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">LevelCalculator</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">LevelCalculator</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">FractionCalculator</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor FractionCalculator. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FractionCalculator</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@FractionCalculator</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">FractionCalculator</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">FractionCalculator</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SelectedReaction</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor SelectedReaction. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SelectedReaction</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SelectedReaction</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SelectedReaction</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SelectedReaction</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Components</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor Components. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Components</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Components</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Components</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Components</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetComponents</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetComponents</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">Reaction1</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor Reaction1. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Reaction1</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@Reaction1</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">Reaction1</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">Reaction1</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="c1"># UpdateColumnStageStream() Wrapper</span>
+<div class="viewcode-block" id="UsdConversionReactor.UpdateColumnStageStream"><a class="viewcode-back" href="../../../ops/usdconversionreactor.html#unisimconnect.usdops.usdconversionreactor.UsdConversionReactor.UpdateColumnStageStream">[docs]</a>	<span class="k">def</span> <span class="nf">UpdateColumnStageStream</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+		<span class="sd">&quot;&quot;&quot;Send the ConversionReactor UpdateColumnStageStream message. &quot;&quot;&quot;</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UpdateColumnStageStream</span><span class="p">()</span></div>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseDefaultC0</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor UseDefaultC0. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultC0</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseDefaultC0</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseDefaultC0</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultC0</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseDefaultC1</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor UseDefaultC1. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultC1</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseDefaultC1</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseDefaultC1</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultC1</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">UseDefaultC2</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor UseDefaultC2. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultC2</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@UseDefaultC2</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">UseDefaultC2</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">UseDefaultC2</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">C0calculated</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor C0calculated. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">C0calculated</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@C0calculated</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">C0calculated</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">C0calculated</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ComponentMoleWgt</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ComponentMoleWgt. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ComponentMoleWgt</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ComponentMoleWgt</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ComponentMoleWgt</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ComponentMoleWgt</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetComponentMoleWgt</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetComponentMoleWgt</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">ReactionRank</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">object</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor ReactionRank. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ReactionRank</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@ReactionRank</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">ReactionRank</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ReactionRank</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+
+	<span class="k">def</span> <span class="nf">SetReactionRank</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SetReactionRank</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">offset1</span><span class="p">)</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@property</span>
+	<span class="k">def</span> <span class="nf">SinglePhaseFlag</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
+		<span class="sd">&quot;&quot;&quot;Get or set the ConversionReactor SinglePhaseFlag. &quot;&quot;&quot;</span>
+		<span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SinglePhaseFlag</span><span class="o">.</span><span class="n">Result</span>
+
+	<span class="nd">@SinglePhaseFlag</span><span class="o">.</span><span class="n">setter</span>
+	<span class="k">def</span> <span class="nf">SinglePhaseFlag</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+		<span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">SinglePhaseFlag</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__op</span><span class="o">.</span><span class="n">ConvertToCompletedDynamicTask</span><span class="p">(</span><span class="n">value</span><span class="p">)</span></div>
+
+</pre></div>
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

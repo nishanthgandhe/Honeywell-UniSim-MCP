@@ -1,0 +1,5 @@
+``UsdController_RATO`` class
+==============================
+
+.. autoclass:: unisimconnect.usdops.usdcontroller_rato.UsdController_RATO
+	:members:

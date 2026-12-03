@@ -1,0 +1,5 @@
+``UsdCompressOp`` class
+=========================
+
+.. autoclass:: unisimconnect.usdops.usdcompressop.UsdCompressOp
+	:members:

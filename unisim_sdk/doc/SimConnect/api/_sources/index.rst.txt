@@ -1,0 +1,116 @@
+USD API Python Reference
+========================
+
+.. toctree::
+   :maxdepth: 2
+   :caption: First Steps
+
+   install/install.rst
+
+.. toctree::
+   :maxdepth: 2
+   :caption: API Reference
+
+   api/usdapi.rst
+   api/usdeoapi.rst
+   api/integratorapi.rst
+   api/optimizerapi.rst
+   api/simcaseapi.rst
+   api/pdtapi.rst
+   api/basisapi.rst
+   api/fluidapi.rst
+   api/rawchartapi.rst
+   api/stripchartapi.rst
+   api/timebaseapi.rst
+   api/alarmapi.rst
+   api/alarmmanagerapi.rst
+
+.. toctree::
+   :maxdepth: 2
+   :caption: USD Unit Operation Reference
+
+   ops/usdadjustop.rst
+   ops/usdaemelectrolyzer.rst
+   ops/usdaircooler.rst
+   ops/usdalkalineelectrolyzer.rst
+   ops/usdaminefitter.rst
+   ops/usdbaghousefilter.rst
+   ops/usdbalanceop.rst
+   ops/usdblend.rst
+   ops/usdbooleancountdown.rst
+   ops/usdbooleancountup.rst
+   ops/usdbooleanoffdly.rst
+   ops/usdbooleanondly.rst
+   ops/usdbooleanand.rst
+   ops/usdbooleanlatch.rst
+   ops/usdbooleannot.rst
+   ops/usdbooleanor.rst
+   ops/usdbooleanxor.rst
+   ops/usdcauseandeffect.rst
+   ops/usdcentrifuge.rst
+   ops/usdcolumnop.rst
+   ops/usdcompressop.rst
+   ops/usdcontroller.rst
+   ops/usdcontroller_mpc.rst
+   ops/usdcontroller_rato.rst
+   ops/usdconversionreactor.rst
+   ops/usdconveyor.rst
+   ops/usdcoolerop.rst
+   ops/usdcrudefeeder.rst
+   ops/usdcrusher.rst
+   ops/usddelumperop.rst
+   ops/usddigitalpoint.rst
+   ops/usdequilibriumreactor.rst
+   ops/usdexpandop.rst
+   ops/usdfiredheater.rst
+   ops/usdfractop.rst
+   ops/usdgascyclone.rst
+   ops/usdgibbsreactor.rst
+   ops/usdheaterop.rst
+   ops/usdheatexch.rst
+   ops/usdkineticreactor.rst
+   ops/usdlngop.rst
+   ops/usdmembraneseparation.rst
+   ops/usdmixerop.rst
+   ops/usdpemelectrolyzer.rst
+   ops/usdpfreactor.rst
+   ops/usdpipesegment.rst
+   ops/usdprocessstream.rst
+   ops/usdpumpop.rst
+   ops/usdrecycle.rst
+   ops/usdreliefvalve.rst
+   ops/usdrotaryfilter.rst
+   ops/usdsaturateop.rst
+   ops/usdscreenoperation.rst
+   ops/usdselectorblock.rst
+   ops/usdseparator.rst
+   ops/usdsetoperation.rst
+   ops/usdsignalblock.rst
+   ops/usdsimplesolidsep.rst
+   ops/usdspreadsheetop.rst
+   ops/usdstreamcutterop.rst
+   ops/usdtee.rst
+   ops/usdtraysection.rst
+   ops/usdunitop.rst
+   ops/usdvalve.rst
+   ops/usdvirtualstreamoperation.rst
+
+.. toctree::
+   :maxdepth: 2
+   :caption: USD EO Unit Operation Reference
+
+   eo_ops/usdeocatalyticfixedbedreactor.rst
+   eo_ops/usdeocompressor.rst
+   eo_ops/usdeoexpander.rst
+   eo_ops/usdeomixer.rst
+   eo_ops/usdeonewseparator.rst
+   eo_ops/usdeopipe.rst
+   eo_ops/usdeoport.rst
+   eo_ops/usdeopump.rst
+   eo_ops/usdeorelieforifice.rst
+   eo_ops/usdeoreliefvalve.rst
+   eo_ops/usdeotee.rst
+   eo_ops/usdeounitop.rst
+   eo_ops/usdeovalve.rst
+
+* :ref:`genindex`

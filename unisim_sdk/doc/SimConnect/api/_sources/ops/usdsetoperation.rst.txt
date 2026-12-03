@@ -1,0 +1,5 @@
+``UsdSetOperation`` class
+===========================
+
+.. autoclass:: unisimconnect.usdops.usdsetoperation.UsdSetOperation
+	:members:

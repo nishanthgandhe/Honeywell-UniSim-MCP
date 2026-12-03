@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdKineticReactor class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdLngOp class" href="usdlngop.html" />
+    <link rel="prev" title="UsdHeatExch class" href="usdheatexch.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BalanceError"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.BalanceError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BaseComponent"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.BaseComponent</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BaseElevationToGround"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.BaseElevationToGround</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.Beta"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.Beta</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BetaDash"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.BetaDash</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BottomOfHeater"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.BottomOfHeater</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.Component"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.Component</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.EnableExplicitRxnCalculation"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.EnableExplicitRxnCalculation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardActivationEnergy"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.ForwardActivationEnergy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardActivationEnergyArray"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.ForwardActivationEnergyArray</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardFrequencyFactor"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.ForwardFrequencyFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardFrequencyFactorArray"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.ForwardFrequencyFactorArray</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.FractionCalculator"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.FractionCalculator</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyAvailableUA"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyAvailableUA</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyDutySP"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyDutySP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyDutySourceSelection"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyDutySourceSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyHeatCapacity"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyHeatCapacity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyInletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyInletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMaxDutyAvailable"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyMaxDutyAvailable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMaxMoleFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyMaxMoleFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMinDutyAvailable"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyMinDutyAvailable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMinMoleFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyMinMoleFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMoleFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyMoleFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyOutletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyOutletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyTemperatureApproach"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyTemperatureApproach</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyUtilityHoldUp"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HXDutyUtilityHoldUp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HeatFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HeatFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HvyLiqMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HvyLiqMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HvyLiqMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HvyLiqMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HvyLiqVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.HvyLiqVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.KineticCoeffA1"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.KineticCoeffA1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.KineticCoeffE1"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.KineticCoeffE1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LevelCalculator"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LevelCalculator</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidFlowControlMaxFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LiquidFlowControlMaxFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidFlowControlMinFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LiquidFlowControlMinFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidFlowSP"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LiquidFlowSP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LiquidMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LiquidMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMoleFraction"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LiquidMoleFraction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMoles"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LiquidMoles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidVolume"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LiquidVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.LiquidVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.MolecularWeight"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.MolecularWeight</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleDiameter"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.NozzleDiameter</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleElevationBase"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.NozzleElevationBase</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleElevationGround"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.NozzleElevationGround</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleElevationHeight"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.NozzleElevationHeight</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.PressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.PressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReactionHeat25C"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.ReactionHeat25C</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReactionPhaseForBasis"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.ReactionPhaseForBasis</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReverseActivationEnergy"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.ReverseActivationEnergy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReverseFrequencyFactor"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.ReverseFrequencyFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SSLiquidVolume"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.SSLiquidVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SelectedReaction"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.SelectedReaction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SeparatorType"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.SeparatorType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SinglePhaseFlag"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.SinglePhaseFlag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.StoichCoeff"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.StoichCoeff</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.TopOfHeater"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.TopOfHeater</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.TotalMoles"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.TotalMoles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.TypeOfHeater"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.TypeOfHeater</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UpdateColumnStageStream"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.UpdateColumnStageStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultBeta"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.UseDefaultBeta</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultBetaDash"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.UseDefaultBetaDash</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultFwdActivationEnergy"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.UseDefaultFwdActivationEnergy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultFwdFrequencyFactor"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.UseDefaultFwdFrequencyFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultRevActivationEnergy"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.UseDefaultRevActivationEnergy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultRevFrequencyFactor"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.UseDefaultRevFrequencyFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourFlowControlMaxFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VapourFlowControlMaxFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourFlowControlMinFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VapourFlowControlMinFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourFlowSP"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VapourFlowSP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VapourMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VapourMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourMoleFraction"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VapourMoleFraction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VapourVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VesselPressure"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VesselPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VesselTemperature"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VesselTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VesselType"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.VesselType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.Volume"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.Volume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.attach_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_EnergyStreamProduct"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.attach_EnergyStreamProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.attach_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_HvyLiqProduct"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.attach_HvyLiqProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_LiquidProduct"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.attach_LiquidProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_VapourProduct"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.attach_VapourProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.get_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_EnergyStreamProduct"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.get_EnergyStreamProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_FeedStreams"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.get_FeedStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_HvyLiqProduct"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.get_HvyLiqProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_LiquidProduct"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.get_LiquidProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_VapourProduct"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor.get_VapourProduct()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdkineticreactor.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdkineticreactor-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class<a class="headerlink" href="#usdkineticreactor-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdkineticreactor.</span></span><span class="sig-name descname"><span class="pre">UsdKineticReactor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD KineticReactor Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD KineticReactor Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor" title="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor" title="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BalanceError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BalanceError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BalanceError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor BalanceError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BaseComponent">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BaseComponent</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BaseComponent" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor BaseComponent.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BaseElevationToGround">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BaseElevationToGround</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BaseElevationToGround" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor BaseElevationToGround.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.Beta">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Beta</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.Beta" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor Beta.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BetaDash">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BetaDash</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BetaDash" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor BetaDash.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BottomOfHeater">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomOfHeater</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.BottomOfHeater" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor BottomOfHeater.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.Component">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Component</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.Component" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor Component.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.EnableExplicitRxnCalculation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnableExplicitRxnCalculation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.EnableExplicitRxnCalculation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor EnableExplicitRxnCalculation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardActivationEnergy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ForwardActivationEnergy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardActivationEnergy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor ForwardActivationEnergy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardActivationEnergyArray">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ForwardActivationEnergyArray</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardActivationEnergyArray" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor ForwardActivationEnergyArray.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardFrequencyFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ForwardFrequencyFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardFrequencyFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor ForwardFrequencyFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardFrequencyFactorArray">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ForwardFrequencyFactorArray</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ForwardFrequencyFactorArray" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor ForwardFrequencyFactorArray.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.FractionCalculator">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FractionCalculator</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.FractionCalculator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor FractionCalculator.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyAvailableUA">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyAvailableUA</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyAvailableUA" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyAvailableUA.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyDutySP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyDutySP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyDutySP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyDutySP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyDutySourceSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyDutySourceSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyDutySourceSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyDutySourceSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyHeatCapacity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyHeatCapacity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyHeatCapacity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyHeatCapacity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyInletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyInletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyInletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyInletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMaxDutyAvailable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMaxDutyAvailable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMaxDutyAvailable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyMaxDutyAvailable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMaxMoleFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMaxMoleFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMaxMoleFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyMaxMoleFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMinDutyAvailable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMinDutyAvailable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMinDutyAvailable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyMinDutyAvailable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMinMoleFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMinMoleFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMinMoleFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyMinMoleFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMoleFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMoleFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyMoleFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyMoleFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyOutletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyOutletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyOutletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyOutletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyTemperatureApproach">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyTemperatureApproach</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyTemperatureApproach" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyTemperatureApproach.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyUtilityHoldUp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyUtilityHoldUp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HXDutyUtilityHoldUp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HXDutyUtilityHoldUp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HeatFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HeatFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HeatFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HvyLiqMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HvyLiqMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HvyLiqMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HvyLiqMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HvyLiqMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HvyLiqMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HvyLiqMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HvyLiqMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HvyLiqVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HvyLiqVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.HvyLiqVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor HvyLiqVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.KineticCoeffA1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">KineticCoeffA1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.KineticCoeffA1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor KineticCoeffA1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.KineticCoeffE1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">KineticCoeffE1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.KineticCoeffE1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor KineticCoeffE1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LevelCalculator">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LevelCalculator</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LevelCalculator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LevelCalculator.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidFlowControlMaxFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidFlowControlMaxFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidFlowControlMaxFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LiquidFlowControlMaxFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidFlowControlMinFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidFlowControlMinFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidFlowControlMinFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LiquidFlowControlMinFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidFlowSP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidFlowSP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidFlowSP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LiquidFlowSP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LiquidMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LiquidMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMoleFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMoleFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMoleFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LiquidMoleFraction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMoles">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMoles</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidMoles" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LiquidMoles.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LiquidVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.LiquidVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor LiquidVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.MolecularWeight">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MolecularWeight</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.MolecularWeight" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor MolecularWeight.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleDiameter">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NozzleDiameter</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleDiameter" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor NozzleDiameter.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleElevationBase">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NozzleElevationBase</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleElevationBase" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor NozzleElevationBase.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleElevationGround">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NozzleElevationGround</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleElevationGround" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor NozzleElevationGround.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleElevationHeight">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NozzleElevationHeight</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.NozzleElevationHeight" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor NozzleElevationHeight.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.PressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.PressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor PressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReactionHeat25C">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionHeat25C</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReactionHeat25C" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor ReactionHeat25C.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReactionPhaseForBasis">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionPhaseForBasis</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReactionPhaseForBasis" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor ReactionPhaseForBasis.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReverseActivationEnergy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReverseActivationEnergy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReverseActivationEnergy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor ReverseActivationEnergy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReverseFrequencyFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReverseFrequencyFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.ReverseFrequencyFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor ReverseFrequencyFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SSLiquidVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SSLiquidVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SSLiquidVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor SSLiquidVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SelectedReaction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SelectedReaction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SelectedReaction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor SelectedReaction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SeparatorType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SeparatorType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SeparatorType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor SeparatorType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SinglePhaseFlag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SinglePhaseFlag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.SinglePhaseFlag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor SinglePhaseFlag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.StoichCoeff">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StoichCoeff</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.StoichCoeff" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor StoichCoeff.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.TopOfHeater">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopOfHeater</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.TopOfHeater" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor TopOfHeater.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.TotalMoles">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TotalMoles</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.TotalMoles" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor TotalMoles.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.TypeOfHeater">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TypeOfHeater</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.TypeOfHeater" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor TypeOfHeater.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UpdateColumnStageStream">
+<span class="sig-name descname"><span class="pre">UpdateColumnStageStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.UpdateColumnStageStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UpdateColumnStageStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the KineticReactor UpdateColumnStageStream message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultBeta">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultBeta</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultBeta" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor UseDefaultBeta.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultBetaDash">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultBetaDash</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultBetaDash" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor UseDefaultBetaDash.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultFwdActivationEnergy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultFwdActivationEnergy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultFwdActivationEnergy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor UseDefaultFwdActivationEnergy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultFwdFrequencyFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultFwdFrequencyFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultFwdFrequencyFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor UseDefaultFwdFrequencyFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultRevActivationEnergy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultRevActivationEnergy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultRevActivationEnergy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor UseDefaultRevActivationEnergy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultRevFrequencyFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultRevFrequencyFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.UseDefaultRevFrequencyFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor UseDefaultRevFrequencyFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourFlowControlMaxFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourFlowControlMaxFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourFlowControlMaxFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VapourFlowControlMaxFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourFlowControlMinFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourFlowControlMinFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourFlowControlMinFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VapourFlowControlMinFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourFlowSP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourFlowSP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourFlowSP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VapourFlowSP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VapourMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VapourMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourMoleFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMoleFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourMoleFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VapourMoleFraction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VapourVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VapourVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VesselPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VesselPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VesselPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VesselPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VesselTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VesselTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VesselTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VesselTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VesselType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VesselType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.VesselType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor VesselType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.Volume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Volume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.Volume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the KineticReactor Volume.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_EnergyStream">
+<span class="sig-name descname"><span class="pre">attach_EnergyStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.attach_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EnergyStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_EnergyStreamProduct">
+<span class="sig-name descname"><span class="pre">attach_EnergyStreamProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.attach_EnergyStreamProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_EnergyStreamProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EnergyStreamProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_FeedStream">
+<span class="sig-name descname"><span class="pre">attach_FeedStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.attach_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set FeedStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_HvyLiqProduct">
+<span class="sig-name descname"><span class="pre">attach_HvyLiqProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.attach_HvyLiqProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_HvyLiqProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set HvyLiqProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_LiquidProduct">
+<span class="sig-name descname"><span class="pre">attach_LiquidProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.attach_LiquidProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_LiquidProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set LiquidProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_VapourProduct">
+<span class="sig-name descname"><span class="pre">attach_VapourProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.attach_VapourProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.attach_VapourProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set VapourProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_EnergyStream">
+<span class="sig-name descname"><span class="pre">get_EnergyStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.get_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_EnergyStreamProduct">
+<span class="sig-name descname"><span class="pre">get_EnergyStreamProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.get_EnergyStreamProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_EnergyStreamProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_FeedStreams">
+<span class="sig-name descname"><span class="pre">get_FeedStreams</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.get_FeedStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_FeedStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_HvyLiqProduct">
+<span class="sig-name descname"><span class="pre">get_HvyLiqProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.get_HvyLiqProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_HvyLiqProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_LiquidProduct">
+<span class="sig-name descname"><span class="pre">get_LiquidProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.get_LiquidProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_LiquidProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_VapourProduct">
+<span class="sig-name descname"><span class="pre">get_VapourProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdkineticreactor.html#UsdKineticReactor.get_VapourProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdkineticreactor.UsdKineticReactor.get_VapourProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdheatexch.html" class="btn btn-neutral float-left" title="UsdHeatExch class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdlngop.html" class="btn btn-neutral float-right" title="UsdLngOp class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

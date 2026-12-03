@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdEquilibriumReactor class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdExpandOp class" href="usdexpandop.html" />
+    <link rel="prev" title="UsdDigitalPoint class" href="usddigitalpoint.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.BottomOfHeater"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.BottomOfHeater</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.EquilibriumConstant"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.EquilibriumConstant</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FixedKEq"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.FixedKEq</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionApproachCoefficientC0"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.FractionApproachCoefficientC0</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionApproachCoefficientC1"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.FractionApproachCoefficientC1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionApproachCoefficientC2"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.FractionApproachCoefficientC2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionCalculator"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.FractionCalculator</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyAvailableUA"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyAvailableUA</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyDutySP"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyDutySP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyDutySourceSelection"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyDutySourceSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyHeatCapacity"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyHeatCapacity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyInletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyInletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMaxDutyAvailable"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyMaxDutyAvailable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMaxMoleFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyMaxMoleFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMinDutyAvailable"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyMinDutyAvailable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMinMoleFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyMinMoleFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMoleFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyMoleFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyOutletTemperature"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyOutletTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyTemperatureApproach"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyTemperatureApproach</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyUtilityHoldUp"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HXDutyUtilityHoldUp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HeatFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HeatFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HeaterType"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HeaterType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HvyLiqMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HvyLiqMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HvyLiqMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HvyLiqMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HvyLiqVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.HvyLiqVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.KeqInKeqVsTempTable"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.KeqInKeqVsTempTable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LevelCalculator"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LevelCalculator</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidFlowControlMaxFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LiquidFlowControlMaxFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidFlowControlMinFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LiquidFlowControlMinFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidFlowSP"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LiquidFlowSP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LiquidMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LiquidMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMoleFraction"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LiquidMoleFraction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMoles"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LiquidMoles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidVolume"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LiquidVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LiquidVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnA"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LnKEqnA</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnB"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LnKEqnB</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnC"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LnKEqnC</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnD"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LnKEqnD</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnE"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LnKEqnE</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnF"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LnKEqnF</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnG"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LnKEqnG</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnH"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LnKEqnH</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LowerRegressionTemperatureInKeqTable"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.LowerRegressionTemperatureInKeqTable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.PressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.PressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionBalanceError"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionBalanceError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionBasis"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionBasis</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionComponentMoleWt"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionComponentMoleWt</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionHeat25C"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionHeat25C</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionKCalc"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionKCalc</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionLnKSource"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionLnKSource</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionMaxTemperature"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionMaxTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionMinTemperature"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionMinTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionPctError"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionPctError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionPhase"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionPhase</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionStoichCoeff"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.ReactionStoichCoeff</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SSLiquidVolume"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.SSLiquidVolume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SelectedReaction"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.SelectedReaction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SeparatorType"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.SeparatorType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SinglePhaseFlag"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.SinglePhaseFlag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TemperatureApproachForSelectedReaction"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.TemperatureApproachForSelectedReaction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TemperatureApproaches"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.TemperatureApproaches</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TemperatureInKeqVsTempTable"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.TemperatureInKeqVsTempTable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TopOfHeater"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.TopOfHeater</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TotalMoles"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.TotalMoles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UpdateColumnStageStream"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UpdateColumnStageStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UpperRegressionTemperatureInKeqTable"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UpperRegressionTemperatureInKeqTable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultALnKEqn"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultALnKEqn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultBLnKEqn"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultBLnKEqn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultC1"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultC1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultC2"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultC2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultCLnKEqn"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultCLnKEqn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultCo"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultCo</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultDLnKEqn"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultDLnKEqn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultELnKEqn"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultELnKEqn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultFLnKEqn"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultFLnKEqn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultGLnKEqn"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultGLnKEqn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultHLnKEqn"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultHLnKEqn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultTemperatureApproach"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.UseDefaultTemperatureApproach</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourFlowControlMaxFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VapourFlowControlMaxFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourFlowControlMinFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VapourFlowControlMinFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourFlowSP"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VapourFlowSP</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VapourMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VapourMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourMoleFraction"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VapourMoleFraction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourVolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VapourVolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VesselPressure"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VesselPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VesselTemperature"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VesselTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VesselType"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.VesselType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.Volume"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.Volume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.attach_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_EnergyStreamProduct"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.attach_EnergyStreamProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.attach_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_HvyLiqProduct"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.attach_HvyLiqProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_LiquidProduct"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.attach_LiquidProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_VapourProduct"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.attach_VapourProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_EnergyStream"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.get_EnergyStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_EnergyStreamProduct"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.get_EnergyStreamProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_FeedStreams"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.get_FeedStreams()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_HvyLiqProduct"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.get_HvyLiqProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_LiquidProduct"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.get_LiquidProduct()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_VapourProduct"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor.get_VapourProduct()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdequilibriumreactor.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdequilibriumreactor-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class<a class="headerlink" href="#usdequilibriumreactor-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdequilibriumreactor.</span></span><span class="sig-name descname"><span class="pre">UsdEquilibriumReactor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD EquilibriumReactor Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD EquilibriumReactor Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor" title="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor" title="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.BottomOfHeater">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BottomOfHeater</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.BottomOfHeater" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor BottomOfHeater.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.EquilibriumConstant">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EquilibriumConstant</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.EquilibriumConstant" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor EquilibriumConstant.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FixedKEq">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FixedKEq</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FixedKEq" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor FixedKEq.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionApproachCoefficientC0">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FractionApproachCoefficientC0</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionApproachCoefficientC0" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor FractionApproachCoefficientC0.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionApproachCoefficientC1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FractionApproachCoefficientC1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionApproachCoefficientC1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor FractionApproachCoefficientC1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionApproachCoefficientC2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FractionApproachCoefficientC2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionApproachCoefficientC2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor FractionApproachCoefficientC2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionCalculator">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FractionCalculator</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.FractionCalculator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor FractionCalculator.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyAvailableUA">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyAvailableUA</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyAvailableUA" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyAvailableUA.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyDutySP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyDutySP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyDutySP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyDutySP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyDutySourceSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyDutySourceSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyDutySourceSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyDutySourceSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyHeatCapacity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyHeatCapacity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyHeatCapacity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyHeatCapacity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyInletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyInletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyInletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyInletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMaxDutyAvailable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMaxDutyAvailable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMaxDutyAvailable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyMaxDutyAvailable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMaxMoleFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMaxMoleFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMaxMoleFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyMaxMoleFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMinDutyAvailable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMinDutyAvailable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMinDutyAvailable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyMinDutyAvailable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMinMoleFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMinMoleFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMinMoleFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyMinMoleFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMoleFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyMoleFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyMoleFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyMoleFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyOutletTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyOutletTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyOutletTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyOutletTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyTemperatureApproach">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyTemperatureApproach</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyTemperatureApproach" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyTemperatureApproach.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyUtilityHoldUp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HXDutyUtilityHoldUp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HXDutyUtilityHoldUp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HXDutyUtilityHoldUp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HeatFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HeatFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HeatFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HeaterType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeaterType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HeaterType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HeaterType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HvyLiqMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HvyLiqMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HvyLiqMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HvyLiqMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HvyLiqMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HvyLiqMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HvyLiqMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HvyLiqMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HvyLiqVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HvyLiqVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.HvyLiqVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor HvyLiqVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.KeqInKeqVsTempTable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">KeqInKeqVsTempTable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.KeqInKeqVsTempTable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor KeqInKeqVsTempTable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LevelCalculator">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LevelCalculator</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LevelCalculator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LevelCalculator.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidFlowControlMaxFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidFlowControlMaxFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidFlowControlMaxFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LiquidFlowControlMaxFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidFlowControlMinFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidFlowControlMinFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidFlowControlMinFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LiquidFlowControlMinFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidFlowSP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidFlowSP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidFlowSP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LiquidFlowSP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LiquidMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LiquidMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMoleFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMoleFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMoleFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LiquidMoleFraction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMoles">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidMoles</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidMoles" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LiquidMoles.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LiquidVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LiquidVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LiquidVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LiquidVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnA">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LnKEqnA</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnA" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LnKEqnA.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnB">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LnKEqnB</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnB" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LnKEqnB.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnC">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LnKEqnC</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnC" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LnKEqnC.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnD">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LnKEqnD</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnD" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LnKEqnD.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnE">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LnKEqnE</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnE" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LnKEqnE.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnF">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LnKEqnF</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnF" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LnKEqnF.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnG">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LnKEqnG</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnG" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LnKEqnG.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnH">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LnKEqnH</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LnKEqnH" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LnKEqnH.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LowerRegressionTemperatureInKeqTable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LowerRegressionTemperatureInKeqTable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.LowerRegressionTemperatureInKeqTable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor LowerRegressionTemperatureInKeqTable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.PressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.PressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor PressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionBalanceError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionBalanceError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionBalanceError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionBalanceError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionBasis">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionBasis</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionBasis" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionBasis.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionComponentMoleWt">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionComponentMoleWt</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionComponentMoleWt" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionComponentMoleWt.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionHeat25C">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionHeat25C</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionHeat25C" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionHeat25C.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionKCalc">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionKCalc</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionKCalc" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionKCalc.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionLnKSource">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionLnKSource</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionLnKSource" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionLnKSource.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionMaxTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionMaxTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionMaxTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionMaxTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionMinTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionMinTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionMinTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionMinTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionPctError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionPctError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionPctError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionPctError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionPhase">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionPhase</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionPhase" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionPhase.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionStoichCoeff">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReactionStoichCoeff</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.ReactionStoichCoeff" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor ReactionStoichCoeff.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SSLiquidVolume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SSLiquidVolume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SSLiquidVolume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor SSLiquidVolume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SelectedReaction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SelectedReaction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SelectedReaction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor SelectedReaction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SeparatorType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SeparatorType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SeparatorType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor SeparatorType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SinglePhaseFlag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SinglePhaseFlag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.SinglePhaseFlag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor SinglePhaseFlag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TemperatureApproachForSelectedReaction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TemperatureApproachForSelectedReaction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TemperatureApproachForSelectedReaction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor TemperatureApproachForSelectedReaction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TemperatureApproaches">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TemperatureApproaches</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TemperatureApproaches" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor TemperatureApproaches.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TemperatureInKeqVsTempTable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TemperatureInKeqVsTempTable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TemperatureInKeqVsTempTable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor TemperatureInKeqVsTempTable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TopOfHeater">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TopOfHeater</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TopOfHeater" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor TopOfHeater.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TotalMoles">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TotalMoles</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.TotalMoles" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor TotalMoles.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UpdateColumnStageStream">
+<span class="sig-name descname"><span class="pre">UpdateColumnStageStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.UpdateColumnStageStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UpdateColumnStageStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the EquilibriumReactor UpdateColumnStageStream message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UpperRegressionTemperatureInKeqTable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UpperRegressionTemperatureInKeqTable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UpperRegressionTemperatureInKeqTable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UpperRegressionTemperatureInKeqTable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultALnKEqn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultALnKEqn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultALnKEqn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultALnKEqn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultBLnKEqn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultBLnKEqn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultBLnKEqn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultBLnKEqn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultC1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultC1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultC1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultC1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultC2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultC2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultC2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultC2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultCLnKEqn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultCLnKEqn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultCLnKEqn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultCLnKEqn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultCo">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultCo</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultCo" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultCo.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultDLnKEqn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultDLnKEqn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultDLnKEqn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultDLnKEqn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultELnKEqn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultELnKEqn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultELnKEqn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultELnKEqn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultFLnKEqn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultFLnKEqn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultFLnKEqn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultFLnKEqn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultGLnKEqn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultGLnKEqn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultGLnKEqn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultGLnKEqn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultHLnKEqn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultHLnKEqn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultHLnKEqn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultHLnKEqn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultTemperatureApproach">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultTemperatureApproach</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.UseDefaultTemperatureApproach" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor UseDefaultTemperatureApproach.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourFlowControlMaxFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourFlowControlMaxFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourFlowControlMaxFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VapourFlowControlMaxFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourFlowControlMinFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourFlowControlMinFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourFlowControlMinFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VapourFlowControlMinFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourFlowSP">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourFlowSP</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourFlowSP" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VapourFlowSP.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VapourMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VapourMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourMoleFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourMoleFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourMoleFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VapourMoleFraction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourVolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourVolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VapourVolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VapourVolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VesselPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VesselPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VesselPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VesselPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VesselTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VesselTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VesselTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VesselTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VesselType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VesselType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.VesselType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor VesselType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.Volume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Volume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.Volume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the EquilibriumReactor Volume.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_EnergyStream">
+<span class="sig-name descname"><span class="pre">attach_EnergyStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.attach_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EnergyStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_EnergyStreamProduct">
+<span class="sig-name descname"><span class="pre">attach_EnergyStreamProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.attach_EnergyStreamProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_EnergyStreamProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EnergyStreamProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_FeedStream">
+<span class="sig-name descname"><span class="pre">attach_FeedStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.attach_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set FeedStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_HvyLiqProduct">
+<span class="sig-name descname"><span class="pre">attach_HvyLiqProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.attach_HvyLiqProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_HvyLiqProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set HvyLiqProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_LiquidProduct">
+<span class="sig-name descname"><span class="pre">attach_LiquidProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.attach_LiquidProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_LiquidProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set LiquidProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_VapourProduct">
+<span class="sig-name descname"><span class="pre">attach_VapourProduct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.attach_VapourProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.attach_VapourProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set VapourProduct</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_EnergyStream">
+<span class="sig-name descname"><span class="pre">get_EnergyStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.get_EnergyStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_EnergyStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_EnergyStreamProduct">
+<span class="sig-name descname"><span class="pre">get_EnergyStreamProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.get_EnergyStreamProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_EnergyStreamProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_FeedStreams">
+<span class="sig-name descname"><span class="pre">get_FeedStreams</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.get_FeedStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_FeedStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_HvyLiqProduct">
+<span class="sig-name descname"><span class="pre">get_HvyLiqProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.get_HvyLiqProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_HvyLiqProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_LiquidProduct">
+<span class="sig-name descname"><span class="pre">get_LiquidProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.get_LiquidProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_LiquidProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_VapourProduct">
+<span class="sig-name descname"><span class="pre">get_VapourProduct</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdequilibriumreactor.html#UsdEquilibriumReactor.get_VapourProduct"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdequilibriumreactor.UsdEquilibriumReactor.get_VapourProduct" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usddigitalpoint.html" class="btn btn-neutral float-left" title="UsdDigitalPoint class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdexpandop.html" class="btn btn-neutral float-right" title="UsdExpandOp class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

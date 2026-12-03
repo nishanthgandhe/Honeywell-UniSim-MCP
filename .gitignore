@@ -1,0 +1,16 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# UniSim API runtime log
+*.log
+
+# Large proprietary Honeywell binaries/installers from the SDK (keep locally, don't redistribute)
+unisim_sdk/*.exe
+unisim_sdk/*.whl
+unisim_sdk/*.zip
+unisim_sdk/simserver/*.exe
+unisim_sdk/simserver/*.msi
+*.xlsx

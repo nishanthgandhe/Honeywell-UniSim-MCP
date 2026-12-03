@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdVirtualstreamOperation class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdEoCatalyticFixedBedReactor class" href="../eo_ops/usdeocatalyticfixedbedreactor.html" />
+    <link rel="prev" title="UsdValve class" href="usdvalve.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ControlPeriod"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ControlPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ControlStepSize"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ControlStepSize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EnthalpyMultiplier"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.EnthalpyMultiplier</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EnthalpyOffset"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.EnthalpyOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EnthalpySelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.EnthalpySelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EntropyMultiplier"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.EntropyMultiplier</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EntropyOffset"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.EntropyOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EntropySelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.EntropySelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ExcludeFromColdInitialize"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ExcludeFromColdInitialize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.HeatFlowMultiplier"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.HeatFlowMultiplier</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.HeatFlowOffset"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.HeatFlowOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.HeatFlowSelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.HeatFlowSelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.IdealLiqVolFlowMultiplier"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.IdealLiqVolFlowMultiplier</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.IdealLiqVolFlowOffset"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.IdealLiqVolFlowOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.IdealLiqVolFlowSelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.IdealLiqVolFlowSelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LocalPSDMinParticleSizeWhichTracksSelectedSolidComponent"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.LocalPSDMinParticleSizeWhichTracksSelectedSolidComponent</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LocalPSDParticleSizeWhichTracksSelectedSolidComponent"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.LocalPSDParticleSizeWhichTracksSelectedSolidComponent</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LocalPSDPercentageOfParticlesInTheSizeRangeWhichTracksSelectedSolidComponent"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.LocalPSDPercentageOfParticlesInTheSizeRangeWhichTracksSelectedSolidComponent</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LockedOut"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.LockedOut</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MasFlowMultiplier"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.MasFlowMultiplier</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MasFlowOffset"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.MasFlowOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MasFlowSelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.MasFlowSelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MolFlowMultiplier"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.MolFlowMultiplier</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MolFlowOffset"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.MolFlowOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MolFlowSelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.MolFlowSelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PressMultiplier"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.PressMultiplier</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PressOffset"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.PressOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PressSelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.PressSelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PropagateLocalPSDToTheSelectedTargetStream"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.PropagateLocalPSDToTheSelectedTargetStream</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceEnthalpy"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceEnthalpy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceHeatFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceHeatFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceMolarEntropy"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceMolarEntropy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceName"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferencePressure"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferencePressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceStdIdealLiqVolFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceStdIdealLiqVolFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceStdLiqVolFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceStdLiqVolFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceTemperature"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceVapourFraction"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.ReferenceVapourFraction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.StdLiqVolFlowMultiplier"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.StdLiqVolFlowMultiplier</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.StdLiqVolFlowOffset"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.StdLiqVolFlowOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.StdLiqVolFlowSelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.StdLiqVolFlowSelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.Tagged"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.Tagged</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetEnthalpy"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetEnthalpy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetHeatFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetHeatFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetMassFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetMassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetMolarEntropy"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetMolarEntropy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetMolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetMolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetName"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetPressure"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetStdIdealLiqVolFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetStdIdealLiqVolFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetStdLiqVolFlow"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetStdLiqVolFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetTemperature"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetVapourFraction"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TargetVapourFraction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TempMultiplier"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TempMultiplier</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TempOffset"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TempOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TempSelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TempSelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TransferComposition1"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.TransferComposition1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.UseDefaultPeriods"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.UseDefaultPeriods</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.VapFracSelect"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.VapFracSelect</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.attach_ReferenceStream"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.attach_ReferenceStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.attach_TargetStream"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.attach_TargetStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.get_ReferenceStream"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.get_ReferenceStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.get_TargetStreams"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation.get_TargetStreams()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdvirtualstreamoperation.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdvirtualstreamoperation-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class<a class="headerlink" href="#usdvirtualstreamoperation-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdvirtualstreamoperation.</span></span><span class="sig-name descname"><span class="pre">UsdVirtualstreamOperation</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvirtualstreamoperation.html#UsdVirtualstreamOperation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD VirtualstreamOperation Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD VirtualstreamOperation Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation" title="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation" title="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ControlPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ControlPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ControlPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ControlStepSize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlStepSize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ControlStepSize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ControlStepSize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EnthalpyMultiplier">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnthalpyMultiplier</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EnthalpyMultiplier" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation EnthalpyMultiplier.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EnthalpyOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnthalpyOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EnthalpyOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation EnthalpyOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EnthalpySelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnthalpySelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EnthalpySelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation EnthalpySelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EntropyMultiplier">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EntropyMultiplier</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EntropyMultiplier" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation EntropyMultiplier.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EntropyOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EntropyOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EntropyOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation EntropyOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EntropySelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EntropySelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.EntropySelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation EntropySelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ExcludeFromColdInitialize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExcludeFromColdInitialize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ExcludeFromColdInitialize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ExcludeFromColdInitialize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.HeatFlowMultiplier">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatFlowMultiplier</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.HeatFlowMultiplier" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation HeatFlowMultiplier.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.HeatFlowOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatFlowOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.HeatFlowOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation HeatFlowOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.HeatFlowSelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HeatFlowSelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.HeatFlowSelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation HeatFlowSelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.IdealLiqVolFlowMultiplier">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IdealLiqVolFlowMultiplier</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.IdealLiqVolFlowMultiplier" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation IdealLiqVolFlowMultiplier.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.IdealLiqVolFlowOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IdealLiqVolFlowOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.IdealLiqVolFlowOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation IdealLiqVolFlowOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.IdealLiqVolFlowSelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IdealLiqVolFlowSelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.IdealLiqVolFlowSelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation IdealLiqVolFlowSelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LocalPSDMinParticleSizeWhichTracksSelectedSolidComponent">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LocalPSDMinParticleSizeWhichTracksSelectedSolidComponent</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LocalPSDMinParticleSizeWhichTracksSelectedSolidComponent" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation LocalPSDMinParticleSizeWhichTracksSelectedSolidComponent.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LocalPSDParticleSizeWhichTracksSelectedSolidComponent">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LocalPSDParticleSizeWhichTracksSelectedSolidComponent</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LocalPSDParticleSizeWhichTracksSelectedSolidComponent" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation LocalPSDParticleSizeWhichTracksSelectedSolidComponent.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LocalPSDPercentageOfParticlesInTheSizeRangeWhichTracksSelectedSolidComponent">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LocalPSDPercentageOfParticlesInTheSizeRangeWhichTracksSelectedSolidComponent</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LocalPSDPercentageOfParticlesInTheSizeRangeWhichTracksSelectedSolidComponent" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation LocalPSDPercentageOfParticlesInTheSizeRangeWhichTracksSelectedSolidComponent.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LockedOut">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LockedOut</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.LockedOut" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation LockedOut.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MasFlowMultiplier">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MasFlowMultiplier</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MasFlowMultiplier" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation MasFlowMultiplier.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MasFlowOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MasFlowOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MasFlowOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation MasFlowOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MasFlowSelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MasFlowSelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MasFlowSelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation MasFlowSelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MolFlowMultiplier">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MolFlowMultiplier</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MolFlowMultiplier" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation MolFlowMultiplier.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MolFlowOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MolFlowOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MolFlowOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation MolFlowOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MolFlowSelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MolFlowSelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.MolFlowSelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation MolFlowSelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PressMultiplier">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressMultiplier</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PressMultiplier" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation PressMultiplier.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PressOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PressOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation PressOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PressSelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressSelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PressSelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation PressSelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PropagateLocalPSDToTheSelectedTargetStream">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PropagateLocalPSDToTheSelectedTargetStream</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.PropagateLocalPSDToTheSelectedTargetStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation PropagateLocalPSDToTheSelectedTargetStream.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceEnthalpy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceEnthalpy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceEnthalpy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceEnthalpy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceHeatFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceHeatFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceHeatFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceHeatFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceMolarEntropy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceMolarEntropy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceMolarEntropy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceMolarEntropy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferencePressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferencePressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferencePressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferencePressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceStdIdealLiqVolFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceStdIdealLiqVolFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceStdIdealLiqVolFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceStdIdealLiqVolFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceStdLiqVolFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceStdLiqVolFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceStdLiqVolFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceStdLiqVolFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceVapourFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceVapourFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.ReferenceVapourFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation ReferenceVapourFraction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.StdLiqVolFlowMultiplier">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StdLiqVolFlowMultiplier</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.StdLiqVolFlowMultiplier" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation StdLiqVolFlowMultiplier.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.StdLiqVolFlowOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StdLiqVolFlowOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.StdLiqVolFlowOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation StdLiqVolFlowOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.StdLiqVolFlowSelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StdLiqVolFlowSelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.StdLiqVolFlowSelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation StdLiqVolFlowSelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.Tagged">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Tagged</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.Tagged" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation Tagged.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetEnthalpy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetEnthalpy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetEnthalpy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetEnthalpy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetHeatFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetHeatFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetHeatFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetHeatFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetMassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetMassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetMassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetMassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetMolarEntropy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetMolarEntropy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetMolarEntropy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetMolarEntropy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetMolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetMolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetMolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetMolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetStdIdealLiqVolFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetStdIdealLiqVolFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetStdIdealLiqVolFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetStdIdealLiqVolFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetStdLiqVolFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetStdLiqVolFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetStdLiqVolFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetStdLiqVolFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetVapourFraction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TargetVapourFraction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TargetVapourFraction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TargetVapourFraction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TempMultiplier">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TempMultiplier</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TempMultiplier" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TempMultiplier.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TempOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TempOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TempOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TempOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TempSelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TempSelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TempSelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TempSelect.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TransferComposition1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TransferComposition1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.TransferComposition1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation TransferComposition1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.UseDefaultPeriods">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultPeriods</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.UseDefaultPeriods" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation UseDefaultPeriods.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.VapFracSelect">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapFracSelect</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.VapFracSelect" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the VirtualstreamOperation VapFracSelect.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.attach_ReferenceStream">
+<span class="sig-name descname"><span class="pre">attach_ReferenceStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvirtualstreamoperation.html#UsdVirtualstreamOperation.attach_ReferenceStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.attach_ReferenceStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set ReferenceStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.attach_TargetStream">
+<span class="sig-name descname"><span class="pre">attach_TargetStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvirtualstreamoperation.html#UsdVirtualstreamOperation.attach_TargetStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.attach_TargetStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set TargetStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p></li>
+<li><p><strong>index</strong> (<em>int</em>) – Index to insert at</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.get_ReferenceStream">
+<span class="sig-name descname"><span class="pre">get_ReferenceStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvirtualstreamoperation.html#UsdVirtualstreamOperation.get_ReferenceStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.get_ReferenceStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.get_TargetStreams">
+<span class="sig-name descname"><span class="pre">get_TargetStreams</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvirtualstreamoperation.html#UsdVirtualstreamOperation.get_TargetStreams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvirtualstreamoperation.UsdVirtualstreamOperation.get_TargetStreams" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdvalve.html" class="btn btn-neutral float-left" title="UsdValve class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../eo_ops/usdeocatalyticfixedbedreactor.html" class="btn btn-neutral float-right" title="UsdEoCatalyticFixedBedReactor class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

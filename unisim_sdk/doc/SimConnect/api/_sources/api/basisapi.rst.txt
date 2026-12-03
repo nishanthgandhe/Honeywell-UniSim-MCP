@@ -1,0 +1,5 @@
+``BasisManager`` class
+======================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesignapi.BasisManager
+   :members:

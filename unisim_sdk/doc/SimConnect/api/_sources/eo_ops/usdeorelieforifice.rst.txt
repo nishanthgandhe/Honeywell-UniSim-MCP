@@ -1,0 +1,5 @@
+``UsdEoReliefOrifice`` class
+==============================
+
+.. autoclass:: unisimconnect.usdopseo.usdeorelieforifice.UsdEoReliefOrifice
+	:members:

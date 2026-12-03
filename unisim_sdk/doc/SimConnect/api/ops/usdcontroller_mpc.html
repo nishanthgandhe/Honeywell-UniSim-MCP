@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdController_MPC class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdController_RATO class" href="usdcontroller_rato.html" />
+    <link rel="prev" title="UsdController class" href="usdcontroller.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmDeadband"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.AlarmDeadband</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmHighHighLevels"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.AlarmHighHighLevels</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmHighLevels"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.AlarmHighLevels</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmLowLevels"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.AlarmLowLevels</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmLowLowLevels"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.AlarmLowLowLevels</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmSignalIndex"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.AlarmSignalIndex</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmSignalTypes"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.AlarmSignalTypes</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmSignalValue"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.AlarmSignalValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmStatusResults"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.AlarmStatusResults</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Algorithm"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.Algorithm</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CallUpVariableNavigator"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.CallUpVariableNavigator()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControlHorizon"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ControlHorizon</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControlPeriod"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ControlPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControlStepSize"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ControlStepSize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControllerMode"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ControllerMode</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CtrlModeForFaceplate"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.CtrlModeForFaceplate</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CurrentAlarmSignal"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.CurrentAlarmSignal</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CurrentMPCModel"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.CurrentMPCModel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CurrentSPSignal"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.CurrentSPSignal</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.DvIndex"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.DvIndex</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.EnableMPCModifications"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.EnableMPCModifications</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.EnableOPLimitsInManual"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.EnableOPLimitsInManual</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.EnableRemoteSp"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.EnableRemoteSp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ExcludeFromColdInitialize"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ExcludeFromColdInitialize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ExecutionMode"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ExecutionMode</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FacePlateOutputValue"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FacePlateOutputValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FacePlatePvValue"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FacePlatePvValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FacePlateSpValue"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FacePlateSpValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FilterActive"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FilterActive</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FilterTime"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FilterTime</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelDelay"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FirstOrderModelDelay</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelGain"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FirstOrderModelGain</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelProcessDelays"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FirstOrderModelProcessDelays</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelProcessGains"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FirstOrderModelProcessGains</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelProcessTimeConstants"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FirstOrderModelProcessTimeConstants</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelTimeConstant"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.FirstOrderModelTimeConstant</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToHideUnits"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ForceFacePlateToHideUnits()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToHideValues"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ForceFacePlateToHideValues()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToShowUnits"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ForceFacePlateToShowUnits()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToShowValues"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ForceFacePlateToShowValues()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.GammaU"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.GammaU</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.GammaY"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.GammaY</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.InputAlarmStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.InputAlarmStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.LocalSpTrack"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.LocalSpTrack</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.LockedOut"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.LockedOut</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ManualSpTrack"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ManualSpTrack</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.MaximumNumberOfStepResponseValues"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.MaximumNumberOfStepResponseValues</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.MaximumPvValue"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.MaximumPvValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.MinimumPvValue"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.MinimumPvValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NoiseActive"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.NoiseActive</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NoiseVariance"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.NoiseVariance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NumberOfInputs"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.NumberOfInputs</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NumberOfOutputs"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.NumberOfOutputs</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Op"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.Op</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OpIndex"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.OpIndex</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OpLowAndHighLimit"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.OpLowAndHighLimit</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OpenTheFacePlate"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.OpenTheFacePlate()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OutputAlarmStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.OutputAlarmStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OutputVariable"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.OutputVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OutputVariableMoniker"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.OutputVariableMoniker</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.PredictionHorizon"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.PredictionHorizon</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ProcessModelFile"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ProcessModelFile</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Pv"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.Pv</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.PvIndex"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.PvIndex</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.PvMinimumAndMaximum"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.PvMinimumAndMaximum</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RampDurationTime"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.RampDurationTime</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RampTargetSp"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.RampTargetSp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ReferenceTrajectory"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.ReferenceTrajectory</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSetpointAlarmStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.RemoteSetpointAlarmStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSetpointMoniker"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.RemoteSetpointMoniker</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSetpointVariable"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.RemoteSetpointVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSpUnits"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.RemoteSpUnits</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RsIndex"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.RsIndex</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SamplingRate"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SamplingRate</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SelectedInputForConnection"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SelectedInputForConnection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SelectedOutputForConnection"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SelectedOutputForConnection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SelectedRemoteSetpointForConnection"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SelectedRemoteSetpointForConnection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SensorInputMoniker"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SensorInputMoniker</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SensorInputVariable"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SensorInputVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetFontForScalableFacePlate"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SetFontForScalableFacePlate()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetModeToAutoTune"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SetModeToAutoTune()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetModeToOff"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SetModeToOff()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetModeToSuppliedSetting"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SetModeToSuppliedSetting()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetpointAlarmStatus"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SetpointAlarmStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetpointMode"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SetpointMode</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Sp"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.Sp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SpIndex"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SpIndex</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SpLowAndHighLimits"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.SpLowAndHighLimits</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.StartRamping"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.StartRamping()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.StepResponseData"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.StepResponseData</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.StopRamping"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.StopRamping()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Tagged"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.Tagged</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.TimeHistory"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.TimeHistory</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UnitsForPV"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.UnitsForPV</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UpdateTheStepModelsFromAFIO"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.UpdateTheStepModelsFromAFIO()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UseDefaultPeriods"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.UseDefaultPeriods</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UseFirstOrderModels"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC.UseFirstOrderModels</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdcontroller_mpc.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdcontroller-mpc-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class<a class="headerlink" href="#usdcontroller-mpc-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdcontroller_mpc.</span></span><span class="sig-name descname"><span class="pre">UsdController_MPC</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD Controller_MPC Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD Controller_MPC Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC" title="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdController_MPC</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC" title="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdController_MPC</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmDeadband">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmDeadband</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmDeadband" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC AlarmDeadband.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmHighHighLevels">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmHighHighLevels</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmHighHighLevels" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC AlarmHighHighLevels.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmHighLevels">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmHighLevels</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmHighLevels" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC AlarmHighLevels.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmLowLevels">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmLowLevels</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmLowLevels" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC AlarmLowLevels.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmLowLowLevels">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmLowLowLevels</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmLowLowLevels" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC AlarmLowLowLevels.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmSignalIndex">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmSignalIndex</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmSignalIndex" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC AlarmSignalIndex.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmSignalTypes">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmSignalTypes</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmSignalTypes" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC AlarmSignalTypes.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmSignalValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmSignalValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmSignalValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC AlarmSignalValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmStatusResults">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlarmStatusResults</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.AlarmStatusResults" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC AlarmStatusResults.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Algorithm">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Algorithm</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Algorithm" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC Algorithm.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CallUpVariableNavigator">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigator</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.CallUpVariableNavigator"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CallUpVariableNavigator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC CallUpVariableNavigator message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControlHorizon">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlHorizon</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControlHorizon" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC ControlHorizon.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControlPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControlPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC ControlPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControlStepSize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControlStepSize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControlStepSize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC ControlStepSize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControllerMode">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ControllerMode</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ControllerMode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC ControllerMode.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CtrlModeForFaceplate">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CtrlModeForFaceplate</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CtrlModeForFaceplate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC CtrlModeForFaceplate.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CurrentAlarmSignal">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentAlarmSignal</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CurrentAlarmSignal" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC CurrentAlarmSignal.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CurrentMPCModel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentMPCModel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CurrentMPCModel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC CurrentMPCModel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CurrentSPSignal">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentSPSignal</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.CurrentSPSignal" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC CurrentSPSignal.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.DvIndex">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DvIndex</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.DvIndex" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC DvIndex.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.EnableMPCModifications">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnableMPCModifications</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.EnableMPCModifications" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC EnableMPCModifications.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.EnableOPLimitsInManual">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnableOPLimitsInManual</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.EnableOPLimitsInManual" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC EnableOPLimitsInManual.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.EnableRemoteSp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnableRemoteSp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.EnableRemoteSp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC EnableRemoteSp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ExcludeFromColdInitialize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExcludeFromColdInitialize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ExcludeFromColdInitialize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC ExcludeFromColdInitialize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ExecutionMode">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExecutionMode</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ExecutionMode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC ExecutionMode.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FacePlateOutputValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FacePlateOutputValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FacePlateOutputValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FacePlateOutputValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FacePlatePvValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FacePlatePvValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FacePlatePvValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FacePlatePvValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FacePlateSpValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FacePlateSpValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FacePlateSpValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FacePlateSpValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FilterActive">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FilterActive</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FilterActive" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FilterActive.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FilterTime">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FilterTime</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FilterTime" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FilterTime.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelDelay">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FirstOrderModelDelay</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelDelay" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FirstOrderModelDelay.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelGain">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FirstOrderModelGain</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelGain" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FirstOrderModelGain.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelProcessDelays">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FirstOrderModelProcessDelays</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelProcessDelays" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FirstOrderModelProcessDelays.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelProcessGains">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FirstOrderModelProcessGains</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelProcessGains" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FirstOrderModelProcessGains.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelProcessTimeConstants">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FirstOrderModelProcessTimeConstants</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelProcessTimeConstants" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FirstOrderModelProcessTimeConstants.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelTimeConstant">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FirstOrderModelTimeConstant</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.FirstOrderModelTimeConstant" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC FirstOrderModelTimeConstant.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToHideUnits">
+<span class="sig-name descname"><span class="pre">ForceFacePlateToHideUnits</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.ForceFacePlateToHideUnits"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToHideUnits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC ForceFacePlateToHideUnits message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToHideValues">
+<span class="sig-name descname"><span class="pre">ForceFacePlateToHideValues</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.ForceFacePlateToHideValues"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToHideValues" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC ForceFacePlateToHideValues message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToShowUnits">
+<span class="sig-name descname"><span class="pre">ForceFacePlateToShowUnits</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.ForceFacePlateToShowUnits"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToShowUnits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC ForceFacePlateToShowUnits message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToShowValues">
+<span class="sig-name descname"><span class="pre">ForceFacePlateToShowValues</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.ForceFacePlateToShowValues"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ForceFacePlateToShowValues" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC ForceFacePlateToShowValues message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.GammaU">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">GammaU</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.GammaU" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC GammaU.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.GammaY">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">GammaY</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.GammaY" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC GammaY.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.InputAlarmStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InputAlarmStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.InputAlarmStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC InputAlarmStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.LocalSpTrack">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LocalSpTrack</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.LocalSpTrack" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC LocalSpTrack.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.LockedOut">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LockedOut</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.LockedOut" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC LockedOut.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ManualSpTrack">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ManualSpTrack</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ManualSpTrack" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC ManualSpTrack.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.MaximumNumberOfStepResponseValues">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MaximumNumberOfStepResponseValues</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.MaximumNumberOfStepResponseValues" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC MaximumNumberOfStepResponseValues.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.MaximumPvValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MaximumPvValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.MaximumPvValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC MaximumPvValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.MinimumPvValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MinimumPvValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.MinimumPvValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC MinimumPvValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NoiseActive">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NoiseActive</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NoiseActive" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC NoiseActive.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NoiseVariance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NoiseVariance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NoiseVariance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC NoiseVariance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NumberOfInputs">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfInputs</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NumberOfInputs" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC NumberOfInputs.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NumberOfOutputs">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfOutputs</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.NumberOfOutputs" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC NumberOfOutputs.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Op">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Op</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Op" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC Op.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OpIndex">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OpIndex</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OpIndex" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC OpIndex.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OpLowAndHighLimit">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OpLowAndHighLimit</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OpLowAndHighLimit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC OpLowAndHighLimit.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OpenTheFacePlate">
+<span class="sig-name descname"><span class="pre">OpenTheFacePlate</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.OpenTheFacePlate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OpenTheFacePlate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC OpenTheFacePlate message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OutputAlarmStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputAlarmStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OutputAlarmStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC OutputAlarmStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OutputVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OutputVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC OutputVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OutputVariableMoniker">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OutputVariableMoniker</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.OutputVariableMoniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC OutputVariableMoniker.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.PredictionHorizon">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PredictionHorizon</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.PredictionHorizon" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC PredictionHorizon.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ProcessModelFile">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProcessModelFile</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ProcessModelFile" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC ProcessModelFile.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Pv">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Pv</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Pv" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC Pv.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.PvIndex">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PvIndex</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.PvIndex" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC PvIndex.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.PvMinimumAndMaximum">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PvMinimumAndMaximum</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.PvMinimumAndMaximum" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC PvMinimumAndMaximum.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RampDurationTime">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RampDurationTime</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RampDurationTime" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC RampDurationTime.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RampTargetSp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RampTargetSp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RampTargetSp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC RampTargetSp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ReferenceTrajectory">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReferenceTrajectory</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.ReferenceTrajectory" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC ReferenceTrajectory.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSetpointAlarmStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RemoteSetpointAlarmStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSetpointAlarmStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC RemoteSetpointAlarmStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSetpointMoniker">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RemoteSetpointMoniker</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSetpointMoniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC RemoteSetpointMoniker.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSetpointVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RemoteSetpointVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSetpointVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC RemoteSetpointVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSpUnits">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RemoteSpUnits</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RemoteSpUnits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC RemoteSpUnits.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RsIndex">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RsIndex</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.RsIndex" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC RsIndex.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SamplingRate">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SamplingRate</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SamplingRate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SamplingRate.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SelectedInputForConnection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SelectedInputForConnection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SelectedInputForConnection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SelectedInputForConnection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SelectedOutputForConnection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SelectedOutputForConnection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SelectedOutputForConnection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SelectedOutputForConnection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SelectedRemoteSetpointForConnection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SelectedRemoteSetpointForConnection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SelectedRemoteSetpointForConnection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SelectedRemoteSetpointForConnection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SensorInputMoniker">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SensorInputMoniker</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SensorInputMoniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SensorInputMoniker.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SensorInputVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SensorInputVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SensorInputVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SensorInputVariable.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetFontForScalableFacePlate">
+<span class="sig-name descname"><span class="pre">SetFontForScalableFacePlate</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.SetFontForScalableFacePlate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetFontForScalableFacePlate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC SetFontForScalableFacePlate message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetModeToAutoTune">
+<span class="sig-name descname"><span class="pre">SetModeToAutoTune</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.SetModeToAutoTune"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetModeToAutoTune" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC SetModeToAutoTune message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetModeToOff">
+<span class="sig-name descname"><span class="pre">SetModeToOff</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.SetModeToOff"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetModeToOff" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC SetModeToOff message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetModeToSuppliedSetting">
+<span class="sig-name descname"><span class="pre">SetModeToSuppliedSetting</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.SetModeToSuppliedSetting"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetModeToSuppliedSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC SetModeToSuppliedSetting message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetpointAlarmStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SetpointAlarmStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetpointAlarmStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SetpointAlarmStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetpointMode">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SetpointMode</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SetpointMode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SetpointMode.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Sp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Sp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Sp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC Sp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SpIndex">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SpIndex</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SpIndex" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SpIndex.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SpLowAndHighLimits">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SpLowAndHighLimits</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.SpLowAndHighLimits" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC SpLowAndHighLimits.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.StartRamping">
+<span class="sig-name descname"><span class="pre">StartRamping</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.StartRamping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.StartRamping" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC StartRamping message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.StepResponseData">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StepResponseData</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.StepResponseData" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC StepResponseData.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.StopRamping">
+<span class="sig-name descname"><span class="pre">StopRamping</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.StopRamping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.StopRamping" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC StopRamping message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Tagged">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Tagged</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.Tagged" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC Tagged.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.TimeHistory">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TimeHistory</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.TimeHistory" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC TimeHistory.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UnitsForPV">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UnitsForPV</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UnitsForPV" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC UnitsForPV.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UpdateTheStepModelsFromAFIO">
+<span class="sig-name descname"><span class="pre">UpdateTheStepModelsFromAFIO</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdcontroller_mpc.html#UsdController_MPC.UpdateTheStepModelsFromAFIO"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UpdateTheStepModelsFromAFIO" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Controller_MPC UpdateTheStepModelsFromAFIO message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UseDefaultPeriods">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseDefaultPeriods</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UseDefaultPeriods" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC UseDefaultPeriods.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UseFirstOrderModels">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseFirstOrderModels</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdcontroller_mpc.UsdController_MPC.UseFirstOrderModels" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Controller_MPC UseFirstOrderModels.</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdcontroller.html" class="btn btn-neutral float-left" title="UsdController class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdcontroller_rato.html" class="btn btn-neutral float-right" title="UsdController_RATO class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

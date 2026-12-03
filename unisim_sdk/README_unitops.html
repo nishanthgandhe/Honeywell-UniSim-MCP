@@ -1,0 +1,387 @@
+<h1>Available UnitOps</h1>
+<ul>
+<li>USD unitop APIs are available for most palette objects except for <strong>Shadow Plant</strong>, <strong>UOP</strong>, <strong>OLI rate-based distillation</strong>, <strong>electrochemistry reactors</strong>, <strong>advanced control</strong>, and <strong>refinery</strong> operations</li>
+<li>Availability was determined based on the legacy OLE interfaces</li>
+<li>All available palette ops are listed in the following subsections</li>
+<li>All available model APIs can be imported from <code>unisimconnect.usdops</code></li>
+<li>A specific API class is imported as:<pre><code class="language-python">from unisimconnect.usdops import ClassName
+</code></pre>
+where <code>ClassName</code> is replaced with the appropriate class noted in the lists below</li>
+<li>The API class is used/instantiated, given a USD case and unitop name/string within the case, as follows:<pre><code class="language-python">usd = UniSimDesign('usd_case.usc')
+op = ClassName(usd.simcase, 'unitop_name')
+</code></pre>
+where 'unitop_name' is the name given within the flowsheet (e.g., 'LIC-100', 'K-100', etc.)</li>
+<li>All unitop classes have common methods for setting/getting variable values (e.g., <code>op.set_value(name, value)</code> and <code>value = op.get_value(name)</code>)</li>
+<li>All unitop classes have unique properties for directly setting/getting said property/variable (e.g, <code>op.Property = value</code> and <code>value = op.Property</code>)</li>
+<li>Prior to setting properties, they can be optionally be interrogated for whether they can be set via <code>op.can_set('Property')</code></li>
+</ul>
+<h2>Main Palette Ops</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">No</th>
+<th style="text-align:left">Palette Model</th>
+<th style="text-align:left">Class Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td style="text-align:left">Adjust</td>
+<td style="text-align:left"><code>UsdAdjustOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td style="text-align:left">Air Cooler</td>
+<td style="text-align:left"><code>UsdAirCooler</code></td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td style="text-align:left">Amine Process</td>
+<td style="text-align:left"><code>UsdAmineFitter</code></td>
+</tr>
+<tr>
+<td style="text-align:center">4</td>
+<td style="text-align:left">Balance</td>
+<td style="text-align:left"><code>UsdBalanceOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">5</td>
+<td style="text-align:left">Columns</td>
+<td style="text-align:left"><code>UsdColumnOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">6</td>
+<td style="text-align:left">Component Splitter</td>
+<td style="text-align:left"><code>UsdFractOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">7</td>
+<td style="text-align:left">Compressor</td>
+<td style="text-align:left"><code>UsdCompressOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">8</td>
+<td style="text-align:left">Cooler</td>
+<td style="text-align:left"><code>UsdCoolerOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">9</td>
+<td style="text-align:left">Digital Control Point</td>
+<td style="text-align:left"><code>UsdDigitalPoint</code></td>
+</tr>
+<tr>
+<td style="text-align:center">10</td>
+<td style="text-align:left">Expander</td>
+<td style="text-align:left"><code>UsdExpandOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">11</td>
+<td style="text-align:left">Fired Heater</td>
+<td style="text-align:left"><code>UsdFiredHeater</code></td>
+</tr>
+<tr>
+<td style="text-align:center">12</td>
+<td style="text-align:left">Component Splitter</td>
+<td style="text-align:left"><code>UsdFractOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">13</td>
+<td style="text-align:left">Heater</td>
+<td style="text-align:left"><code>UsdHeaterOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">14</td>
+<td style="text-align:left">Heat Exchanger</td>
+<td style="text-align:left"><code>UsdHeatExch</code></td>
+</tr>
+<tr>
+<td style="text-align:center">15</td>
+<td style="text-align:left">CSTR</td>
+<td style="text-align:left"><code>UsdKineticReactor</code></td>
+</tr>
+<tr>
+<td style="text-align:center">16</td>
+<td style="text-align:left">LNG Exchanger</td>
+<td style="text-align:left"><code>UsdLngOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">17</td>
+<td style="text-align:left">Mixer</td>
+<td style="text-align:left"><code>UsdMixerOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">18</td>
+<td style="text-align:left">Plug Flow Reactor</td>
+<td style="text-align:left"><code>UsdPFReactor</code></td>
+</tr>
+<tr>
+<td style="text-align:center">19</td>
+<td style="text-align:left">Pipe Segment</td>
+<td style="text-align:left"><code>UsdPipeSegment</code></td>
+</tr>
+<tr>
+<td style="text-align:center">20</td>
+<td style="text-align:left">Material/Energy Stream</td>
+<td style="text-align:left"><code>UsdProcessStream</code></td>
+</tr>
+<tr>
+<td style="text-align:center">21</td>
+<td style="text-align:left">PID Controller</td>
+<td style="text-align:left"><code>UsdController</code></td>
+</tr>
+<tr>
+<td style="text-align:center">22</td>
+<td style="text-align:left">Pump</td>
+<td style="text-align:left"><code>UsdPumpOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">23</td>
+<td style="text-align:left">Recycle</td>
+<td style="text-align:left"><code>UsdRecycle</code></td>
+</tr>
+<tr>
+<td style="text-align:center">24</td>
+<td style="text-align:left">Selector Block</td>
+<td style="text-align:left"><code>UsdSelectorBlock</code></td>
+</tr>
+<tr>
+<td style="text-align:center">25</td>
+<td style="text-align:left">(3-Phase) Separator, Tank</td>
+<td style="text-align:left"><code>UsdSeparator</code></td>
+</tr>
+<tr>
+<td style="text-align:center">26</td>
+<td style="text-align:left">Set</td>
+<td style="text-align:left"><code>UsdSetOperation</code></td>
+</tr>
+<tr>
+<td style="text-align:center">27</td>
+<td style="text-align:left">Transfer Function Block</td>
+<td style="text-align:left"><code>UsdSignalBlock</code></td>
+</tr>
+<tr>
+<td style="text-align:center">28</td>
+<td style="text-align:left">Spreadsheet</td>
+<td style="text-align:left"><code>UsdSpreadSheetOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">29</td>
+<td style="text-align:left">Stream Cutter</td>
+<td style="text-align:left"><code>UsdStreamCutterOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">30</td>
+<td style="text-align:left">Tee</td>
+<td style="text-align:left"><code>UsdTee</code></td>
+</tr>
+<tr>
+<td style="text-align:center">31</td>
+<td style="text-align:left">(Isenthalpic, Relief) Valve</td>
+<td style="text-align:left"><code>UsdValve</code></td>
+</tr>
+<tr>
+<td style="text-align:center">32</td>
+<td style="text-align:left">Virtual Stream</td>
+<td style="text-align:left"><code>UsdVirtualstreamOperation</code></td>
+</tr>
+</tbody>
+</table>
+<p><em>Note missing Main ops:</em></p>
+<ol>
+<li>Shadow Plant Tube Bundle</li>
+<li>Turbine</li>
+<li>Hydraulic Turbine</li>
+<li>Header</li>
+<li>Total UDF</li>
+<li>Membrane Separation</li>
+<li>Hybrid Developer</li>
+</ol>
+<h2>Solid Palette Ops</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">No.</th>
+<th style="text-align:left">Palette Model</th>
+<th style="text-align:left">Class Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td style="text-align:left">Baghouse Filter</td>
+<td style="text-align:left"><code>UsdBaghouseFilter</code></td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td style="text-align:left">Centrifuge</td>
+<td style="text-align:left"><code>UsdCentrifuge</code></td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td style="text-align:left">Conveyor</td>
+<td style="text-align:left"><code>UsdConveyor</code></td>
+</tr>
+<tr>
+<td style="text-align:center">4</td>
+<td style="text-align:left">Crusher</td>
+<td style="text-align:left"><code>UsdCrusher</code></td>
+</tr>
+<tr>
+<td style="text-align:center">5</td>
+<td style="text-align:left">Cyclone, Hydrocyclone</td>
+<td style="text-align:left"><code>UsdGasCyclone</code></td>
+</tr>
+<tr>
+<td style="text-align:center">6</td>
+<td style="text-align:left">Rotary Vacuum Filter</td>
+<td style="text-align:left"><code>UsdRotaryFilter</code></td>
+</tr>
+<tr>
+<td style="text-align:center">7</td>
+<td style="text-align:left">Screen</td>
+<td style="text-align:left"><code>UsdScreenOperation</code></td>
+</tr>
+<tr>
+<td style="text-align:center">8</td>
+<td style="text-align:left">Simple Solid Separator</td>
+<td style="text-align:left"><code>UsdSimpleSolidSep</code></td>
+</tr>
+</tbody>
+</table>
+<p><em>Note missing Solid ops:</em></p>
+<ol>
+<li>Gasifier</li>
+<li>GsfRxSecOp</li>
+</ol>
+<h2>General Reactor Palette Ops</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">No</th>
+<th style="text-align:left">Palette Model</th>
+<th style="text-align:left">Class Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td style="text-align:left">Conversion Reactor</td>
+<td style="text-align:left"><code>UsdConversionReactor</code></td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td style="text-align:left">Equilibrium Reactor</td>
+<td style="text-align:left"><code>UsdEquilibriumReactor</code></td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td style="text-align:left">Gibbs Reactor</td>
+<td style="text-align:left"><code>UsdGibbsReactor</code></td>
+</tr>
+</tbody>
+</table>
+<p><em>Note missing General Reactor ops:</em></p>
+<ol>
+<li>Yield Shift Reactor</li>
+<li>Ziegler-Natte Reactor</li>
+<li>Free-Radical Plug-Flow Reactor</li>
+</ol>
+<h2>Upstream Palette Ops</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">No</th>
+<th style="text-align:left">Palette Model</th>
+<th style="text-align:left">Class Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td style="text-align:left">Delumper</td>
+<td style="text-align:left"><code>UsdDelumperOp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td style="text-align:left">Saturate With Water</td>
+<td style="text-align:left"><code>UsdSaturateOp</code></td>
+</tr>
+</tbody>
+</table>
+<p><em>Note missing Upstream ops:</em></p>
+<ol>
+<li>Lumper</li>
+<li>Component List Lumper</li>
+<li>Ejector</li>
+<li>Liquid-Liquid Hydrocyclone</li>
+</ol>
+<h2>Boolean Palette Ops</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">No</th>
+<th style="text-align:left">Palette Model</th>
+<th style="text-align:left">Class Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td style="text-align:left">Boolean And Gate</td>
+<td style="text-align:left"><code>UsdBooleanAnd</code></td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td style="text-align:left">Boolean CountDown Gate</td>
+<td style="text-align:left"><code>UsdBooleanCountDown</code></td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td style="text-align:left">Boolean CountUp Gate</td>
+<td style="text-align:left"><code>UsdBooleanCountUp</code></td>
+</tr>
+<tr>
+<td style="text-align:center">4</td>
+<td style="text-align:left">Boolean Latch Gate</td>
+<td style="text-align:left"><code>UsdBooleanLatch</code></td>
+</tr>
+<tr>
+<td style="text-align:center">5</td>
+<td style="text-align:left">Boolean Not Gate</td>
+<td style="text-align:left"><code>UsdBooleanNot</code></td>
+</tr>
+<tr>
+<td style="text-align:center">6</td>
+<td style="text-align:left">Boolean OffDly Gate</td>
+<td style="text-align:left"><code>UsdBooleanOffDly</code></td>
+</tr>
+<tr>
+<td style="text-align:center">7</td>
+<td style="text-align:left">Boolean OnDly Gate</td>
+<td style="text-align:left"><code>UsdBooleanOnDly</code></td>
+</tr>
+<tr>
+<td style="text-align:center">8</td>
+<td style="text-align:left">Boolean Or Gate</td>
+<td style="text-align:left"><code>UsdBooleanOr</code></td>
+</tr>
+<tr>
+<td style="text-align:center">9</td>
+<td style="text-align:left">Boolean XOr Gate</td>
+<td style="text-align:left"><code>UsdBooleanXOr</code></td>
+</tr>
+<tr>
+<td style="text-align:center">10</td>
+<td style="text-align:left">Cause and Effect Matrix</td>
+<td style="text-align:left"><code>UsdCauseAndEffect</code></td>
+</tr>
+</tbody>
+</table>
+<p><em>Note missing Boolean ops:</em></p>
+<ol>
+<li>Hand Off Auto</li>
+<li>Interlocked DO</li>
+<li>Switch</li>
+<li>Digital Transfer</li>
+</ol>

@@ -1,0 +1,5 @@
+``UsdEoCatalyticFixedBedReactor`` class
+=========================================
+
+.. autoclass:: unisimconnect.usdopseo.usdeocatalyticfixedbedreactor.UsdEoCatalyticFixedBedReactor
+	:members:

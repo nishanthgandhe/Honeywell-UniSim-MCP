@@ -1,0 +1,5 @@
+``FluidPackage`` class
+======================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesignapi.FluidPackage
+   :members:

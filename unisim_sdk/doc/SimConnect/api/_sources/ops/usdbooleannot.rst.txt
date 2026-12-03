@@ -1,0 +1,5 @@
+``UsdBooleanNot`` class
+=========================
+
+.. autoclass:: unisimconnect.usdops.usdbooleannot.UsdBooleanNot
+	:members:

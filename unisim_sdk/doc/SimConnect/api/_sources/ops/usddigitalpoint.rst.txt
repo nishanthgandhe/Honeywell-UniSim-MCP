@@ -1,0 +1,5 @@
+``UsdDigitalPoint`` class
+===========================
+
+.. autoclass:: unisimconnect.usdops.usddigitalpoint.UsdDigitalPoint
+	:members:

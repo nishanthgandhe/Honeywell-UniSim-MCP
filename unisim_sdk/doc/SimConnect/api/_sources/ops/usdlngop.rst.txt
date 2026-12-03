@@ -1,0 +1,5 @@
+``UsdLngOp`` class
+====================
+
+.. autoclass:: unisimconnect.usdops.usdlngop.UsdLngOp
+	:members:

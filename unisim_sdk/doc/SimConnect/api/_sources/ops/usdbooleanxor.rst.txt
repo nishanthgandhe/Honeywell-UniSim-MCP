@@ -1,0 +1,5 @@
+``UsdBooleanXOr`` class
+=========================
+
+.. autoclass:: unisimconnect.usdops.usdbooleanxor.UsdBooleanXOr
+	:members:

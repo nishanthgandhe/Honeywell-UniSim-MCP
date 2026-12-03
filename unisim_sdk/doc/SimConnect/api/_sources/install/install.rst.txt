@@ -1,0 +1,41 @@
+Installation
+============
+
+A wheel package is distributed which allows for standard installation into python.
+
+To install the python wheel package, activate the python environment in the command prompt (or terminal) and issue the following command:
+
+.. code-block:: sh
+
+   pip install unisimconnect-x.x.x-py3-none-any.whl
+
+
+Once installed, the following minimum list of packages should be present when the command ``pip list`` is issued.
+
+.. code-block:: none
+
+   Package       Version
+   ------------- -------
+   cffi          1.15.1
+   clr-loader    0.2.4
+   pathlib       1.0.1
+   pip           22.3
+   pycparser     2.21
+   pythonnet     3.0.1
+   setuptools    65.5.0
+   unisimconnect 2.3.0
+
+To test the installation execute the provided script ``wheel_install_check.py`` in the activated python command prompt as follows:
+
+.. code-block:: sh
+
+   python wheel_install_check.py
+
+This should generate a log file called ``UniSimDesignApi.log`` with contents similar to the following, if successful or otherwise corresponding failure messages.
+
+.. code-block:: none
+
+   xx-xxx-xx xx:xx:xx : UniSimDesignApi 20160 : INFO     Local communicator successfully established
+   xx-xxx-xx xx:xx:xx : UniSimDesignApi 20160 : INFO     Application successfully created on pid=24304
+   xx-xxx-xx xx:xx:xx : UniSimDesignApi 20160 : INFO     Application ready on pid=24304
+   xx-xxx-xx xx:xx:xx : UniSimDesignApi 20160 : INFO     Application shutting down on pid=24304

@@ -1,0 +1,5 @@
+``UsdAdjustOp`` class
+=======================
+
+.. autoclass:: unisimconnect.usdops.usdadjustop.UsdAdjustOp
+	:members:

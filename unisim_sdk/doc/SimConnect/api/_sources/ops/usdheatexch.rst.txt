@@ -1,0 +1,5 @@
+``UsdHeatExch`` class
+=======================
+
+.. autoclass:: unisimconnect.usdops.usdheatexch.UsdHeatExch
+	:members:

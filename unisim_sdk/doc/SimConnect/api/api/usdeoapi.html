@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniSimDesignEo class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Integrator class" href="integratorapi.html" />
+    <link rel="prev" title="UniSimDesign class" href="usdapi.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_engine()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_dof"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_engine_dof()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_status"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_engine_status()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_mode"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_mode()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_moniker"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_moniker()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_optproblem()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_cost"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_optproblem_cost()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_optproblem_var()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_bounds"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_optproblem_var_bounds()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_maxstep"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_optproblem_var_maxstep()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_status"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_optproblem_var_status()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_iters"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_solver_iters()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_time"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_solver_time()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_totaltime"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_solver_totaltime()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_specset"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_specset()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_value"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.get_eo_value()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_engine"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_engine()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_mode"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_mode()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_optproblem()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_cost"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_optproblem_cost()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_optproblem_var()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_bounds"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_optproblem_var_bounds()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_maxstep"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_optproblem_var_maxstep()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_status"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_optproblem_var_status()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_specset"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_specset()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_value"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.set_eo_value()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.solve"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo.solve()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/api/usdeoapi.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="unisimdesigneo-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class<a class="headerlink" href="#unisimdesigneo-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdapi.unisimdesigneoapi.</span></span><span class="sig-name descname"><span class="pre">UniSimDesignEo</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">case_path</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">preference_file</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">visible</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_logger</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">logger</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">load_flowsheet</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">load_basismanager</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_remote</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_azure</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">url</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">auth</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD EO accessor class wrapper</p>
+<p>The object <a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo" title="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo"><code class="xref py py-class docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code></a> provides top level access to launch a new
+instance of UniSim Design (USD) that includes EO methods, or attach to an
+existing running instance. Various methods are provided to allow you to
+directly interact with the underlying USD model or to access other classes to
+perform specific activities. All scripts using the API employ
+<a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo" title="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo"><code class="xref py py-class docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code></a> as the major gateway component to application interaction.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>case_path</strong> (<em>str</em><em> (</em><em>denoting the path to a .usc file</em><em>) or </em><em>int</em><em> (</em><em>denoting the
+process ID</em><em> of </em><em>a running USD instance</em><em>)</em><em>, </em><em>optional</em>) – Full path to UniSim Design case file (.usc) or a process
+ID corresponding to a running instance of USD</p></li>
+<li><p><strong>preference_file</strong> (<em>str</em><em>, </em><em>optional</em>) – Full path to a UniSim Design preference file</p></li>
+<li><p><strong>visible</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether the launched application should be made visible on
+screen. Defaults to <code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+<li><p><strong>use_logger</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to log diagnostics to file. Defaults to <code class="docutils literal notranslate"><span class="pre">False</span></code></p></li>
+<li><p><strong>logger</strong> (<em>logging.Logger</em><em>, </em><em>optional</em>) – Users logger instance to use for logging</p></li>
+<li><p><strong>load_flowsheet</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to load flowsheet metadata. Defaults to
+<code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+<li><p><strong>load_basismanager</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to load basis manager. Recommend to 
+disable when using EO. Defaults to <code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+<li><p><strong>use_remote</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to use remote communicator. Defaults to <code class="docutils literal notranslate"><span class="pre">False</span></code></p></li>
+<li><p><strong>url</strong> (<em>str</em><em>, </em><em>optional</em>) – Web address of properly configured remote server.</p></li>
+<li><p><strong>auth</strong> (<em>tuple</em><em> (</em><em>str</em><em>,</em><em>str</em><em>,</em><em>str</em><em>)</em><em>, </em><em>optional</em>) – Authentication credentials of remote server (username,
+password, orderkey)</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine">
+<span class="sig-name descname"><span class="pre">get_eo_engine</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_engine"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the current engine type for the provided EO flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p><code class="docutils literal notranslate"><span class="pre">'Sequential'</span></code>, <code class="docutils literal notranslate"><span class="pre">'Simultaneous'</span></code> or <code class="docutils literal notranslate"><span class="pre">'Optimization'</span></code></p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_dof">
+<span class="sig-name descname"><span class="pre">get_eo_engine_dof</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_engine_dof"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_dof" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the engine degrees of freedom (DOF) for the provide EO flowsheet</p>
+<p>Get the internal simultaneous (or optimization) problem DOF</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>DOF of the (simultaneous or optimization) problem attached to
+the engine</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_dof" title="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_dof"><code class="xref py py-func docutils literal notranslate"><span class="pre">get_eo_engine_dof()</span></code></a> is only applicable for an engine
+type of <code class="docutils literal notranslate"><span class="pre">Simultaneous</span></code> or <code class="docutils literal notranslate"><span class="pre">Optimization</span></code></p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_status">
+<span class="sig-name descname"><span class="pre">get_eo_engine_status</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_engine_status"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_engine_status" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the engine solution status for the provide EO flowsheet</p>
+<p>Gets the internal engine convergence status</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p><code class="docutils literal notranslate"><span class="pre">True</span></code> if the engine has successfully converged, <code class="docutils literal notranslate"><span class="pre">False</span></code>
+otherwise</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_mode">
+<span class="sig-name descname"><span class="pre">get_eo_mode</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_mode"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_mode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the current mode of the engine for the provided EO flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p><code class="docutils literal notranslate"><span class="pre">'Automatic'</span></code> or <code class="docutils literal notranslate"><span class="pre">'Manual'</span></code></p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>When the engine type is set to <code class="docutils literal notranslate"><span class="pre">'Simultaneous'</span></code> or 
+<code class="docutils literal notranslate"><span class="pre">'Optimization'</span></code>, the mode can be <code class="docutils literal notranslate"><span class="pre">'Automatic'</span></code> or <code class="docutils literal notranslate"><span class="pre">'Manual'</span></code>.
+If the engine type is <code class="docutils literal notranslate"><span class="pre">'Sequential'</span></code> the returned mode is always
+<code class="docutils literal notranslate"><span class="pre">'Automatic'</span></code></p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_moniker">
+<span class="sig-name descname"><span class="pre">get_eo_moniker</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">eo_op</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_moniker"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_moniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get full internal moniker of the provide EO flowsheet variable</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>eo_op</strong> (<em>str</em>) – Name of EO unit operation (element) within EO flowsheet</p></li>
+<li><p><strong>name</strong> (<em>str</em>) – Name of EO variable</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if eo_fs, eo_op or name cannot be resolved</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>USD EO full moniker string</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>str</p>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This method is only for USD EO unitop variables in the
+nominated EO flowsheet</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem">
+<span class="sig-name descname"><span class="pre">get_eo_optproblem</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_optproblem"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get name of currently set EO optimization problem from the provided
+EO flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>Name of currently set EO optimization problem</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_cost">
+<span class="sig-name descname"><span class="pre">get_eo_optproblem_cost</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vunits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_optproblem_cost"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_cost" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get EO optimization problem objective function cost parameter</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization variable tag in format
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vunits</strong> (<em>str</em><em>, </em><em>optional</em>) – EO optimization objective function cost units of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>chosen EO optimization objective function value</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>float</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var">
+<span class="sig-name descname"><span class="pre">get_eo_optproblem_var</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vunits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_optproblem_var"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get EO optimization problem decision variable current value</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization decision variable tag in format
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vunits</strong> (<em>str</em><em>, </em><em>optional</em>) – EO optimization decision variable units of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>EO optimization decision variable current value</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>float</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>The variable name <code class="docutils literal notranslate"><span class="pre">'vname'</span></code> format must be provided as a
+combination of unitop (element) and variable name</p></li>
+<li><p>For example, a unitop (element) <code class="docutils literal notranslate"><span class="pre">'Orifice-100'</span></code> and variable
+<code class="docutils literal notranslate"><span class="pre">'Diameter'</span></code>, requires a <code class="docutils literal notranslate"><span class="pre">'vname'</span></code> of <code class="docutils literal notranslate"><span class="pre">'Orifice-100.Diameter'</span></code></p></li>
+<li><p>If the variable was an inlet port and we wanted the fluid temperature,
+the provide <code class="docutils literal notranslate"><span class="pre">'vname'</span></code> would be: <code class="docutils literal notranslate"><span class="pre">'Orifice.Inlet:Fluid.Temperature'</span></code></p></li>
+</ul>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_bounds">
+<span class="sig-name descname"><span class="pre">get_eo_optproblem_var_bounds</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vtype</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vunits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_optproblem_var_bounds"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_bounds" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get EO optimization problem variable lower and upper bounds</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization variable tag in format
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vtype</strong> (<em>str</em>) – EO optimization variable type (Decision or Dependent)</p></li>
+<li><p><strong>vunits</strong> (<em>str</em><em>, </em><em>optional</em>) – EO optimization variable units of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>EO optimization variable lower and upper bounds (lb, ub)</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>tuple (float, float)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_maxstep">
+<span class="sig-name descname"><span class="pre">get_eo_optproblem_var_maxstep</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vtype</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vunits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_optproblem_var_maxstep"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_maxstep" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get EO optimization problem variable maxstep value</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization variable tag in format
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vtype</strong> (<em>str</em>) – EO optimization variable type (Decision or Dependent)</p></li>
+<li><p><strong>vunits</strong> (<em>str</em><em>, </em><em>optional</em>) – EO optimization variable units of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>EO optimization variable maxstep value</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>float</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_status">
+<span class="sig-name descname"><span class="pre">get_eo_optproblem_var_status</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vtype</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_optproblem_var_status"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_optproblem_var_status" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get EO optimization problem variable activity status</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization variable tag in format 
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vtype</strong> (<em>str</em>) – EO optimization variable type (Decision or Dependent)</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>EO optimization variable activity status (inactive=0 or active=1)</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_iters">
+<span class="sig-name descname"><span class="pre">get_eo_solver_iters</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_solver_iters"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_iters" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the engine solvers iteration count for the provide EO flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>Iteration count from the Newton solver</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_time">
+<span class="sig-name descname"><span class="pre">get_eo_solver_time</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_solver_time"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_time" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the engine solvers solution time of the last converged instance
+for the provide EO flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>Solution time from the Newton solver (last converged instance
+only)</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>float</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_totaltime">
+<span class="sig-name descname"><span class="pre">get_eo_solver_totaltime</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_solver_totaltime"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_solver_totaltime" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the engine solvers total solution time for the provide EO
+flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>Total solution time from the Newton solver
+(includes all model structure changes)</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>float</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_specset">
+<span class="sig-name descname"><span class="pre">get_eo_specset</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_specset"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_specset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get name of currently active specification set for the provided EO
+flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>Name of currently active specification set</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_value">
+<span class="sig-name descname"><span class="pre">get_eo_value</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">eo_op</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.get_eo_value"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.get_eo_value" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get value of a variable from the provided EO flowsheet and
+unit operation (element)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>eo_op</strong> (<em>str</em>) – Name of EO unit operation (element) within EO flowsheet</p></li>
+<li><p><strong>name</strong> (<em>str</em>) – Name of EO variable</p></li>
+<li><p><strong>unit</strong> (<em>str</em><em>, </em><em>optional</em>) – Unit of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if eo_fs, eo_op or name cannot be resolved</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>Value of requested variable name</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>float or float[]</p>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This method is only for USD EO unitop variables in the
+nominated EO flowsheet</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_engine">
+<span class="sig-name descname"><span class="pre">set_eo_engine</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">engine</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_engine"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_engine" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set the engine type for the provided EO flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>engine</strong> (<em>str</em>) – Desired EO engine type: <code class="docutils literal notranslate"><span class="pre">'Sequential'</span></code>,
+<code class="docutils literal notranslate"><span class="pre">'Simultaneous'</span></code> or <code class="docutils literal notranslate"><span class="pre">'Optimization'</span></code></p></li>
+</ul>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>No action is taken if an invalid engine type is provided</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_mode">
+<span class="sig-name descname"><span class="pre">set_eo_mode</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_mode"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_mode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set the mode of the engine for the provide EO flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>mode</strong> (<em>str</em>) – Desired mode for EO engine: <code class="docutils literal notranslate"><span class="pre">'Automatic'</span></code> or <code class="docutils literal notranslate"><span class="pre">'Manual'</span></code></p></li>
+</ul>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><a class="reference internal" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_mode" title="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_mode"><code class="xref py py-func docutils literal notranslate"><span class="pre">set_eo_mode()</span></code></a> is only relevant when the engine type is
+set to <code class="docutils literal notranslate"><span class="pre">'Simultaneous'</span></code> or <code class="docutils literal notranslate"><span class="pre">'Optimization'</span></code>. Any argument for a
+mode other than <code class="docutils literal notranslate"><span class="pre">'Automatic'</span></code> or <code class="docutils literal notranslate"><span class="pre">'Manual'</span></code> is ignored</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem">
+<span class="sig-name descname"><span class="pre">set_eo_optproblem</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_optproblem"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set the target EO optimization problem from the set of existing
+problems</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>name</strong> (<em>str</em>) – Name of desired EO optimization problem</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_cost">
+<span class="sig-name descname"><span class="pre">set_eo_optproblem_cost</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vcost</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vunits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_optproblem_cost"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_cost" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EO optimization problem objective function cost parameter</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization variable tag in format
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vcost</strong> (<em>float</em>) – EO optimization objective value</p></li>
+<li><p><strong>vunits</strong> (<em>str</em><em>, </em><em>optional</em>) – EO optimization objective function cost units of measure</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var">
+<span class="sig-name descname"><span class="pre">set_eo_optproblem_var</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vvalue</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vunits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_optproblem_var"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EO optimization problem decision variable value (guess)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization decision variable tag in format
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vvalue</strong> (<em>float</em>) – Value of decision variable</p></li>
+<li><p><strong>vunits</strong> (<em>str</em><em>, </em><em>optional</em>) – EO optimization decision variable units of measure</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_bounds">
+<span class="sig-name descname"><span class="pre">set_eo_optproblem_var_bounds</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vtype</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vlb</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vub</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vunits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_optproblem_var_bounds"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_bounds" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EO optimization problem variable lower and upper bounds</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization variable tag in format
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vtype</strong> (<em>str</em>) – EO optimization variable type (Decision or Dependent)</p></li>
+<li><p><strong>vlb</strong> (<em>float</em>) – EO optimization variable lower bound value</p></li>
+<li><p><strong>vub</strong> (<em>float</em>) – EO optimization variable upper bound value</p></li>
+<li><p><strong>vunits</strong> (<em>str</em><em>, </em><em>optional</em>) – EO optimization variable units of measure</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_maxstep">
+<span class="sig-name descname"><span class="pre">set_eo_optproblem_var_maxstep</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vtype</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vmstep</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vunits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_optproblem_var_maxstep"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_maxstep" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EO optimization problem variable maxstep value</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization variable tag in format
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vtype</strong> (<em>str</em>) – EO optimization variable type (Decision or Dependent)</p></li>
+<li><p><strong>vmstep</strong> (<em>float</em>) – EO optimization variable maxstep value</p></li>
+<li><p><strong>vunits</strong> (<em>str</em><em>, </em><em>optional</em>) – EO optimization variable units of measure</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_status">
+<span class="sig-name descname"><span class="pre">set_eo_optproblem_var_status</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vtype</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vstatus</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_optproblem_var_status"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_optproblem_var_status" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set EO optimization problem variable status to inactive or active</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>pname</strong> (<em>str</em>) – Name of EO optimization problem</p></li>
+<li><p><strong>vname</strong> (<em>str</em>) – Name of EO optimization variable tag in format
+<code class="docutils literal notranslate"><span class="pre">'EoUnitOpName.VarName'</span></code></p></li>
+<li><p><strong>vtype</strong> (<em>str</em>) – EO optimization variable type (Decision or Dependent)</p></li>
+<li><p><strong>vstatus</strong> (<em>int</em>) – EO optimization variable activity status (inactive=0 or
+active=1)</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_specset">
+<span class="sig-name descname"><span class="pre">set_eo_specset</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_specset"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_specset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set an existing specification set for the provided EO flowsheet</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>name</strong> (<em>str</em>) – Name of existing specification set</p></li>
+</ul>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Specification sets can be linked to engine, thus changing the
+EO engine can cause the active specification to change</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_value">
+<span class="sig-name descname"><span class="pre">set_eo_value</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">eo_op</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">val</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.set_eo_value"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.set_eo_value" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set value of a variable from the provided EO flowsheet and
+unit operation (element)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>eo_fs</strong> (<em>str</em>) – Name of EO flowsheet</p></li>
+<li><p><strong>eo_op</strong> (<em>str</em>) – Name of EO unit operation (element) within EO flowsheet</p></li>
+<li><p><strong>name</strong> (<em>str</em>) – Name of EO variable</p></li>
+<li><p><strong>val</strong> (<em>float</em>) – Require value</p></li>
+<li><p><strong>unit</strong> (<em>str</em><em>, </em><em>optional</em>) – Unit of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if eo_fs, eo_op or name cannot be resolved</p>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This method is only for USD EO unitop variables in the
+nominated EO flowsheet</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.solve">
+<span class="sig-name descname"><span class="pre">solve</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">eo_fs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesigneoapi.html#UniSimDesignEo.solve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesigneoapi.UniSimDesignEo.solve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Explicitly instruct the simulation to solve</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>eo_fs</strong> (<em>str</em><em>, </em><em>optional</em>) – EO flowsheet name to solve</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>If no EO flowsheet name is provided the action applies to
+the entire simulation case. If the EO flowsheet name is provided,
+the action is applied only to the named EO flowsheet.</p>
+</div>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdapi.html" class="btn btn-neutral float-left" title="UniSimDesign class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="integratorapi.html" class="btn btn-neutral float-right" title="Integrator class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

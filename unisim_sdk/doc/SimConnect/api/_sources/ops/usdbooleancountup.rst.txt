@@ -1,0 +1,5 @@
+``UsdBooleanCountUp`` class
+=============================
+
+.. autoclass:: unisimconnect.usdops.usdbooleancountup.UsdBooleanCountUp
+	:members:

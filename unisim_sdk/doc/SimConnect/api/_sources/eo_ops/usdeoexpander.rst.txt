@@ -1,0 +1,5 @@
+``UsdEoExpander`` class
+=========================
+
+.. autoclass:: unisimconnect.usdopseo.usdeoexpander.UsdEoExpander
+	:members:

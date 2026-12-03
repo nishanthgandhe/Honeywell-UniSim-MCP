@@ -1,0 +1,5 @@
+``UsdSignalBlock`` class
+==========================
+
+.. autoclass:: unisimconnect.usdops.usdsignalblock.UsdSignalBlock
+	:members:

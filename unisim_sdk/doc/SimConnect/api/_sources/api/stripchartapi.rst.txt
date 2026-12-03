@@ -1,0 +1,5 @@
+``StripChart`` class
+====================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesignapi.StripChart
+   :members:

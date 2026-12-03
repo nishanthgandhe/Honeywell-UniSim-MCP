@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdSpreadSheetOp class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdStreamCutterOp class" href="usdstreamcutterop.html" />
+    <link rel="prev" title="UsdSimpleSolidSep class" href="usdsimplesolidsep.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AlwaysUpdateExports"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.AlwaysUpdateExports</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableExportCellNames"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.AvailableExportCellNames</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableFormulaCellNames"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.AvailableFormulaCellNames</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableImportCellNames"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.AvailableImportCellNames</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableObjFuncCellNames"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.AvailableObjFuncCellNames</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableVisibleCellNames"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.AvailableVisibleCellNames</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CMEBSetting"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CMEBSetting</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CMEBStatus"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CMEBStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorForExportedVariable"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CallUpVariableNavigatorForExportedVariable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorForImportedVariable"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CallUpVariableNavigatorForImportedVariable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariable"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariableSelectedCell"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariableSelectedCell()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToImportAVariable"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CallUpVariableNavigatorToImportAVariable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToImportVariable"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CallUpVariableNavigatorToImportVariable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellCalculationLevel"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellCalculationLevel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellError"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellFormulaLabel"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellFormulaLabel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasAFormula"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellHasAFormula</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasALabel"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellHasALabel</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasANumber"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellHasANumber</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasAnExport"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellHasAnExport</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellTag"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellValue"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellVariableDescription"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellVariableDescription</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellVariableType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellVariableType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellsAttachedVarDesc"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CellsAttachedVarDesc</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ColumnNamesForSpreadsheet"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ColumnNamesForSpreadsheet</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CompositionPeriod"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CompositionPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellAngleType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CurrentCellAngleType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellAttachmentType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CurrentCellAttachmentType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellUnitConversionType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CurrentCellUnitConversionType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellVariableType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CurrentCellVariableType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentTolCellUnitConversionType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CurrentTolCellUnitConversionType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentTolCellVariableType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.CurrentTolCellVariableType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAVisibleCell"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.DeleteAVisibleCell()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAnExportedVariableAttachment"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.DeleteAnExportedVariableAttachment</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAnImportedVariableAttachment"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.DeleteAnImportedVariableAttachment</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteCurrentCellsImportedOrExportedVariableAttachment"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.DeleteCurrentCellsImportedOrExportedVariableAttachment()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.EnergyPeriod"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.EnergyPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExcludeFromColdInitialize"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ExcludeFromColdInitialize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExecuteAfterPressureFlowStep"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ExecuteAfterPressureFlowStep</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExecuteAtEachCompositionStep"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ExecuteAtEachCompositionStep</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExecuteBeforePressureFlowStep"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ExecuteBeforePressureFlowStep</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportCellTag"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ExportCellTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportVariableDescription"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ExportVariableDescription</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportVariableSourceCellName"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ExportVariableSourceCellName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportVariableType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ExportVariableType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.FormulaCellName"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.FormulaCellName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportCellTag"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ImportCellTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportVariableDescription"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ImportVariableDescription</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportVariableTargetCellName"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ImportVariableTargetCellName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportVariableType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ImportVariableType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.InitializeCellFromSourceCase"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.InitializeCellFromSourceCase</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.MakeANewCellVisibleForOutsideInspection"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.MakeANewCellVisibleForOutsideInspection()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.NumberOfColumns"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.NumberOfColumns</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.NumberOfRows"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.NumberOfRows</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.OnlyFormulaCellNames"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.OnlyFormulaCellNames</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.PVWorkTermContribution"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.PVWorkTermContribution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.PVWorkTermEnableContribution"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.PVWorkTermEnableContribution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.PageTabsEnum"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.PageTabsEnum</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.RowNamesForSpreadsheet"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.RowNamesForSpreadsheet</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.SpreadSheetIsOwnedByAnOptimizer"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.SpreadSheetIsOwnedByAnOptimizer</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.StartCellForExport"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.StartCellForExport</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.StartCellForImport"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.StartCellForImport</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.StaticHeadSetting"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.StaticHeadSetting</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ToleranceCellNoError"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ToleranceCellNoError</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ToleranceCellNotAFormula"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ToleranceCellNotAFormula</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ToleranceType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.ToleranceType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellCanHaveAnAngleType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedCellCanHaveAnAngleType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellCanHaveVariableType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedCellCanHaveVariableType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellHasImportedExportedVariable"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedCellHasImportedExportedVariable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellIsBrowsable"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedCellIsBrowsable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellName"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedCellName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellTag"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedCellTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellVariableType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedCellVariableType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellsVariableDescription"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedCellsVariableDescription</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedXPosn"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedXPosn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedYPosn"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.TrackedYPosn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.UnitSet"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.UnitSet</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.UseIntegratorPeriods"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.UseIntegratorPeriods</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellSourceCellName"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.VisibleCellSourceCellName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellTag"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.VisibleCellTag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellUnitConversionType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.VisibleCellUnitConversionType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellVariableDescription"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.VisibleCellVariableDescription</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellVariableType"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.VisibleCellVariableType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellVariableType1"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp.VisibleCellVariableType1</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdspreadsheetop.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdspreadsheetop-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class<a class="headerlink" href="#usdspreadsheetop-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdspreadsheetop.</span></span><span class="sig-name descname"><span class="pre">UsdSpreadSheetOp</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD SpreadSheetOp Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD SpreadSheetOp Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp" title="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp" title="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AlwaysUpdateExports">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AlwaysUpdateExports</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AlwaysUpdateExports" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp AlwaysUpdateExports.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableExportCellNames">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AvailableExportCellNames</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableExportCellNames" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp AvailableExportCellNames.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableFormulaCellNames">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AvailableFormulaCellNames</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableFormulaCellNames" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp AvailableFormulaCellNames.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableImportCellNames">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AvailableImportCellNames</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableImportCellNames" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp AvailableImportCellNames.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableObjFuncCellNames">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AvailableObjFuncCellNames</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableObjFuncCellNames" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp AvailableObjFuncCellNames.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableVisibleCellNames">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">AvailableVisibleCellNames</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.AvailableVisibleCellNames" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp AvailableVisibleCellNames.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CMEBSetting">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CMEBSetting</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CMEBSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CMEBSetting.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CMEBStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CMEBStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CMEBStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CMEBStatus.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorForExportedVariable">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorForExportedVariable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp.CallUpVariableNavigatorForExportedVariable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorForExportedVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the SpreadSheetOp CallUpVariableNavigatorForExportedVariable message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorForImportedVariable">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorForImportedVariable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp.CallUpVariableNavigatorForImportedVariable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorForImportedVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the SpreadSheetOp CallUpVariableNavigatorForImportedVariable message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariable">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorToExportVariable</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the SpreadSheetOp CallUpVariableNavigatorToExportVariable message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariableSelectedCell">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorToExportVariableSelectedCell</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariableSelectedCell"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToExportVariableSelectedCell" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the SpreadSheetOp CallUpVariableNavigatorToExportVariableSelectedCell message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToImportAVariable">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorToImportAVariable</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp.CallUpVariableNavigatorToImportAVariable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToImportAVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the SpreadSheetOp CallUpVariableNavigatorToImportAVariable message.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToImportVariable">
+<span class="sig-name descname"><span class="pre">CallUpVariableNavigatorToImportVariable</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp.CallUpVariableNavigatorToImportVariable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CallUpVariableNavigatorToImportVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the SpreadSheetOp CallUpVariableNavigatorToImportVariable message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellCalculationLevel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellCalculationLevel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellCalculationLevel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellCalculationLevel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellFormulaLabel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellFormulaLabel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellFormulaLabel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellFormulaLabel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasAFormula">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellHasAFormula</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasAFormula" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellHasAFormula.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasALabel">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellHasALabel</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasALabel" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellHasALabel.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasANumber">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellHasANumber</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasANumber" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellHasANumber.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasAnExport">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellHasAnExport</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellHasAnExport" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellHasAnExport.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellVariableDescription">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellVariableDescription</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellVariableDescription" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellVariableDescription.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellVariableType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellVariableType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellVariableType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellVariableType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellsAttachedVarDesc">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CellsAttachedVarDesc</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CellsAttachedVarDesc" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CellsAttachedVarDesc.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ColumnNamesForSpreadsheet">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ColumnNamesForSpreadsheet</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ColumnNamesForSpreadsheet" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ColumnNamesForSpreadsheet.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CompositionPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CompositionPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CompositionPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CompositionPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellAngleType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentCellAngleType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellAngleType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CurrentCellAngleType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellAttachmentType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentCellAttachmentType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellAttachmentType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CurrentCellAttachmentType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellUnitConversionType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentCellUnitConversionType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellUnitConversionType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CurrentCellUnitConversionType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellVariableType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentCellVariableType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentCellVariableType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CurrentCellVariableType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentTolCellUnitConversionType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentTolCellUnitConversionType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentTolCellUnitConversionType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CurrentTolCellUnitConversionType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentTolCellVariableType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CurrentTolCellVariableType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.CurrentTolCellVariableType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp CurrentTolCellVariableType.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAVisibleCell">
+<span class="sig-name descname"><span class="pre">DeleteAVisibleCell</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp.DeleteAVisibleCell"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAVisibleCell" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the SpreadSheetOp DeleteAVisibleCell message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAnExportedVariableAttachment">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeleteAnExportedVariableAttachment</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAnExportedVariableAttachment" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp DeleteAnExportedVariableAttachment.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAnImportedVariableAttachment">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeleteAnImportedVariableAttachment</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteAnImportedVariableAttachment" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp DeleteAnImportedVariableAttachment.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteCurrentCellsImportedOrExportedVariableAttachment">
+<span class="sig-name descname"><span class="pre">DeleteCurrentCellsImportedOrExportedVariableAttachment</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp.DeleteCurrentCellsImportedOrExportedVariableAttachment"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.DeleteCurrentCellsImportedOrExportedVariableAttachment" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the SpreadSheetOp DeleteCurrentCellsImportedOrExportedVariableAttachment message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.EnergyPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnergyPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.EnergyPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp EnergyPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExcludeFromColdInitialize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExcludeFromColdInitialize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExcludeFromColdInitialize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ExcludeFromColdInitialize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExecuteAfterPressureFlowStep">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExecuteAfterPressureFlowStep</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExecuteAfterPressureFlowStep" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ExecuteAfterPressureFlowStep.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExecuteAtEachCompositionStep">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExecuteAtEachCompositionStep</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExecuteAtEachCompositionStep" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ExecuteAtEachCompositionStep.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExecuteBeforePressureFlowStep">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExecuteBeforePressureFlowStep</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExecuteBeforePressureFlowStep" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ExecuteBeforePressureFlowStep.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportCellTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExportCellTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportCellTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ExportCellTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportVariableDescription">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExportVariableDescription</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportVariableDescription" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ExportVariableDescription.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportVariableSourceCellName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExportVariableSourceCellName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportVariableSourceCellName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ExportVariableSourceCellName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportVariableType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExportVariableType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ExportVariableType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ExportVariableType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.FormulaCellName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FormulaCellName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.FormulaCellName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp FormulaCellName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportCellTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ImportCellTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportCellTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ImportCellTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportVariableDescription">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ImportVariableDescription</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportVariableDescription" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ImportVariableDescription.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportVariableTargetCellName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ImportVariableTargetCellName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportVariableTargetCellName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ImportVariableTargetCellName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportVariableType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ImportVariableType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ImportVariableType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ImportVariableType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.InitializeCellFromSourceCase">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InitializeCellFromSourceCase</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.InitializeCellFromSourceCase" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp InitializeCellFromSourceCase.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.MakeANewCellVisibleForOutsideInspection">
+<span class="sig-name descname"><span class="pre">MakeANewCellVisibleForOutsideInspection</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdspreadsheetop.html#UsdSpreadSheetOp.MakeANewCellVisibleForOutsideInspection"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.MakeANewCellVisibleForOutsideInspection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the SpreadSheetOp MakeANewCellVisibleForOutsideInspection message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.NumberOfColumns">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfColumns</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.NumberOfColumns" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp NumberOfColumns.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.NumberOfRows">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">NumberOfRows</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.NumberOfRows" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp NumberOfRows.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.OnlyFormulaCellNames">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">OnlyFormulaCellNames</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.OnlyFormulaCellNames" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp OnlyFormulaCellNames.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.PVWorkTermContribution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PVWorkTermContribution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.PVWorkTermContribution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp PVWorkTermContribution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.PVWorkTermEnableContribution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PVWorkTermEnableContribution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.PVWorkTermEnableContribution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp PVWorkTermEnableContribution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.PageTabsEnum">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PageTabsEnum</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.PageTabsEnum" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp PageTabsEnum.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.RowNamesForSpreadsheet">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RowNamesForSpreadsheet</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.RowNamesForSpreadsheet" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp RowNamesForSpreadsheet.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.SpreadSheetIsOwnedByAnOptimizer">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SpreadSheetIsOwnedByAnOptimizer</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.SpreadSheetIsOwnedByAnOptimizer" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp SpreadSheetIsOwnedByAnOptimizer.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.StartCellForExport">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StartCellForExport</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.StartCellForExport" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp StartCellForExport.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.StartCellForImport">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StartCellForImport</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.StartCellForImport" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp StartCellForImport.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.StaticHeadSetting">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StaticHeadSetting</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.StaticHeadSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp StaticHeadSetting.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ToleranceCellNoError">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ToleranceCellNoError</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ToleranceCellNoError" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ToleranceCellNoError.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ToleranceCellNotAFormula">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ToleranceCellNotAFormula</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ToleranceCellNotAFormula" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ToleranceCellNotAFormula.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ToleranceType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ToleranceType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.ToleranceType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp ToleranceType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellCanHaveAnAngleType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedCellCanHaveAnAngleType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellCanHaveAnAngleType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedCellCanHaveAnAngleType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellCanHaveVariableType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedCellCanHaveVariableType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellCanHaveVariableType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedCellCanHaveVariableType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellHasImportedExportedVariable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedCellHasImportedExportedVariable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellHasImportedExportedVariable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedCellHasImportedExportedVariable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellIsBrowsable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedCellIsBrowsable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellIsBrowsable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedCellIsBrowsable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedCellName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedCellName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedCellTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedCellTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellVariableType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedCellVariableType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellVariableType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedCellVariableType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellsVariableDescription">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedCellsVariableDescription</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedCellsVariableDescription" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedCellsVariableDescription.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedXPosn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedXPosn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedXPosn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedXPosn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedYPosn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TrackedYPosn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.TrackedYPosn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp TrackedYPosn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.UnitSet">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UnitSet</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.UnitSet" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp UnitSet.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.UseIntegratorPeriods">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseIntegratorPeriods</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.UseIntegratorPeriods" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp UseIntegratorPeriods.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellSourceCellName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VisibleCellSourceCellName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellSourceCellName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp VisibleCellSourceCellName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellTag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VisibleCellTag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellTag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp VisibleCellTag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellUnitConversionType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VisibleCellUnitConversionType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellUnitConversionType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp VisibleCellUnitConversionType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellVariableDescription">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VisibleCellVariableDescription</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellVariableDescription" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp VisibleCellVariableDescription.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellVariableType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VisibleCellVariableType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellVariableType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp VisibleCellVariableType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellVariableType1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VisibleCellVariableType1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdspreadsheetop.UsdSpreadSheetOp.VisibleCellVariableType1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the SpreadSheetOp VisibleCellVariableType1.</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdsimplesolidsep.html" class="btn btn-neutral float-left" title="UsdSimpleSolidSep class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdstreamcutterop.html" class="btn btn-neutral float-right" title="UsdStreamCutterOp class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "unisim": {
+      "type": "stdio",
+      "command": ".venv/Scripts/unisimconnect-mcp.exe",
+      "args": [],
+      "env": {
+        "UNISIM_MCP_VISIBLE": "false",
+        "UNISIM_MCP_CASE_DIRS": "unisim_sdk/samples"
+      }
+    }
+  }
+}

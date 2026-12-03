@@ -1,0 +1,5 @@
+``UsdTee`` class
+==================
+
+.. autoclass:: unisimconnect.usdops.usdtee.UsdTee
+	:members:

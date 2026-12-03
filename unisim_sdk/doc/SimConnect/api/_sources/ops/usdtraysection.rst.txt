@@ -1,0 +1,5 @@
+``UsdTraySection`` class
+==========================
+
+.. autoclass:: unisimconnect.usdops.usdtraysection.UsdTraySection
+	:members:

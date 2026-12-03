@@ -1,0 +1,26 @@
+/* Main content */
+.wy-nav-content {
+    max-width: none;
+}
+/* Sidebar header */
+.wy-side-nav-search, .wy-nav-top {
+    background: #ee3124; /* Honeywell Digital Red */
+}
+/* Sidebar */
+.wy-nav-side {
+    background-color: #606060; /* Honeywell Gray 70 */
+}
+/* Sidebar caption-text */
+.wy-menu > .caption > span.caption-text {
+    color: #ffffff; /* White */
+}
+/* Change logo size */
+.wy-side-nav-search .wy-dropdown > a img.logo, .wy-side-nav-search > a img.logo {
+    width: 200px;
+}
+/* Change color in toc */
+/* .rst-content .toctree-wrapper ul li a {color: #007bc2} */
+/* Change table alignment */
+.wy-table-responsive {
+    vertical-align: top;
+}

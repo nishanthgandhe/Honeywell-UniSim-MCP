@@ -1,0 +1,5 @@
+``UsdSimpleSolidSep`` class
+=============================
+
+.. autoclass:: unisimconnect.usdops.usdsimplesolidsep.UsdSimpleSolidSep
+	:members:

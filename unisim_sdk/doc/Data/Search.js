@@ -1,0 +1,1 @@
+define({r:0.5,st:'Stem',n:1,t:[0],m:[],u:['../SimConnect/How_To__Python_.htm'],s:['+','folder','reduc'],p:[['+',1],['add_pdt',1],['bwrs',5],['control',1],['email',0],['from',16],['initialise',1],['make_tag_info',15],['of',1],['play_script_commands',1],['return',6],['slide',1],['the',1],['toolbar',4],['usdnrtlpropspkg',16],['yield',0]]});

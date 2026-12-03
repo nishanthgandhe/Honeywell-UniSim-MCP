@@ -1,0 +1,5 @@
+``UsdFractOp`` class
+======================
+
+.. autoclass:: unisimconnect.usdops.usdfractop.UsdFractOp
+	:members:

@@ -1,0 +1,5 @@
+``UsdColumnOp`` class
+=======================
+
+.. autoclass:: unisimconnect.usdops.usdcolumnop.UsdColumnOp
+	:members:

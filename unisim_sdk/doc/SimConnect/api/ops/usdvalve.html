@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UsdValve class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UsdVirtualstreamOperation class" href="usdvirtualstreamoperation.html" />
+    <link rel="prev" title="UsdOperation class" href="usdunitop.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../api/alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorCurrentPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorCurrentPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorDampingCoefficient"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorDampingCoefficient</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorDeadTimeModelSelection"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorDeadTimeModelSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorDesiredPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorDesiredPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorHasFailed"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorHasFailed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorMaximumPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorMaximumPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorMinimumPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorMinimumPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorMode"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorMode</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorRate"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorRate</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorResponseDirection"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorResponseDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorSecondOrderTimeConstant"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorSecondOrderTimeConstant</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorStrokeTimeToClose"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorStrokeTimeToClose</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorStrokeTimeToOpen"><code class="docutils literal notranslate"><span class="pre">UsdValve.ActuatorStrokeTimeToOpen</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.BlockValveSizeForActuator"><code class="docutils literal notranslate"><span class="pre">UsdValve.BlockValveSizeForActuator</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassCheckValveEnum"><code class="docutils literal notranslate"><span class="pre">UsdValve.BypassCheckValveEnum</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveFlow"><code class="docutils literal notranslate"><span class="pre">UsdValve.BypassValveFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveFp"><code class="docutils literal notranslate"><span class="pre">UsdValve.BypassValveFp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveSizeForCv"><code class="docutils literal notranslate"><span class="pre">UsdValve.BypassValveSizeForCv</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveTypeForSizing"><code class="docutils literal notranslate"><span class="pre">UsdValve.BypassValveTypeForSizing</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveXt"><code class="docutils literal notranslate"><span class="pre">UsdValve.BypassValveXt</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.C1"><code class="docutils literal notranslate"><span class="pre">UsdValve.C1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.CMEBSetting"><code class="docutils literal notranslate"><span class="pre">UsdValve.CMEBSetting</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.CMEBStatus"><code class="docutils literal notranslate"><span class="pre">UsdValve.CMEBStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.CarSeal"><code class="docutils literal notranslate"><span class="pre">UsdValve.CarSeal</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.Cg"><code class="docutils literal notranslate"><span class="pre">UsdValve.Cg</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ChokedLiquidFlow"><code class="docutils literal notranslate"><span class="pre">UsdValve.ChokedLiquidFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.CompositionPeriod"><code class="docutils literal notranslate"><span class="pre">UsdValve.CompositionPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.CriticalPressureRatio"><code class="docutils literal notranslate"><span class="pre">UsdValve.CriticalPressureRatio</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.DeadTimeConstantValue"><code class="docutils literal notranslate"><span class="pre">UsdValve.DeadTimeConstantValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.DeadTimeModelTimeConstant"><code class="docutils literal notranslate"><span class="pre">UsdValve.DeadTimeModelTimeConstant</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.DigitalActuatorDesiredPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.DigitalActuatorDesiredPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.DisableFlashesInDynamics"><code class="docutils literal notranslate"><span class="pre">UsdValve.DisableFlashesInDynamics</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ESDInvertedState"><code class="docutils literal notranslate"><span class="pre">UsdValve.ESDInvertedState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.EnergyPeriod"><code class="docutils literal notranslate"><span class="pre">UsdValve.EnergyPeriod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ExcludeFromColdInitialize"><code class="docutils literal notranslate"><span class="pre">UsdValve.ExcludeFromColdInitialize</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.FailPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.FailPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.FeedDiameter"><code class="docutils literal notranslate"><span class="pre">UsdValve.FeedDiameter</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.FeedPressure"><code class="docutils literal notranslate"><span class="pre">UsdValve.FeedPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.FeedTemperature"><code class="docutils literal notranslate"><span class="pre">UsdValve.FeedTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.Fp"><code class="docutils literal notranslate"><span class="pre">UsdValve.Fp</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.FrictionFactorEquation"><code class="docutils literal notranslate"><span class="pre">UsdValve.FrictionFactorEquation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.FrictionPressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdValve.FrictionPressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.FrictionalDeltaPAllowable"><code class="docutils literal notranslate"><span class="pre">UsdValve.FrictionalDeltaPAllowable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.HandleDensitiesForMultiphaseSystemsRigorously"><code class="docutils literal notranslate"><span class="pre">UsdValve.HandleDensitiesForMultiphaseSystemsRigorously</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.HandleMultiphaseFlowsRigorously"><code class="docutils literal notranslate"><span class="pre">UsdValve.HandleMultiphaseFlowsRigorously</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.HasDPSpec"><code class="docutils literal notranslate"><span class="pre">UsdValve.HasDPSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.HasFlowSpec"><code class="docutils literal notranslate"><span class="pre">UsdValve.HasFlowSpec</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.Holdup"><code class="docutils literal notranslate"><span class="pre">UsdValve.Holdup</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.HoldupTemperature"><code class="docutils literal notranslate"><span class="pre">UsdValve.HoldupTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.InletMolecularWeight"><code class="docutils literal notranslate"><span class="pre">UsdValve.InletMolecularWeight</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.InletPressure"><code class="docutils literal notranslate"><span class="pre">UsdValve.InletPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.InsertLimitSwitch"><code class="docutils literal notranslate"><span class="pre">UsdValve.InsertLimitSwitch()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.IsCheckValve"><code class="docutils literal notranslate"><span class="pre">UsdValve.IsCheckValve</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.IsVaporChokedCriticalFlow"><code class="docutils literal notranslate"><span class="pre">UsdValve.IsVaporChokedCriticalFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.K1"><code class="docutils literal notranslate"><span class="pre">UsdValve.K1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.K2"><code class="docutils literal notranslate"><span class="pre">UsdValve.K2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.KValueDampFactor"><code class="docutils literal notranslate"><span class="pre">UsdValve.KValueDampFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.Km"><code class="docutils literal notranslate"><span class="pre">UsdValve.Km</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchActiveState"><code class="docutils literal notranslate"><span class="pre">UsdValve.LimitSwitchActiveState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchLocation"><code class="docutils literal notranslate"><span class="pre">UsdValve.LimitSwitchLocation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchOnActuatorNotValve"><code class="docutils literal notranslate"><span class="pre">UsdValve.LimitSwitchOnActuatorNotValve</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchThreshold"><code class="docutils literal notranslate"><span class="pre">UsdValve.LimitSwitchThreshold</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchUseMalfunctionFlag"><code class="docutils literal notranslate"><span class="pre">UsdValve.LimitSwitchUseMalfunctionFlag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.LockedOut"><code class="docutils literal notranslate"><span class="pre">UsdValve.LockedOut</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MainValveFlow"><code class="docutils literal notranslate"><span class="pre">UsdValve.MainValveFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MakeKExactlyFitTheFlowEquation"><code class="docutils literal notranslate"><span class="pre">UsdValve.MakeKExactlyFitTheFlowEquation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionActuatorFailPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionActuatorFailPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDampingCoefficient"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionDampingCoefficient</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDelayTime"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionDelayTime</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDisable"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionDisable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDuration"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionDuration</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDurationType"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionDurationType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionEnable"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionEnable()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionEnableDisable10"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionEnableDisable10</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionFailPositionValue"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionFailPositionValue</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsActuatorFailureFailed"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionIsActuatorFailureFailed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsLeakageFailed"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionIsLeakageFailed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsPluggingFactorFailed"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionIsPluggingFactorFailed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsPositionerHuntingFailed"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionIsPositionerHuntingFailed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsPositionerOffsetFailed"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionIsPositionerOffsetFailed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsStemInertiaFailed"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionIsStemInertiaFailed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsStickyStemFailed"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionIsStickyStemFailed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionLeakage"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionLeakage</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionPlugging"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionPlugging</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionPluggingRestrictionFlag"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionPluggingRestrictionFlag</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionPositionerOffset"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionPositionerOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionRampTime"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionRampTime</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStatus"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionStatus</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStatusGlobalElectricalFailure"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionStatusGlobalElectricalFailure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStatusGlobalInstrumentAirFailure"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionStatusGlobalInstrumentAirFailure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStemInertia"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionStemInertia</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStickyStem"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionStickyStem</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionUpsetType"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionUpsetType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionUseMalfunction"><code class="docutils literal notranslate"><span class="pre">UsdValve.MalfunctionUseMalfunction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MassFlow"><code class="docutils literal notranslate"><span class="pre">UsdValve.MassFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ModelLiquidChoke"><code class="docutils literal notranslate"><span class="pre">UsdValve.ModelLiquidChoke</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.MolarFlow"><code class="docutils literal notranslate"><span class="pre">UsdValve.MolarFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PVWorkTermContribution"><code class="docutils literal notranslate"><span class="pre">UsdValve.PVWorkTermContribution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PVWorkTermEnableContribution"><code class="docutils literal notranslate"><span class="pre">UsdValve.PVWorkTermEnableContribution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PercentOpen"><code class="docutils literal notranslate"><span class="pre">UsdValve.PercentOpen</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PerformanceCurve1"><code class="docutils literal notranslate"><span class="pre">UsdValve.PerformanceCurve1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PerformanceCurveByPass1"><code class="docutils literal notranslate"><span class="pre">UsdValve.PerformanceCurveByPass1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeFrictionFactorDarcy"><code class="docutils literal notranslate"><span class="pre">UsdValve.PipeFrictionFactorDarcy</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeK"><code class="docutils literal notranslate"><span class="pre">UsdValve.PipeK</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeLength"><code class="docutils literal notranslate"><span class="pre">UsdValve.PipeLength</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeMaterialType"><code class="docutils literal notranslate"><span class="pre">UsdValve.PipeMaterialType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeRoughness"><code class="docutils literal notranslate"><span class="pre">UsdValve.PipeRoughness</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeVelocity"><code class="docutils literal notranslate"><span class="pre">UsdValve.PipeVelocity</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PrefixOrSuffixValveName"><code class="docutils literal notranslate"><span class="pre">UsdValve.PrefixOrSuffixValveName</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PressureDrop"><code class="docutils literal notranslate"><span class="pre">UsdValve.PressureDrop</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.PressureDropSelectionSteadyState"><code class="docutils literal notranslate"><span class="pre">UsdValve.PressureDropSelectionSteadyState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ProductPressure"><code class="docutils literal notranslate"><span class="pre">UsdValve.ProductPressure</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ProductTemperature"><code class="docutils literal notranslate"><span class="pre">UsdValve.ProductTemperature</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.RemoveLimitSwitch"><code class="docutils literal notranslate"><span class="pre">UsdValve.RemoveLimitSwitch</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.Resistance"><code class="docutils literal notranslate"><span class="pre">UsdValve.Resistance</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ResistanceType"><code class="docutils literal notranslate"><span class="pre">UsdValve.ResistanceType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ReynoldsNumber"><code class="docutils literal notranslate"><span class="pre">UsdValve.ReynoldsNumber</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.SizingDeltaPUserInput"><code class="docutils literal notranslate"><span class="pre">UsdValve.SizingDeltaPUserInput</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.SizingFlowRateUserInput"><code class="docutils literal notranslate"><span class="pre">UsdValve.SizingFlowRateUserInput</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.SizingValveOpening"><code class="docutils literal notranslate"><span class="pre">UsdValve.SizingValveOpening</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.StaticHeadContribution"><code class="docutils literal notranslate"><span class="pre">UsdValve.StaticHeadContribution</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.StaticHeadSetting"><code class="docutils literal notranslate"><span class="pre">UsdValve.StaticHeadSetting</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.StickinessConstant"><code class="docutils literal notranslate"><span class="pre">UsdValve.StickinessConstant</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.SwitchMalfunction"><code class="docutils literal notranslate"><span class="pre">UsdValve.SwitchMalfunction</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.TagNamesOfFirst2LimitSwitches"><code class="docutils literal notranslate"><span class="pre">UsdValve.TagNamesOfFirst2LimitSwitches</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.Tagged"><code class="docutils literal notranslate"><span class="pre">UsdValve.Tagged</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.TimeConstant"><code class="docutils literal notranslate"><span class="pre">UsdValve.TimeConstant</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.TotalFlowIn"><code class="docutils literal notranslate"><span class="pre">UsdValve.TotalFlowIn</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.UpdatePipeResistancekWhileSolvingRECOMMENDED"><code class="docutils literal notranslate"><span class="pre">UsdValve.UpdatePipeResistancekWhileSolvingRECOMMENDED</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.UseInletVaporFractionForValveSizingRECOMMENDED"><code class="docutils literal notranslate"><span class="pre">UsdValve.UseInletVaporFractionForValveSizingRECOMMENDED</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.UseIntegratorPeriods"><code class="docutils literal notranslate"><span class="pre">UsdValve.UseIntegratorPeriods</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.UseMassVaporFractionForTwoPhaseFlowRECOMMENDED"><code class="docutils literal notranslate"><span class="pre">UsdValve.UseMassVaporFractionForTwoPhaseFlowRECOMMENDED</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.UsePipeModelOnlyDisableValve"><code class="docutils literal notranslate"><span class="pre">UsdValve.UsePipeModelOnlyDisableValve</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.UseTrueCriticalPressureForLiquidChoking"><code class="docutils literal notranslate"><span class="pre">UsdValve.UseTrueCriticalPressureForLiquidChoking</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveCurrentPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveCurrentPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveINTROLStyle"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveINTROLStyle</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveLimitSwitchState"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveLimitSwitchState</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveMASONEILANStyle"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveMASONEILANStyle</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveMOKVELDStyle"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveMOKVELDStyle</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveManufacturer"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveManufacturer</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveMaximumPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveMaximumPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveMinimumPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveMinimumPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveOffset"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveSizeForCv"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveSizeForCv</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveSizingInputSelection"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveSizingInputSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStation"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStation</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorCurrentPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationActuatorCurrentPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorLinearRates"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationActuatorLinearRates</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorMaximumPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationActuatorMaximumPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorMinimumPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationActuatorMinimumPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorOperatingMode"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationActuatorOperatingMode</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorResponseDirection"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationActuatorResponseDirection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorStrokeTimeToClose"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationActuatorStrokeTimeToClose</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorStrokeTimeToOpen"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationActuatorStrokeTimeToOpen</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorTimeConstant"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationActuatorTimeConstant</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockInActuatorDesiredPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBlockInActuatorDesiredPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockInDigitalActuatorDesiredPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBlockInDigitalActuatorDesiredPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockOutActuatorDesiredPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBlockOutActuatorDesiredPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockOutDigitalActuatorDesiredPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBlockOutDigitalActuatorDesiredPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassC1"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassC1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassCg"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassCg</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassCriticalPressureRatio"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassCriticalPressureRatio</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassFrictionalDeltaPAllowable"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassFrictionalDeltaPAllowable</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassK1"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassK1</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassK2"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassK2</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassKm"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassKm</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassOperatingCharacteristics"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassOperatingCharacteristics</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassResistanceCvOrK"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassResistanceCvOrK</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassSizingMethod"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationByPassSizingMethod</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassActuatorDesiredPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBypassActuatorDesiredPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassDigitalActuatorDesiredPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBypassDigitalActuatorDesiredPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassINTROLValveTypeSelection"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBypassINTROLValveTypeSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassMASONEILANTypeSelection"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBypassMASONEILANTypeSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassMOKVELDTypeSelection"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBypassMOKVELDTypeSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassManufacturerSelection"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBypassManufacturerSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassVALTEKValveTypeSelection"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationBypassVALTEKValveTypeSelection</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationChokedLiquidFlow"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationChokedLiquidFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationIsVaporChokedCriticalFlow"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationIsVaporChokedCriticalFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationKValueDampFactor"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationKValueDampFactor</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveCurrentPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationValveCurrentPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveMaximumPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationValveMaximumPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveMinimumPosition"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationValveMinimumPosition</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveOffset"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationValveOffset</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveStickinessTimeConstant"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveStationValveStickinessTimeConstant</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveType"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveType</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveTypeForSizing"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveTypeForSizing</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveVALTEKStyle"><code class="docutils literal notranslate"><span class="pre">UsdValve.ValveVALTEKStyle</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.VapourPressureOfInlet"><code class="docutils literal notranslate"><span class="pre">UsdValve.VapourPressureOfInlet</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.Volume"><code class="docutils literal notranslate"><span class="pre">UsdValve.Volume</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.VolumeFlow"><code class="docutils literal notranslate"><span class="pre">UsdValve.VolumeFlow</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.Xt"><code class="docutils literal notranslate"><span class="pre">UsdValve.Xt</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.attach_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdValve.attach_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.attach_ProductStream"><code class="docutils literal notranslate"><span class="pre">UsdValve.attach_ProductStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.get_FeedStream"><code class="docutils literal notranslate"><span class="pre">UsdValve.get_FeedStream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve.get_ProductStream"><code class="docutils literal notranslate"><span class="pre">UsdValve.get_ProductStream()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/ops/usdvalve.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="usdvalve-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class<a class="headerlink" href="#usdvalve-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdops.usdvalve.</span></span><span class="sig-name descname"><span class="pre">UsdValve</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">simcase</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fsname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'Main'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvalve.html#UsdValve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD Valve Unit Operation</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>simcase</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code>) – A reference to simulation case hosting USD Valve Unit Operation</p></li>
+<li><p><strong>opname</strong> (<em>str</em>) – USD Unit Operation name</p></li>
+<li><p><strong>fsname</strong> (<em>str</em><em>, </em><em>optional</em>) – USD Flowsheet name</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – Exception if the Unit Operation cannot be found in the case</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve" title="unisimconnect.usdops.usdvalve.UsdValve"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdValve</span></code></a> instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="#unisimconnect.usdops.usdvalve.UsdValve" title="unisimconnect.usdops.usdvalve.UsdValve"><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdValve</span></code></a></p>
+</dd>
+</dl>
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorCurrentPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorCurrentPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorCurrentPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorCurrentPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorDampingCoefficient">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorDampingCoefficient</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorDampingCoefficient" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorDampingCoefficient.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorDeadTimeModelSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorDeadTimeModelSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorDeadTimeModelSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorDeadTimeModelSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorDesiredPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorDesiredPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorDesiredPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorDesiredPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorHasFailed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorHasFailed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorHasFailed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorHasFailed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorMaximumPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorMaximumPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorMaximumPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorMaximumPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorMinimumPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorMinimumPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorMinimumPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorMinimumPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorMode">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorMode</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorMode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorMode.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorRate">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorRate</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorRate" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorRate.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorResponseDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorResponseDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorResponseDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorResponseDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorSecondOrderTimeConstant">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorSecondOrderTimeConstant</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorSecondOrderTimeConstant" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorSecondOrderTimeConstant.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorStrokeTimeToClose">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorStrokeTimeToClose</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorStrokeTimeToClose" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorStrokeTimeToClose.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ActuatorStrokeTimeToOpen">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ActuatorStrokeTimeToOpen</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ActuatorStrokeTimeToOpen" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ActuatorStrokeTimeToOpen.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.BlockValveSizeForActuator">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BlockValveSizeForActuator</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.BlockValveSizeForActuator" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve BlockValveSizeForActuator.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.BypassCheckValveEnum">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BypassCheckValveEnum</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassCheckValveEnum" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve BypassCheckValveEnum.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.BypassValveFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BypassValveFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve BypassValveFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.BypassValveFp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BypassValveFp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveFp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve BypassValveFp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.BypassValveSizeForCv">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BypassValveSizeForCv</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveSizeForCv" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve BypassValveSizeForCv.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.BypassValveTypeForSizing">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BypassValveTypeForSizing</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveTypeForSizing" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve BypassValveTypeForSizing.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.BypassValveXt">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">BypassValveXt</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.BypassValveXt" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve BypassValveXt.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.C1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">C1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.C1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve C1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.CMEBSetting">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CMEBSetting</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.CMEBSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve CMEBSetting.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.CMEBStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CMEBStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.CMEBStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve CMEBStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.CarSeal">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CarSeal</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.CarSeal" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve CarSeal.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.Cg">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Cg</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.Cg" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve Cg.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ChokedLiquidFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ChokedLiquidFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ChokedLiquidFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ChokedLiquidFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.CompositionPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CompositionPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.CompositionPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve CompositionPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.CriticalPressureRatio">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">CriticalPressureRatio</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.CriticalPressureRatio" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve CriticalPressureRatio.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.DeadTimeConstantValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeadTimeConstantValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.DeadTimeConstantValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve DeadTimeConstantValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.DeadTimeModelTimeConstant">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DeadTimeModelTimeConstant</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.DeadTimeModelTimeConstant" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve DeadTimeModelTimeConstant.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.DigitalActuatorDesiredPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DigitalActuatorDesiredPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.DigitalActuatorDesiredPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve DigitalActuatorDesiredPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.DisableFlashesInDynamics">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">DisableFlashesInDynamics</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.DisableFlashesInDynamics" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve DisableFlashesInDynamics.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ESDInvertedState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ESDInvertedState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ESDInvertedState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ESDInvertedState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.EnergyPeriod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">EnergyPeriod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.EnergyPeriod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve EnergyPeriod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ExcludeFromColdInitialize">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ExcludeFromColdInitialize</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ExcludeFromColdInitialize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ExcludeFromColdInitialize.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.FailPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FailPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.FailPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve FailPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.FeedDiameter">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedDiameter</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.FeedDiameter" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve FeedDiameter.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.FeedPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.FeedPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve FeedPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.FeedTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FeedTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.FeedTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve FeedTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.Fp">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Fp</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.Fp" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve Fp.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.FrictionFactorEquation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FrictionFactorEquation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.FrictionFactorEquation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve FrictionFactorEquation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.FrictionPressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FrictionPressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.FrictionPressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve FrictionPressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.FrictionalDeltaPAllowable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">FrictionalDeltaPAllowable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.FrictionalDeltaPAllowable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve FrictionalDeltaPAllowable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.HandleDensitiesForMultiphaseSystemsRigorously">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HandleDensitiesForMultiphaseSystemsRigorously</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.HandleDensitiesForMultiphaseSystemsRigorously" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve HandleDensitiesForMultiphaseSystemsRigorously.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.HandleMultiphaseFlowsRigorously">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HandleMultiphaseFlowsRigorously</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.HandleMultiphaseFlowsRigorously" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve HandleMultiphaseFlowsRigorously.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.HasDPSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HasDPSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.HasDPSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve HasDPSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.HasFlowSpec">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HasFlowSpec</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.HasFlowSpec" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve HasFlowSpec.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.Holdup">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Holdup</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.Holdup" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve Holdup.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.HoldupTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">HoldupTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.HoldupTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve HoldupTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.InletMolecularWeight">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InletMolecularWeight</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.InletMolecularWeight" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve InletMolecularWeight.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.InletPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">InletPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.InletPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve InletPressure.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.InsertLimitSwitch">
+<span class="sig-name descname"><span class="pre">InsertLimitSwitch</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvalve.html#UsdValve.InsertLimitSwitch"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.InsertLimitSwitch" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Valve InsertLimitSwitch message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.IsCheckValve">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IsCheckValve</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.IsCheckValve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve IsCheckValve.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.IsVaporChokedCriticalFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">IsVaporChokedCriticalFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.IsVaporChokedCriticalFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve IsVaporChokedCriticalFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.K1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">K1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.K1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve K1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.K2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">K2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.K2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve K2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.KValueDampFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">KValueDampFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.KValueDampFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve KValueDampFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.Km">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Km</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.Km" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve Km.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchActiveState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LimitSwitchActiveState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchActiveState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve LimitSwitchActiveState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchLocation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LimitSwitchLocation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchLocation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve LimitSwitchLocation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchOnActuatorNotValve">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LimitSwitchOnActuatorNotValve</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchOnActuatorNotValve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve LimitSwitchOnActuatorNotValve.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchThreshold">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LimitSwitchThreshold</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchThreshold" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve LimitSwitchThreshold.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchUseMalfunctionFlag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LimitSwitchUseMalfunctionFlag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.LimitSwitchUseMalfunctionFlag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve LimitSwitchUseMalfunctionFlag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.LockedOut">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">LockedOut</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.LockedOut" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve LockedOut.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MainValveFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MainValveFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MainValveFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MainValveFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MakeKExactlyFitTheFlowEquation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MakeKExactlyFitTheFlowEquation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MakeKExactlyFitTheFlowEquation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MakeKExactlyFitTheFlowEquation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionActuatorFailPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionActuatorFailPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionActuatorFailPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionActuatorFailPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDampingCoefficient">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionDampingCoefficient</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDampingCoefficient" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionDampingCoefficient.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDelayTime">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionDelayTime</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDelayTime" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionDelayTime.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDisable">
+<span class="sig-name descname"><span class="pre">MalfunctionDisable</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvalve.html#UsdValve.MalfunctionDisable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDisable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Valve MalfunctionDisable message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDuration">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionDuration</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDuration" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionDuration.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDurationType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionDurationType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionDurationType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionDurationType.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionEnable">
+<span class="sig-name descname"><span class="pre">MalfunctionEnable</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvalve.html#UsdValve.MalfunctionEnable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionEnable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Send the Valve MalfunctionEnable message.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionEnableDisable10">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionEnableDisable10</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionEnableDisable10" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionEnableDisable10.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionFailPositionValue">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionFailPositionValue</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionFailPositionValue" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionFailPositionValue.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsActuatorFailureFailed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionIsActuatorFailureFailed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsActuatorFailureFailed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionIsActuatorFailureFailed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsLeakageFailed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionIsLeakageFailed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsLeakageFailed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionIsLeakageFailed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsPluggingFactorFailed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionIsPluggingFactorFailed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsPluggingFactorFailed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionIsPluggingFactorFailed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsPositionerHuntingFailed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionIsPositionerHuntingFailed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsPositionerHuntingFailed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionIsPositionerHuntingFailed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsPositionerOffsetFailed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionIsPositionerOffsetFailed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsPositionerOffsetFailed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionIsPositionerOffsetFailed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsStemInertiaFailed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionIsStemInertiaFailed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsStemInertiaFailed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionIsStemInertiaFailed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsStickyStemFailed">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionIsStickyStemFailed</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionIsStickyStemFailed" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionIsStickyStemFailed.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionLeakage">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionLeakage</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionLeakage" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionLeakage.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionPlugging">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionPlugging</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionPlugging" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionPlugging.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionPluggingRestrictionFlag">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionPluggingRestrictionFlag</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionPluggingRestrictionFlag" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionPluggingRestrictionFlag.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionPositionerOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionPositionerOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionPositionerOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionPositionerOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionRampTime">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionRampTime</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionRampTime" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionRampTime.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStatus">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionStatus</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStatus" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionStatus.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStatusGlobalElectricalFailure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionStatusGlobalElectricalFailure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStatusGlobalElectricalFailure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionStatusGlobalElectricalFailure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStatusGlobalInstrumentAirFailure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionStatusGlobalInstrumentAirFailure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStatusGlobalInstrumentAirFailure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionStatusGlobalInstrumentAirFailure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStemInertia">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionStemInertia</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStemInertia" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionStemInertia.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStickyStem">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionStickyStem</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionStickyStem" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionStickyStem.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionUpsetType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionUpsetType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionUpsetType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionUpsetType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MalfunctionUseMalfunction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MalfunctionUseMalfunction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MalfunctionUseMalfunction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MalfunctionUseMalfunction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MassFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MassFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MassFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MassFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ModelLiquidChoke">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ModelLiquidChoke</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ModelLiquidChoke" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ModelLiquidChoke.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.MolarFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">MolarFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.MolarFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve MolarFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PVWorkTermContribution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PVWorkTermContribution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PVWorkTermContribution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PVWorkTermContribution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PVWorkTermEnableContribution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PVWorkTermEnableContribution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PVWorkTermEnableContribution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PVWorkTermEnableContribution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PercentOpen">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PercentOpen</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PercentOpen" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PercentOpen.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PerformanceCurve1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PerformanceCurve1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PerformanceCurve1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PerformanceCurve1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PerformanceCurveByPass1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PerformanceCurveByPass1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PerformanceCurveByPass1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PerformanceCurveByPass1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PipeFrictionFactorDarcy">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PipeFrictionFactorDarcy</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeFrictionFactorDarcy" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PipeFrictionFactorDarcy.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PipeK">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PipeK</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeK" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PipeK.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PipeLength">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PipeLength</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeLength" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PipeLength.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PipeMaterialType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PipeMaterialType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeMaterialType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PipeMaterialType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PipeRoughness">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PipeRoughness</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeRoughness" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PipeRoughness.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PipeVelocity">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PipeVelocity</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PipeVelocity" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PipeVelocity.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PrefixOrSuffixValveName">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PrefixOrSuffixValveName</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PrefixOrSuffixValveName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PrefixOrSuffixValveName.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PressureDrop">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureDrop</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PressureDrop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PressureDrop.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.PressureDropSelectionSteadyState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">PressureDropSelectionSteadyState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.PressureDropSelectionSteadyState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve PressureDropSelectionSteadyState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ProductPressure">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductPressure</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ProductPressure" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ProductPressure.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ProductTemperature">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ProductTemperature</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ProductTemperature" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ProductTemperature.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.RemoveLimitSwitch">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">RemoveLimitSwitch</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.RemoveLimitSwitch" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve RemoveLimitSwitch.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.Resistance">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Resistance</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.Resistance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve Resistance.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ResistanceType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ResistanceType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ResistanceType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ResistanceType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ReynoldsNumber">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ReynoldsNumber</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ReynoldsNumber" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ReynoldsNumber.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.SizingDeltaPUserInput">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SizingDeltaPUserInput</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.SizingDeltaPUserInput" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve SizingDeltaPUserInput.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.SizingFlowRateUserInput">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SizingFlowRateUserInput</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.SizingFlowRateUserInput" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve SizingFlowRateUserInput.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.SizingValveOpening">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SizingValveOpening</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.SizingValveOpening" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve SizingValveOpening.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.StaticHeadContribution">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StaticHeadContribution</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.StaticHeadContribution" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve StaticHeadContribution.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.StaticHeadSetting">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StaticHeadSetting</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.StaticHeadSetting" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve StaticHeadSetting.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.StickinessConstant">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">StickinessConstant</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.StickinessConstant" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve StickinessConstant.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.SwitchMalfunction">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">SwitchMalfunction</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.SwitchMalfunction" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve SwitchMalfunction.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.TagNamesOfFirst2LimitSwitches">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TagNamesOfFirst2LimitSwitches</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.TagNamesOfFirst2LimitSwitches" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve TagNamesOfFirst2LimitSwitches.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.Tagged">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Tagged</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.Tagged" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve Tagged.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.TimeConstant">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TimeConstant</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.TimeConstant" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve TimeConstant.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.TotalFlowIn">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">TotalFlowIn</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.TotalFlowIn" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve TotalFlowIn.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.UpdatePipeResistancekWhileSolvingRECOMMENDED">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UpdatePipeResistancekWhileSolvingRECOMMENDED</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.UpdatePipeResistancekWhileSolvingRECOMMENDED" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve UpdatePipeResistancekWhileSolvingRECOMMENDED.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.UseInletVaporFractionForValveSizingRECOMMENDED">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseInletVaporFractionForValveSizingRECOMMENDED</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.UseInletVaporFractionForValveSizingRECOMMENDED" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve UseInletVaporFractionForValveSizingRECOMMENDED.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.UseIntegratorPeriods">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseIntegratorPeriods</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.UseIntegratorPeriods" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve UseIntegratorPeriods.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.UseMassVaporFractionForTwoPhaseFlowRECOMMENDED">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseMassVaporFractionForTwoPhaseFlowRECOMMENDED</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.UseMassVaporFractionForTwoPhaseFlowRECOMMENDED" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve UseMassVaporFractionForTwoPhaseFlowRECOMMENDED.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.UsePipeModelOnlyDisableValve">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UsePipeModelOnlyDisableValve</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.UsePipeModelOnlyDisableValve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve UsePipeModelOnlyDisableValve.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.UseTrueCriticalPressureForLiquidChoking">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">UseTrueCriticalPressureForLiquidChoking</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.UseTrueCriticalPressureForLiquidChoking" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve UseTrueCriticalPressureForLiquidChoking.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveCurrentPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveCurrentPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveCurrentPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveCurrentPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveINTROLStyle">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveINTROLStyle</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveINTROLStyle" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveINTROLStyle.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveLimitSwitchState">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveLimitSwitchState</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveLimitSwitchState" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveLimitSwitchState.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveMASONEILANStyle">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveMASONEILANStyle</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveMASONEILANStyle" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveMASONEILANStyle.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveMOKVELDStyle">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveMOKVELDStyle</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveMOKVELDStyle" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveMOKVELDStyle.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveManufacturer">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveManufacturer</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveManufacturer" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveManufacturer.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveMaximumPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveMaximumPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveMaximumPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveMaximumPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveMinimumPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveMinimumPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveMinimumPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveMinimumPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveSizeForCv">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveSizeForCv</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveSizeForCv" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveSizeForCv.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveSizingInputSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveSizingInputSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveSizingInputSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveSizingInputSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStation">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStation</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStation" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStation.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorCurrentPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationActuatorCurrentPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorCurrentPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationActuatorCurrentPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorLinearRates">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationActuatorLinearRates</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorLinearRates" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationActuatorLinearRates.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorMaximumPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationActuatorMaximumPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorMaximumPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationActuatorMaximumPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorMinimumPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationActuatorMinimumPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorMinimumPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationActuatorMinimumPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorOperatingMode">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationActuatorOperatingMode</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorOperatingMode" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationActuatorOperatingMode.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorResponseDirection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationActuatorResponseDirection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorResponseDirection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationActuatorResponseDirection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorStrokeTimeToClose">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationActuatorStrokeTimeToClose</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorStrokeTimeToClose" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationActuatorStrokeTimeToClose.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorStrokeTimeToOpen">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationActuatorStrokeTimeToOpen</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorStrokeTimeToOpen" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationActuatorStrokeTimeToOpen.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorTimeConstant">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationActuatorTimeConstant</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationActuatorTimeConstant" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationActuatorTimeConstant.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockInActuatorDesiredPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBlockInActuatorDesiredPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockInActuatorDesiredPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBlockInActuatorDesiredPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockInDigitalActuatorDesiredPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBlockInDigitalActuatorDesiredPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockInDigitalActuatorDesiredPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBlockInDigitalActuatorDesiredPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockOutActuatorDesiredPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBlockOutActuatorDesiredPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockOutActuatorDesiredPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBlockOutActuatorDesiredPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockOutDigitalActuatorDesiredPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBlockOutDigitalActuatorDesiredPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBlockOutDigitalActuatorDesiredPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBlockOutDigitalActuatorDesiredPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassC1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassC1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassC1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassC1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassCg">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassCg</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassCg" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassCg.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassCriticalPressureRatio">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassCriticalPressureRatio</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassCriticalPressureRatio" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassCriticalPressureRatio.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassFrictionalDeltaPAllowable">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassFrictionalDeltaPAllowable</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassFrictionalDeltaPAllowable" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassFrictionalDeltaPAllowable.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassK1">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassK1</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassK1" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassK1.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassK2">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassK2</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassK2" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassK2.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassKm">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassKm</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassKm" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassKm.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassOperatingCharacteristics">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassOperatingCharacteristics</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassOperatingCharacteristics" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassOperatingCharacteristics.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassResistanceCvOrK">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassResistanceCvOrK</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassResistanceCvOrK" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassResistanceCvOrK.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassSizingMethod">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationByPassSizingMethod</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationByPassSizingMethod" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationByPassSizingMethod.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassActuatorDesiredPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBypassActuatorDesiredPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassActuatorDesiredPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBypassActuatorDesiredPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassDigitalActuatorDesiredPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBypassDigitalActuatorDesiredPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassDigitalActuatorDesiredPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBypassDigitalActuatorDesiredPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassINTROLValveTypeSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBypassINTROLValveTypeSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassINTROLValveTypeSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBypassINTROLValveTypeSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassMASONEILANTypeSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBypassMASONEILANTypeSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassMASONEILANTypeSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBypassMASONEILANTypeSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassMOKVELDTypeSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBypassMOKVELDTypeSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassMOKVELDTypeSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBypassMOKVELDTypeSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassManufacturerSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBypassManufacturerSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassManufacturerSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBypassManufacturerSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassVALTEKValveTypeSelection">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationBypassVALTEKValveTypeSelection</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationBypassVALTEKValveTypeSelection" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationBypassVALTEKValveTypeSelection.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationChokedLiquidFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationChokedLiquidFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationChokedLiquidFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationChokedLiquidFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationIsVaporChokedCriticalFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationIsVaporChokedCriticalFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationIsVaporChokedCriticalFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationIsVaporChokedCriticalFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationKValueDampFactor">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationKValueDampFactor</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationKValueDampFactor" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationKValueDampFactor.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveCurrentPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationValveCurrentPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveCurrentPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationValveCurrentPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveMaximumPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationValveMaximumPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveMaximumPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationValveMaximumPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveMinimumPosition">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationValveMinimumPosition</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveMinimumPosition" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationValveMinimumPosition.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveOffset">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationValveOffset</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveOffset" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationValveOffset.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveStickinessTimeConstant">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveStationValveStickinessTimeConstant</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">object</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveStationValveStickinessTimeConstant" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveStationValveStickinessTimeConstant.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveType">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveType</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveType" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveType.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveTypeForSizing">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveTypeForSizing</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveTypeForSizing" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveTypeForSizing.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.ValveVALTEKStyle">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">ValveVALTEKStyle</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.ValveVALTEKStyle" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve ValveVALTEKStyle.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.VapourPressureOfInlet">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VapourPressureOfInlet</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.VapourPressureOfInlet" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve VapourPressureOfInlet.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.Volume">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Volume</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.Volume" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve Volume.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.VolumeFlow">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">VolumeFlow</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.VolumeFlow" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve VolumeFlow.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.Xt">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">Xt</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></em><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.Xt" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get or set the Valve Xt.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.attach_FeedStream">
+<span class="sig-name descname"><span class="pre">attach_FeedStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">feed</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvalve.html#UsdValve.attach_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.attach_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set FeedStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>feed</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.attach_ProductStream">
+<span class="sig-name descname"><span class="pre">attach_ProductStream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prod</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvalve.html#UsdValve.attach_ProductStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.attach_ProductStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set ProductStream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>prod</strong> (<em>UsdStreamSummary</em>) – Stream to set</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.get_FeedStream">
+<span class="sig-name descname"><span class="pre">get_FeedStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvalve.html#UsdValve.get_FeedStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.get_FeedStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get feed</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdops.usdvalve.UsdValve.get_ProductStream">
+<span class="sig-name descname"><span class="pre">get_ProductStream</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdops/usdvalve.html#UsdValve.get_ProductStream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdops.usdvalve.UsdValve.get_ProductStream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get prod</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="usdunitop.html" class="btn btn-neutral float-left" title="UsdOperation class" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdvirtualstreamoperation.html" class="btn btn-neutral float-right" title="UsdVirtualstreamOperation class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

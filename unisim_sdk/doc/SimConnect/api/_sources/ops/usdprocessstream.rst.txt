@@ -1,0 +1,5 @@
+``UsdProcessStream`` class
+============================
+
+.. autoclass:: unisimconnect.usdops.usdprocessstream.UsdProcessStream
+	:members:

@@ -1,0 +1,5 @@
+``UsdEoOperation`` class
+========================
+
+.. autoclass:: unisimconnect.usdopseo.usdeounitop.UsdEoOperation
+    :members:

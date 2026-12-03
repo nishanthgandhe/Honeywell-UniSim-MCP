@@ -1,0 +1,5 @@
+``UsdRecycle`` class
+======================
+
+.. autoclass:: unisimconnect.usdops.usdrecycle.UsdRecycle
+	:members:

@@ -1,0 +1,5 @@
+``RawChart`` class
+==================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesignapi.RawChart
+   :members:

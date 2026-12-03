@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniSimDesign class &mdash; UniSim Connect  documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="UniSimDesignEo class" href="usdeoapi.html" />
+    <link rel="prev" title="Installation" href="../install/install.html" />
+    <link href="../_static/style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../index.html" class="icon icon-home"> UniSim Connect
+            <img src="../_static/Honeywell_Logo_RGB_Wht.png" class="logo" alt="Logo"/>
+          </a>
+              <div class="version">
+                2.3.x
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">First Steps</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../install/install.html">Installation</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">API Reference</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code></a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_case"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.add_case()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_energy_stream"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.add_energy_stream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_material_stream"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.add_material_stream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_pdt"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.add_pdt()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_unitop"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.add_unitop()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.can_solve"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.can_solve</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.download"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.download()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.flowsheet"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.flowsheet</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.freeze_data"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.freeze_data()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_csv_output_data"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_csv_output_data()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_data_by_moniker"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_data_by_moniker()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_data_by_monikers"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_data_by_monikers()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_energy_stream"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_energy_stream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_moniker"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_moniker()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_object_instance"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_object_instance()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_pdt"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_pdt()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_preference"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_preference()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_stream"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_stream()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_stripchart_names"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_stripchart_names()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_value"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_value()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_value_by_moniker"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_value_by_moniker()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_values_by_monikers"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.get_values_by_monikers()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_case_loaded"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.is_case_loaded()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_initialized"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.is_initialized()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_solving"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.is_solving()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_specified"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.is_specified()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.listmodels"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.listmodels()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.open_case"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.open_case()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.optimizer"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.optimizer</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.play_script"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.play_script()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.play_script_command"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.play_script_command()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.play_script_commands"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.play_script_commands()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.publish"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.publish()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.quit"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.quit()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.read_csv()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.remove_pdt"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.remove_pdt()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_csv_output_data"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.set_csv_output_data()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_preference"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.set_preference()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_value"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.set_value()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_value_by_moniker"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.set_value_by_moniker()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.simcase"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.simcase</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.solve"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.solve()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.solve_hold"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.solve_hold()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.timeout"><code class="docutils literal notranslate"><span class="pre">UniSimDesign.timeout</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="usdeoapi.html"><code class="docutils literal notranslate"><span class="pre">UniSimDesignEo</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="integratorapi.html"><code class="docutils literal notranslate"><span class="pre">Integrator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="optimizerapi.html"><code class="docutils literal notranslate"><span class="pre">Optimizer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="simcaseapi.html"><code class="docutils literal notranslate"><span class="pre">SimulationCase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="pdtapi.html"><code class="docutils literal notranslate"><span class="pre">ProcessDataTable</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="basisapi.html"><code class="docutils literal notranslate"><span class="pre">BasisManager</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="fluidapi.html"><code class="docutils literal notranslate"><span class="pre">FluidPackage</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rawchartapi.html"><code class="docutils literal notranslate"><span class="pre">RawChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stripchartapi.html"><code class="docutils literal notranslate"><span class="pre">StripChart</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="timebaseapi.html"><code class="docutils literal notranslate"><span class="pre">TimeBase</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="alarmapi.html"><code class="docutils literal notranslate"><span class="pre">Alarm</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="alarmmanagerapi.html"><code class="docutils literal notranslate"><span class="pre">AlarmManager</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdadjustop.html"><code class="docutils literal notranslate"><span class="pre">UsdAdjustOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaircooler.html"><code class="docutils literal notranslate"><span class="pre">UsdAirCooler</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdalkalineelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdAlkalineElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdaminefitter.html"><code class="docutils literal notranslate"><span class="pre">UsdAmineFitter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbaghousefilter.html"><code class="docutils literal notranslate"><span class="pre">UsdBaghouseFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbalanceop.html"><code class="docutils literal notranslate"><span class="pre">UsdBalanceOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdblend.html"><code class="docutils literal notranslate"><span class="pre">UsdBlend</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleancountdown.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountDown</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleancountup.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanCountUp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanoffdly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOffDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanondly.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOnDly</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanand.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanAnd</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanlatch.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanLatch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleannot.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanNot</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdbooleanxor.html"><code class="docutils literal notranslate"><span class="pre">UsdBooleanXOr</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcauseandeffect.html"><code class="docutils literal notranslate"><span class="pre">UsdCauseAndEffect</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcentrifuge.html"><code class="docutils literal notranslate"><span class="pre">UsdCentrifuge</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcolumnop.html"><code class="docutils literal notranslate"><span class="pre">UsdColumnOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcompressop.html"><code class="docutils literal notranslate"><span class="pre">UsdCompressOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller.html"><code class="docutils literal notranslate"><span class="pre">UsdController</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller_mpc.html"><code class="docutils literal notranslate"><span class="pre">UsdController_MPC</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcontroller_rato.html"><code class="docutils literal notranslate"><span class="pre">UsdController_RATO</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdconversionreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdConversionReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdconveyor.html"><code class="docutils literal notranslate"><span class="pre">UsdConveyor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcoolerop.html"><code class="docutils literal notranslate"><span class="pre">UsdCoolerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcrudefeeder.html"><code class="docutils literal notranslate"><span class="pre">UsdCrudeFeeder</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdcrusher.html"><code class="docutils literal notranslate"><span class="pre">UsdCrusher</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usddelumperop.html"><code class="docutils literal notranslate"><span class="pre">UsdDelumperOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usddigitalpoint.html"><code class="docutils literal notranslate"><span class="pre">UsdDigitalPoint</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdequilibriumreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEquilibriumReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdexpandop.html"><code class="docutils literal notranslate"><span class="pre">UsdExpandOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdfiredheater.html"><code class="docutils literal notranslate"><span class="pre">UsdFiredHeater</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdfractop.html"><code class="docutils literal notranslate"><span class="pre">UsdFractOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdgascyclone.html"><code class="docutils literal notranslate"><span class="pre">UsdGasCyclone</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdgibbsreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdGibbsReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdheaterop.html"><code class="docutils literal notranslate"><span class="pre">UsdHeaterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdheatexch.html"><code class="docutils literal notranslate"><span class="pre">UsdHeatExch</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdkineticreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdKineticReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdlngop.html"><code class="docutils literal notranslate"><span class="pre">UsdLngOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdmembraneseparation.html"><code class="docutils literal notranslate"><span class="pre">UsdMembraneSeparation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdmixerop.html"><code class="docutils literal notranslate"><span class="pre">UsdMixerOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpemelectrolyzer.html"><code class="docutils literal notranslate"><span class="pre">UsdPEMElectrolyzer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpfreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdPFReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpipesegment.html"><code class="docutils literal notranslate"><span class="pre">UsdPipeSegment</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdprocessstream.html"><code class="docutils literal notranslate"><span class="pre">UsdProcessStream</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdpumpop.html"><code class="docutils literal notranslate"><span class="pre">UsdPumpOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdrecycle.html"><code class="docutils literal notranslate"><span class="pre">UsdRecycle</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdrotaryfilter.html"><code class="docutils literal notranslate"><span class="pre">UsdRotaryFilter</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsaturateop.html"><code class="docutils literal notranslate"><span class="pre">UsdSaturateOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdscreenoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdScreenOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdselectorblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSelectorBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsetoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdSetOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsignalblock.html"><code class="docutils literal notranslate"><span class="pre">UsdSignalBlock</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdsimplesolidsep.html"><code class="docutils literal notranslate"><span class="pre">UsdSimpleSolidSep</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdspreadsheetop.html"><code class="docutils literal notranslate"><span class="pre">UsdSpreadSheetOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdstreamcutterop.html"><code class="docutils literal notranslate"><span class="pre">UsdStreamCutterOp</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdtee.html"><code class="docutils literal notranslate"><span class="pre">UsdTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdtraysection.html"><code class="docutils literal notranslate"><span class="pre">UsdTraySection</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdunitop.html"><code class="docutils literal notranslate"><span class="pre">UsdOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ops/usdvirtualstreamoperation.html"><code class="docutils literal notranslate"><span class="pre">UsdVirtualstreamOperation</span></code> class</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">USD EO Unit Operation Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocatalyticfixedbedreactor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCatalyticFixedBedReactor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeocompressor.html"><code class="docutils literal notranslate"><span class="pre">UsdEoCompressor</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoexpander.html"><code class="docutils literal notranslate"><span class="pre">UsdEoExpander</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeomixer.html"><code class="docutils literal notranslate"><span class="pre">UsdEoMixer</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeonewseparator.html"><code class="docutils literal notranslate"><span class="pre">UsdEoNewSeparator</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopipe.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPipe</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoport.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPort</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeopump.html"><code class="docutils literal notranslate"><span class="pre">UsdEoPump</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeorelieforifice.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefOrifice</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeoreliefvalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoReliefValve</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeotee.html"><code class="docutils literal notranslate"><span class="pre">UsdEoTee</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeounitop.html"><code class="docutils literal notranslate"><span class="pre">UsdEoOperation</span></code> class</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../eo_ops/usdeovalve.html"><code class="docutils literal notranslate"><span class="pre">UsdEoValve</span></code> class</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">UniSim Connect</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a></li>
+      <li class="breadcrumb-item active"><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/api/usdapi.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="unisimdesign-class">
+<h1><code class="docutils literal notranslate"><span class="pre">UniSimDesign</span></code> class<a class="headerlink" href="#unisimdesign-class" title="Permalink to this heading">¶</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">unisimconnect.usdapi.unisimdesignapi.</span></span><span class="sig-name descname"><span class="pre">UniSimDesign</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">case_path</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">preference_file</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">visible</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_logger</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">logger</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">load_flowsheet</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">load_basismanager</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_remote</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">use_azure</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">url</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">auth</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign" title="Permalink to this definition">¶</a></dt>
+<dd><p>USD accessor class wrapper</p>
+<p>The object <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign"><code class="xref py py-class docutils literal notranslate"><span class="pre">UniSimDesign</span></code></a> provides top level access to launch a new
+instance of UniSim Design (USD), or attach to an existing running instance.
+Various methods are provided to allow you to directly interact with the
+underlying USD model or to access other classes to perform specific
+activities. All scripts using the API employ <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign"><code class="xref py py-class docutils literal notranslate"><span class="pre">UniSimDesign</span></code></a> as the
+major gateway component to application interaction.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>case_path</strong> (<em>str</em><em> (</em><em>denoting the path to a .usc file</em><em>) or </em><em>int</em><em> (</em><em>denoting the
+process ID</em><em> of </em><em>a running USD instance</em><em>)</em><em>, </em><em>optional</em>) – Full path to UniSim Design case file (.usc) or a process
+ID corresponding to a running instance of USD</p></li>
+<li><p><strong>preference_file</strong> (<em>str</em><em>, </em><em>optional</em>) – Full path to a UniSim Design preference file</p></li>
+<li><p><strong>visible</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether the launched application should be made visible on
+screen. Defaults to <code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+<li><p><strong>use_logger</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to log diagnostics to file. Defaults to <code class="docutils literal notranslate"><span class="pre">False</span></code></p></li>
+<li><p><strong>logger</strong> (<em>logging.Logger</em><em>, </em><em>optional</em>) – Users logger instance to use for logging</p></li>
+<li><p><strong>load_flowsheet</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to load flowsheet metadata. Defaults to
+<code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+<li><p><strong>load_basismanager</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to load basis manager. Defaults to <code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+<li><p><strong>use_remote</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to use remote communicator. Defaults to <code class="docutils literal notranslate"><span class="pre">False</span></code></p></li>
+<li><p><strong>url</strong> (<em>str</em><em>, </em><em>optional</em>) – Web address of properly configured remote server.</p></li>
+<li><p><strong>auth</strong> (<em>tuple</em><em> (</em><em>str</em><em>,</em><em>str</em><em>,</em><em>str</em><em>)</em><em>, </em><em>optional</em>) – Authentication credentials of remote server (username,
+password, orderkey)</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_case">
+<span class="sig-name descname"><span class="pre">add_case</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">case_path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">load_basismanager</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">load_flowsheet</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.add_case"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_case" title="Permalink to this definition">¶</a></dt>
+<dd><p>Add a new simulation case to the application</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>case_path</strong> (<em>str</em>) – Full path to the UniSimDesign case (.usc) file</p></li>
+<li><p><strong>load_basismanager</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to load basis manager. Defaults to
+<code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+<li><p><strong>load_flowsheet</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to load flowsheet metadata. Defaults to
+<code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+</ul>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This method assumes no other cases exist and that the new
+case will be added as the first and only case</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_energy_stream">
+<span class="sig-name descname"><span class="pre">add_energy_stream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.add_energy_stream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_energy_stream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Add a new USD energy stream to the active case</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – Name of new USD energy stream</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_material_stream">
+<span class="sig-name descname"><span class="pre">add_material_stream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.add_material_stream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_material_stream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Add a new USD material stream to the active case</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – Name of new USD material stream</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_pdt">
+<span class="sig-name descname"><span class="pre">add_pdt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="pdtapi.html#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable"><span class="pre">ProcessDataTable</span></a></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.add_pdt"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_pdt" title="Permalink to this definition">¶</a></dt>
+<dd><p>Add a new Process Data Table (PDT) to the case</p>
+<p>Convenience routine to create new Process Data Table (PDT)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – Name of new Process Data Table (PDT)</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p><a class="reference internal" href="pdtapi.html#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">ProcessDataTable</span></code></a> instance</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p><a class="reference internal" href="pdtapi.html#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">ProcessDataTable</span></code></a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_unitop">
+<span class="sig-name descname"><span class="pre">add_unitop</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">usd_type</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.add_unitop"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.add_unitop" title="Permalink to this definition">¶</a></dt>
+<dd><p>Add a new unit operation to the active case</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>name</strong> (<em>str</em>) – Name of new unit operation</p></li>
+<li><p><strong>usd_type</strong> (<em>str</em>) – Internal USD Type of unit operation to add</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.can_solve">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">can_solve</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></em><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.can_solve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Determine if the current case can be solved</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p><code class="docutils literal notranslate"><span class="pre">True</span></code> if case is in a state to be solved, <code class="docutils literal notranslate"><span class="pre">False</span></code> if not</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.download">
+<span class="sig-name descname"><span class="pre">download</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">requested_path</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.download"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.download" title="Permalink to this definition">¶</a></dt>
+<dd><p>Download the requested model from the remote mode server</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>model</strong> (<em>str</em>) – Model name</p></li>
+<li><p><strong>requested_path</strong> (<em>str</em>) – Destination path of the zip file containing appropriate model info (altview config file and any associated graphics)</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>Zip file containing material for subsequent AltView runner launch</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.flowsheet">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">flowsheet</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">Flowsheet</span></em><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.flowsheet" title="Permalink to this definition">¶</a></dt>
+<dd><p>The Main flowsheet for the loaded case</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>A reference to <code class="xref py py-class docutils literal notranslate"><span class="pre">Flowsheet</span></code> object</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.freeze_data">
+<span class="sig-name descname"><span class="pre">freeze_data</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">freeze</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.freeze_data"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.freeze_data" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set whether or not to freeze the data while the solver is holding</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>freeze</strong> – <code class="docutils literal notranslate"><span class="pre">True</span></code> if data should be frozen, <code class="docutils literal notranslate"><span class="pre">False</span></code> if not</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_csv_output_data">
+<span class="sig-name descname"><span class="pre">get_csv_output_data</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dataset_name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_csv_output_data"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_csv_output_data" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the named data set specified in <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv"><code class="xref py py-func docutils literal notranslate"><span class="pre">read_csv()</span></code></a></p>
+<p>Gets values of the output variables corresponding to the named data set</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>dataset_name</strong> (<em>str</em>) – Name of the data set extracted from the csv file
+processed via <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv"><code class="xref py py-func docutils literal notranslate"><span class="pre">read_csv()</span></code></a></p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>List of values or None</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>List of floats</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_data_by_moniker">
+<span class="sig-name descname"><span class="pre">get_data_by_moniker</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">moniker</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_data_by_moniker"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_data_by_moniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get value, unit of measure and status (calc/specifiable/default) of variable by passing raw moniker specification</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>moniker</strong> (<em>str</em>) – USD full moniker specification</p>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if moniker is invalid</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>Tuple of Value(s) Display Uoms(s) and Status(s) 0=Calculated, 1=Specified, 2=Adjustable, 4=Temporary of requested tag</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>float or float[], string or string[], int or int[]</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_data_by_monikers">
+<span class="sig-name descname"><span class="pre">get_data_by_monikers</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">monikers</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_data_by_monikers"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_data_by_monikers" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get value, unit of measure and status (calc/specifiable/default) of variable by passing raw moniker specification</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>monikers</strong> – list of USD full moniker specifications</p>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if moniker is invalid</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>List of Tuples of Value(s) Display Uoms(s) and Status(s) 0=Calculated, 1=Specified, 2=Adjustable, 4=Temporary of requested tag</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>list of tuples of float or float[], string or string[], int or int[]</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_energy_stream">
+<span class="sig-name descname"><span class="pre">get_energy_stream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">UsdStreamSummary</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_energy_stream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_energy_stream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get access to existing Process/Material Stream</p>
+<p>Convenience routine to access stream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – Name of existing stream</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdStreamSummary</span></code> instance or None if no stream exists</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdStreamSummary</span></code></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_moniker">
+<span class="sig-name descname"><span class="pre">get_moniker</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tag</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_moniker"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_moniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get full internal moniker of the provided USD tag (variable)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>tag</strong> (<em>str</em>) – USD tag in format <code class="docutils literal notranslate"><span class="pre">'UnitOpName.VarName'</span></code></p>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if <code class="docutils literal notranslate"><span class="pre">'UnitOpName.VarName'</span></code> is invalid</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>USD full moniker string</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>str</p>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This method is only for USD unitop variables in the main
+flowsheet</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_object_instance">
+<span class="sig-name descname"><span class="pre">get_object_instance</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_object_instance"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_object_instance" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the unit operation type from its instance name</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – Name of unit operation</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>tuple of object type and path</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>tuple</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_pdt">
+<span class="sig-name descname"><span class="pre">get_pdt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="pdtapi.html#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable"><span class="pre">ProcessDataTable</span></a></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_pdt"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_pdt" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get a reference to a named Process Data Table (PDT)</p>
+<p>Convenience routine to access existing named Process Data Table (PDT)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – Name of existing Process Data Table (PDT)</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p><a class="reference internal" href="pdtapi.html#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">ProcessDataTable</span></code></a> instance or None if none exists</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p><a class="reference internal" href="pdtapi.html#unisimconnect.usdapi.unisimdesignapi.ProcessDataTable" title="unisimconnect.usdapi.unisimdesignapi.ProcessDataTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">ProcessDataTable</span></code></a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_preference">
+<span class="sig-name descname"><span class="pre">get_preference</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_preference"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_preference" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get a specific preference from current UniSim Design instance</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – Name of preference</p>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p>Exception if preference string cannot be located</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>requested value if preference located</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>str or float (depending on preference)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_stream">
+<span class="sig-name descname"><span class="pre">get_stream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">UsdStreamSummary</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_stream"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_stream" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get access to existing Process/Material Stream</p>
+<p>Convenience routine to access stream</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – Name of existing stream</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdStreamSummary</span></code> instance or None if no stream exists</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p><code class="xref py py-class docutils literal notranslate"><span class="pre">UsdStreamSummary</span></code></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_stripchart_names">
+<span class="sig-name descname"><span class="pre">get_stripchart_names</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_stripchart_names"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_stripchart_names" title="Permalink to this definition">¶</a></dt>
+<dd><p>Return list of strip chart names specified in the case’s DataBook</p>
+<p>Use the returned name with the StripChart object to get an interface to a chart object</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>list of chart names</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_value">
+<span class="sig-name descname"><span class="pre">get_value</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tag</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_value"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_value" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get value of the provided USD tag (variable)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>tag</strong> (<em>str</em>) – USD tag in format <code class="docutils literal notranslate"><span class="pre">'UnitOpName.VarName'</span></code></p></li>
+<li><p><strong>unit</strong> (<em>str</em><em>, </em><em>optional</em>) – Unit of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if <code class="docutils literal notranslate"><span class="pre">'UnitOpName.VarName'</span></code> is invalid</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>Value(s) of requested tag</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>float or float[]</p>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This method is only for USD unitop variables in the main
+flowsheet</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_value_by_moniker">
+<span class="sig-name descname"><span class="pre">get_value_by_moniker</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">moniker</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_value_by_moniker"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_value_by_moniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get value of variable by passing raw moniker specification</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>moniker</strong> (<em>str</em>) – USD full moniker specification</p></li>
+<li><p><strong>unit</strong> (<em>str</em><em>, </em><em>optional</em>) – Unit of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if moniker is invalid</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>Value(s) of requested tag</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>float or float[]</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_values_by_monikers">
+<span class="sig-name descname"><span class="pre">get_values_by_monikers</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">monikers</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.get_values_by_monikers"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.get_values_by_monikers" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get values of variables by passing a list of raw moniker specifications</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>monikers</strong> – list of strings representing full USD moniker specification</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>Values of requested tags</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_case_loaded">
+<span class="sig-name descname"><span class="pre">is_case_loaded</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.is_case_loaded"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_case_loaded" title="Permalink to this definition">¶</a></dt>
+<dd><p>Determine if a case is loaded in the current UniSim Design instance</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p><code class="docutils literal notranslate"><span class="pre">True</span></code> if a case is loaded in the current USD instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_initialized">
+<span class="sig-name descname"><span class="pre">is_initialized</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.is_initialized"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_initialized" title="Permalink to this definition">¶</a></dt>
+<dd><p>Determine if connected to a valid UniSim Design instance</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p><code class="docutils literal notranslate"><span class="pre">True</span></code> if connected to a valid USD instance</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_solving">
+<span class="sig-name descname"><span class="pre">is_solving</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.is_solving"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_solving" title="Permalink to this definition">¶</a></dt>
+<dd><p>Determine if the solver is still active</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p><code class="docutils literal notranslate"><span class="pre">True</span></code> if the solver is currently active, <code class="docutils literal notranslate"><span class="pre">False</span></code> if not</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>bool</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>This method refers to the main flowsheet, comprising all 
+subflowsheets, not just a particular eo subflowsheet</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_specified">
+<span class="sig-name descname"><span class="pre">is_specified</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tag</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.is_specified"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.is_specified" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get whether the provided USD tag is specifiable</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>tag</strong> (<em>str</em>) – USD tag in format <code class="docutils literal notranslate"><span class="pre">'UnitOpName.VarName'</span></code></p>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if <code class="docutils literal notranslate"><span class="pre">'UnitOpName.VarName'</span></code> is invalid</p>
+</dd>
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p><code class="docutils literal notranslate"><span class="pre">True</span></code> or <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>bool</p>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<ul class="simple">
+<li><p>The tag must represent a scalar variable, as we don’t currently
+handle vectors</p></li>
+<li><p>This method is only for USD unitop variables in the main flowsheet</p></li>
+</ul>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.listmodels">
+<span class="sig-name descname"><span class="pre">listmodels</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.listmodels"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.listmodels" title="Permalink to this definition">¶</a></dt>
+<dd><p>List the published models available from the remote model server for AltView</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>list of available model names</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>list</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.open_case">
+<span class="sig-name descname"><span class="pre">open_case</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">case_path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">load_basismanager</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">load_flowsheet</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.open_case"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.open_case" title="Permalink to this definition">¶</a></dt>
+<dd><p>Opens the UniSim case file into the current UniSim instance</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>case_path</strong> (<em>str</em>) – Full path to the required UniSim Design (.usc) file</p></li>
+<li><p><strong>load_basismanager</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to load basis manager. Defaults to
+<code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+<li><p><strong>load_flowsheet</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to load flowsheet metadata. Defaults to
+<code class="docutils literal notranslate"><span class="pre">True</span></code></p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>FileNotFoundError</strong> – if case_path does not point to a valid UniSim
+Design case</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>This method need only be called if you call the
+<a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign"><code class="xref py py-class docutils literal notranslate"><span class="pre">UniSimDesign</span></code></a> constructor without including a case file path.
+An alternative usage scenario is to open a different case in an 
+existing USD instance having closed the original.</p>
+</div>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.optimizer">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">optimizer</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="optimizerapi.html#unisimconnect.usdapi.unisimdesignapi.Optimizer" title="unisimconnect.usdapi.unisimdesignapi.Optimizer"><span class="pre">Optimizer</span></a></em><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.optimizer" title="Permalink to this definition">¶</a></dt>
+<dd><p>The Optimizer associated with this case</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p><a class="reference internal" href="optimizerapi.html#unisimconnect.usdapi.unisimdesignapi.Optimizer" title="unisimconnect.usdapi.unisimdesignapi.Optimizer"><code class="xref py py-class docutils literal notranslate"><span class="pre">Optimizer</span></code></a> object</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.play_script">
+<span class="sig-name descname"><span class="pre">play_script</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">script</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.play_script"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.play_script" title="Permalink to this definition">¶</a></dt>
+<dd><p>Execute the contents of the passed USD script file</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>script</strong> (<em>str</em>) – The USD script you need to execute</p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p><code class="docutils literal notranslate"><span class="pre">True</span></code> if the script path is correct, <code class="docutils literal notranslate"><span class="pre">False</span></code> if not</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.play_script_command">
+<span class="sig-name descname"><span class="pre">play_script_command</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">command</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.play_script_command"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.play_script_command" title="Permalink to this definition">¶</a></dt>
+<dd><p>Execute the passed raw USD scripting single-line command</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>command</strong> (<em>str</em>) – USD script command to execute</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.play_script_commands">
+<span class="sig-name descname"><span class="pre">play_script_commands</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">commands</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.play_script_commands"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.play_script_commands" title="Permalink to this definition">¶</a></dt>
+<dd><p>Execute passed USD scripting commands</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>commands</strong> – USD script commands to execute</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.publish">
+<span class="sig-name descname"><span class="pre">publish</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filepath</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.publish"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.publish" title="Permalink to this definition">¶</a></dt>
+<dd><p>Upload the passed file (zip) to the remote model server for AltView</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>filepath</strong> (<em>str</em>) – Full path of the zip file containing appropriate model info (case, altview config file and any associated graphics)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.quit">
+<span class="sig-name descname"><span class="pre">quit</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">save</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.quit"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.quit" title="Permalink to this definition">¶</a></dt>
+<dd><p>Exits/terminates the UniSim Design application</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>save</strong> (<em>bool</em><em>, </em><em>optional</em>) – Whether to save any currently loaded case before exiting,
+defaults to <code class="docutils literal notranslate"><span class="pre">False</span></code></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv">
+<span class="sig-name descname"><span class="pre">read_csv</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">csv_path</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.read_csv"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv" title="Permalink to this definition">¶</a></dt>
+<dd><p>Read conventional csv file to set and get nominated variable values</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>csv_path</strong> (<em>str</em>) – Full path to csv file</p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The supported csv file format for setting/getting variable values
+from a USD model must contain the following headers: (<strong>Name</strong>,
+<strong>Type</strong>, <strong>Units</strong>, <strong>DataSet1</strong>, …)</p>
+<p>Other column headers are optional. Typically there will be more than
+one DataSet column, e.g. DataSet1, DataSet2, …</p>
+<p>Example fields for each header are as follows:</p>
+<table class="hlist"><tr><td><ul class="simple">
+<li><p><strong>Name</strong>: FC100.PV, HX-102.TubeOutlet:Fluid.Temperature</p></li>
+<li><p><strong>Type</strong>: one of INPUT, MEAS or CONST for writing values,
+one of OUTPUT, MODEL or CALC for reading values</p></li>
+<li><p><strong>Units</strong>: unit of measure for the variable</p></li>
+<li><p><strong>DataSet#</strong>: value for the variable. For input types
+the supplied value is used to set the variable.
+For output types the value is for validation purposes</p></li>
+</ul>
+</td></tr></table>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.remove_pdt">
+<span class="sig-name descname"><span class="pre">remove_pdt</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.remove_pdt"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.remove_pdt" title="Permalink to this definition">¶</a></dt>
+<dd><p>Delete an existing Process Data Table (PDT)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – Name of existing Process Data Table (PDT)</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_csv_output_data">
+<span class="sig-name descname"><span class="pre">set_csv_output_data</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dataset_name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.set_csv_output_data"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_csv_output_data" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set the named data set specified in <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv"><code class="xref py py-func docutils literal notranslate"><span class="pre">read_csv()</span></code></a></p>
+<p>Sets values of all input variables corresponding to the named data set.
+It returns the values contained in the data set for any required
+verification purposes</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>dataset_name</strong> (<em>str</em>) – Name of the data set extracted from the csv file
+processed via <a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.read_csv"><code class="xref py py-func docutils literal notranslate"><span class="pre">read_csv()</span></code></a></p>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p>List of values or None</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>List of floats</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_preference">
+<span class="sig-name descname"><span class="pre">set_preference</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">val</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.set_preference"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_preference" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set a specific preference for the current UniSim Design instance</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>name</strong> (<em>str</em>) – Name of preference</p></li>
+<li><p><strong>val</strong> (<em>str</em><em> or </em><em>float</em><em> (</em><em>depending on preference</em><em>)</em>) – Value of preference</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns</dt>
+<dd class="field-even"><p><code class="docutils literal notranslate"><span class="pre">True</span></code> if preference is located and set, <code class="docutils literal notranslate"><span class="pre">False</span></code> otherwise</p>
+</dd>
+<dt class="field-odd">Return type</dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_value">
+<span class="sig-name descname"><span class="pre">set_value</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tag</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">val</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.set_value"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_value" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set value of the provided USD tag (variable)</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>tag</strong> (<em>str</em>) – USD tag in format <code class="docutils literal notranslate"><span class="pre">'UnitOpName.VarName'</span></code>
+(e.g. <code class="docutils literal notranslate"><span class="pre">'FIC-100.PV'</span></code>)</p></li>
+<li><p><strong>val</strong> (<em>float</em>) – Tag value</p></li>
+<li><p><strong>unit</strong> (<em>str</em><em>, </em><em>optional</em>) – Unit of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if <code class="docutils literal notranslate"><span class="pre">'UnitOpName.VarName'</span></code> is invalid</p>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This method is only for USD unitop variables in the main
+flowsheet</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_value_by_moniker">
+<span class="sig-name descname"><span class="pre">set_value_by_moniker</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">moniker</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">val</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.set_value_by_moniker"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.set_value_by_moniker" title="Permalink to this definition">¶</a></dt>
+<dd><p>Set value of variable by passing raw moniker specification</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>moniker</strong> (<em>str</em>) – USD full moniker specification</p></li>
+<li><p><strong>val</strong> (<em>float</em>) – Moniker value</p></li>
+<li><p><strong>unit</strong> (<em>str</em><em>, </em><em>optional</em>) – Unit of measure</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises</dt>
+<dd class="field-even"><p><strong>NameError</strong> – if moniker is invalid</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.simcase">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">simcase</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="simcaseapi.html#unisimconnect.usdapi.unisimdesignapi.SimulationCase" title="unisimconnect.usdapi.unisimdesignapi.SimulationCase"><span class="pre">SimulationCase</span></a></em><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.simcase" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the currently instantiated case object <a class="reference internal" href="simcaseapi.html#unisimconnect.usdapi.unisimdesignapi.SimulationCase" title="unisimconnect.usdapi.unisimdesignapi.SimulationCase"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code></a></p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>Currently loaded <a class="reference internal" href="simcaseapi.html#unisimconnect.usdapi.unisimdesignapi.SimulationCase" title="unisimconnect.usdapi.unisimdesignapi.SimulationCase"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code></a></p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p><a class="reference internal" href="simcaseapi.html#unisimconnect.usdapi.unisimdesignapi.SimulationCase" title="unisimconnect.usdapi.unisimdesignapi.SimulationCase"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code></a></p>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Methods in <a class="reference internal" href="simcaseapi.html#unisimconnect.usdapi.unisimdesignapi.SimulationCase" title="unisimconnect.usdapi.unisimdesignapi.SimulationCase"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code></a> allow you to exercise
+control over the mode - particularly when dealing with EO
+(Equation Oriented) modelling</p></li>
+<li><p>The API currently only allows access to a single simulation case</p></li>
+<li><p>Multiple cases are not currently supported</p></li>
+<li><p>When accessing <a class="reference internal" href="simcaseapi.html#unisimconnect.usdapi.unisimdesignapi.SimulationCase" title="unisimconnect.usdapi.unisimdesignapi.SimulationCase"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimulationCase</span></code></a> via the simcase property on
+<a class="reference internal" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign" title="unisimconnect.usdapi.unisimdesignapi.UniSimDesign"><code class="xref py py-class docutils literal notranslate"><span class="pre">UniSimDesign</span></code></a> you will always be returned the first case
+loaded within a UniSimDesign model</p></li>
+</ul>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.solve">
+<span class="sig-name descname"><span class="pre">solve</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.solve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.solve" title="Permalink to this definition">¶</a></dt>
+<dd><p>Explicitly instruct the simulation to solve</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters</dt>
+<dd class="field-odd"><p><strong>timeout</strong> (<em>int</em>) – Seconds (rounded to nearest whole number) to wait for solve to complete before returning</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.solve_hold">
+<span class="sig-name descname"><span class="pre">solve_hold</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/unisimconnect/usdapi/unisimdesignapi.html#UniSimDesign.solve_hold"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.solve_hold" title="Permalink to this definition">¶</a></dt>
+<dd><p>Explicitly instruct the simulation to not solve</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="unisimconnect.usdapi.unisimdesignapi.UniSimDesign.timeout">
+<em class="property"><span class="pre">property</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">timeout</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></em><a class="headerlink" href="#unisimconnect.usdapi.unisimdesignapi.UniSimDesign.timeout" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the timeout value for the server</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns</dt>
+<dd class="field-odd"><p>The timeout value (in seconds rounded to nearest whole number) for the server</p>
+</dd>
+<dt class="field-even">Return type</dt>
+<dd class="field-even"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../install/install.html" class="btn btn-neutral float-left" title="Installation" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="usdeoapi.html" class="btn btn-neutral float-right" title="UniSimDesignEo class" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2023-2025, Honeywell International.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

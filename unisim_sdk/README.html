@@ -1,0 +1,176 @@
+<h1>UniSim Connect 2.3.x</h1>
+<p>This package contains the <strong>UniSim Design R520 release of UniSim Connect (version 2.3.x)</strong> - a collection of libraries and utilities intended to enrich the UniSim development platform. It can be used by developers to complement the traditional OLE/COM programming facilities by offering an alternative approach using the popular Python programming environment - while also offering immediate opportunities to non-developer engineers by means of the UniSim AltView display configuration application. UniSim Connect differs from previous offerings in that it is able to interact with both local UniSim Design cases running on a local machine - and with those hosted remotely at a local network or cloud location. UniSim Connect consists of two main pieces:</p>
+<ul>
+<li><strong>UniSim API</strong> - a Software Development Kit (SDK) allowing the programmer to drive UniSim Design via a python script. Both local and remote (cloud-hosted) models can be controlled by the UniSim Application Programming Interface.</li>
+<li><strong>UniSim AltView</strong> - A reference sample application leveraging the UniSim API allowing the development of custom displays to produce a simplified/focused user interface to an existing UniSim Design case (e.g., UniSim AltView Designer). The resulting configuration can be published to a central remote (cloud or WAN location) and then accessed (via UniSim AltView Runner) to launch, control and interact with a model hosted at the remote location.</li>
+</ul>
+<p>These UniSim Connect components are free to use on a single machine. An additional license is required to take advantage of the remote hosting capabilities. For further details on purchasing UniSim Connect licensing for remote usage please contact your Honeywell Sales or Customer Services Representative.</p>
+<p>This folder contains the following components:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Item</th>
+<th style="text-align:left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">doc</td>
+<td style="text-align:left">The main UniSim Connect documentation packages containing details regarding the python SDK, AltView and model server considerations</td>
+</tr>
+<tr>
+<td style="text-align:left">samples</td>
+<td style="text-align:left">Sample programs showing how to use the SDK, including resource case files (.usc)</td>
+</tr>
+<tr>
+<td style="text-align:left">simserver</td>
+<td style="text-align:left">Server-side components (32 bit) via msi installer to support a UniSim Design Model server for remote operation (Windows or Windows Server OS)</td>
+</tr>
+<tr>
+<td style="text-align:left">README.html</td>
+<td style="text-align:left">this file</td>
+</tr>
+<tr>
+<td style="text-align:left">README_unitops.html</td>
+<td style="text-align:left">List of available USD palette unitop objects for easier access/communication when writing python scripts</td>
+</tr>
+<tr>
+<td style="text-align:left">UniSimConnect.html</td>
+<td style="text-align:left">Link to the UniSim Connect documentation (in doc folder)</td>
+</tr>
+<tr>
+<td style="text-align:left">SignalRCore.zip</td>
+<td style="text-align:left">SignalRCore dlls (32 bit, Windows OS) and configuration files that may need to be manually copied to <code>C:\Program Files (x86)\Honeywell\UniSim Design R49x</code> (for limited backwards compatibility)</td>
+</tr>
+<tr>
+<td style="text-align:left">unisimconnect-x.x.x-py3-none-any.whl</td>
+<td style="text-align:left">Wheel distribution that will pip install into python 3.7.x or above (32 or 64 bit) on Windows or Linux OS</td>
+</tr>
+<tr>
+<td style="text-align:left">wheel_install_check.py</td>
+<td style="text-align:left">Simple file to check for a successful python installation</td>
+</tr>
+<tr>
+<td style="text-align:left">appsettings.json</td>
+<td style="text-align:left">Client-side .Net configuration file for python programs to control the console message logging output (must be placed alongside user py files)</td>
+</tr>
+<tr>
+<td style="text-align:left">usdavdes.exe</td>
+<td style="text-align:left">AltView designer executable (32 bit) - standalone Windows OS app that doesn't require python install</td>
+</tr>
+<tr>
+<td style="text-align:left">usdavrun.exe</td>
+<td style="text-align:left">AltView runner executable (32 bit) - standalone Windows OS app that doesn't require python install</td>
+</tr>
+</tbody>
+</table>
+<h2>Installation and Quick Start</h2>
+<ul>
+<li>On Windows/Linux OS, <strong>.Net 8.0.x</strong> is required <strong>(On Windows OS, users need to ensure both x86 and x64 .Net runtimes are installed)</strong>, see <a href="https://dotnet.microsoft.com/en-us/download/dotnet/8.0">https://dotnet.microsoft.com/en-us/download/dotnet/8.0</a></li>
+<li>It is recommended that a python virtual environment be setup and the necessary packages installed. From this <code>unisim_sdk</code> folder, issue the following command to create the repository's <code>.venv</code> virtual environment in the parent folder (skip creation if it already exists)</li>
+</ul>
+<pre><code class="language-bat">python -m venv ../.venv
+</code></pre>
+<ul>
+<li>Once created, the environment is activated in cmd (Windows OS) as as follows</li>
+</ul>
+<pre><code class="language-bat">..\.venv\Scripts\activate
+</code></pre>
+<ul>
+<li>or on Linux in <code>bash</code> as,</li>
+</ul>
+<pre><code class="language-bash">source ../.venv/bin/activate
+</code></pre>
+<ul>
+<li>Once activated, install the necessary python modules via pip install: <code>pip install unisimconnect-x.x.x-py3-none-any.whl</code></li>
+<li>The only required python package for basic communication usage is <code>pythonnet 3.0.x</code></li>
+<li>Usage on Linux is experimental and must be done with a remote Windows server that is properly configured with the server-side components of UniSim Connect (SimServer)</li>
+</ul>
+<h2>Known Issues</h2>
+<ul>
+<li>When launching <code>unisimdesign.exe</code> in a headless manner via automated scripts or services the instantiation methods in the API may fail to return when opening a UniSim case. This is usually due to certain silent UI pop-ups that block/freeze the application, requiring user input, which weren't otherwise disabled through the API. One such example is when having stale UniSim preference files cached on the system from older UniSim installations when launching newer installations. This particular issue can be solved by removing older preference files in user and system locations (e.g., check and remove older <code>*.pfr</code> files from <code>%APPDATA%\Roaming\Honeywell</code> and <code>C:\Windows\SysWOW64\config\systemprofile\AppData\Roaming\Honeywell</code>)</li>
+</ul>
+<h2>UniSim API</h2>
+<ul>
+<li>All UniSim Design communication functionality is accessible from object <code>UniSimDesign</code> that is imported from <code>unisimconnect.usdapi</code></li>
+<li>Usage of UniSim Design palette unitop libraries is available from <code>unisimconnect.usdops</code> (see documentation and samples for usage guidance and <a href="README_unitops.html">Available Unitops</a> for a listing)</li>
+<li>Remote usage requires a properly configured server (either on-prem or Azure) and user credentials</li>
+</ul>
+<p><strong>Local Communicator Usage:</strong></p>
+<pre><code class="language-python"># include api
+from unisimconnect.usdapi import UniSimDesign
+# include desired unitop library
+from unisimconnect.usdops import UsdController
+
+# defined qualified path to case as a string
+case_path = 'mycase.usc'
+
+# create usd instance
+usd = UniSimDesign(case_path)
+
+# place case in hold mode (optional)
+usd.solve_hold()
+
+# create reference to unitop from provided object label of opened case
+op = UsdController('LIC-100', usd.simcase)
+
+# set some data via property (note: intellisense dot properties)
+op.SP = 30.
+
+# set some data via setter, first check if settable
+if op.can_set('Gain'):
+    op.set_value('Gain', 1.)
+
+# run case
+usd.solve()
+
+# get some data at solution
+opvar = op.OP
+
+# quit application
+usd.quit()
+</code></pre>
+<p><strong>Remote Communicator Usage:</strong></p>
+<pre><code class="language-python"># include api
+from unisimconnect.usdapi import UniSimDesign
+# include desired unitop library
+from unisimconnect.usdops import UsdController
+
+# defined qualified path to case as a string
+case_path = 'mycase.usc'
+
+# define server location and credentials (assuming an on-premise server, not azure)
+url = 'https://server.domain.com/usdRemoteHub'
+credentials = ('UniSimTest@domain.com', 'Testing$Server1', '1a4e-0cfe-77a2-6112-PER') # (user name, password, order key)
+
+# create usd instance (server side) (also prevent UI pop and create log file)
+usd = UniSimDesign(case_path=case_path, visible=False, use_logger=True, use_remote=True, url=url, auth=credentials)
+
+# place case in hold mode (optional)
+usd.solve_hold()
+
+# create reference to unitop from provided object label of opened case
+op = UsdController('LIC-100', usd.simcase)
+
+# set some data via property (note: intellisense dot properties)
+op.SP = 30.
+
+# set some data via setter, first check if settable
+if op.can_set('Gain'):
+    op.set_value('Gain', 1.)
+
+# run case
+usd.solve()
+
+# get some data at solution
+opvar = op.OP
+
+# quit application
+usd.quit()
+</code></pre>
+<h2>UniSim AltView</h2>
+<ul>
+<li><strong>usdavdes.exe</strong> is the AltView <strong>Designer</strong>, used to connect to an existing UniSim Design case on your local machine or build an alternate UI containing key process indicators and similar displays. If required, you can publish your resulting configuration and the target case to a network model server.</li>
+<li><strong>usdavrun.exe</strong> is the AltView <strong>Runner</strong>, used to access remote models published on a remote server and run a local user interface against a remote USD case.</li>
+</ul>
+<p>AltView is a standalone application, but requires <strong>.net 8.0</strong> components to be installed. Please refer to the appropriate section in the UniSim Connect documentation for AltView requirements.</p>

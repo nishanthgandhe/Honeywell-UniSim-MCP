@@ -1,0 +1,5 @@
+``Optimizer`` class
+===================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesignapi.Optimizer
+   :members:

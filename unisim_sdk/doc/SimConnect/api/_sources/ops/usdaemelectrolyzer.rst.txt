@@ -1,0 +1,5 @@
+``UsdAEMElectrolyzer`` class
+==============================
+
+.. autoclass:: unisimconnect.usdops.usdaemelectrolyzer.UsdAEMElectrolyzer
+	:members:

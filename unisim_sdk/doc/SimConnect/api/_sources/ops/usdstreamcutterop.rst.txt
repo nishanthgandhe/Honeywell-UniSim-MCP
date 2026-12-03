@@ -1,0 +1,5 @@
+``UsdStreamCutterOp`` class
+=============================
+
+.. autoclass:: unisimconnect.usdops.usdstreamcutterop.UsdStreamCutterOp
+	:members:

@@ -1,0 +1,5 @@
+``Integrator`` class
+====================
+
+.. autoclass:: unisimconnect.usdapi.unisimdesignapi.Integrator
+   :members:

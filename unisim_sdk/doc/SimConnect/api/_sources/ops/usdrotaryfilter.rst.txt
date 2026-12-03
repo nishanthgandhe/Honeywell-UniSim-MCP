@@ -1,0 +1,5 @@
+``UsdRotaryFilter`` class
+===========================
+
+.. autoclass:: unisimconnect.usdops.usdrotaryfilter.UsdRotaryFilter
+	:members:
